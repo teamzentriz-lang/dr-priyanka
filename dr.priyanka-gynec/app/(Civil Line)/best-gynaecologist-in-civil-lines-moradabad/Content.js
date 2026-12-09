@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import {
   Award,
@@ -13,36 +12,44 @@ import Banner from "./Banner";
 export default function BestGynaecologist() {
   const faqs = [
     {
-      q: "How do I choose the best gynaecologist in Moradabad?",
-      a: "Look for qualifications, experience, clear communication, modern facilities, ethical advice and good follow-up care. Choose a doctor you feel comfortable talking to.",
+      q: "Who is the best gynaecologist in Civil Lines, Moradabad?",
+      a: "The best gynaecologist is one with the right experience who listens, explains clearly and practises ethically. Dr. Priyanka provides complete womens healthcare in Civil Lines, Moradabad. Book a consultation and see whether it is the right fit for you.",
     },
     {
-      q: "What services does Dr. Priyanka Gynaec offer?",
-      a: "Pregnancy and delivery care, high-risk pregnancy monitoring, fertility and IVF, 3D laparoscopic surgery, hysteroscopy, menstrual disorder treatment, sterilization and paediatric care.",
+      q: "Is there a female gynaecologist available in Civil Lines?",
+      a: "Yes. Dr. Priyanka is a lady gynaecologist, so you can discuss your concerns comfortably.",
     },
     {
-      q: "At what age should a woman first visit a gynaecologist?",
-      a: "Many doctors suggest a first visit between 13 and 15 years, or earlier if there are problems with periods. Adult women should have routine checkups even without symptoms.",
+      q: "What problems does a gynaecologist treat?",
+      a: "Periods and hormonal problems, pregnancy and delivery, infertility, PCOS, infections, fibroids and cysts, contraception and menopause.",
     },
     {
-      q: "Is laparoscopic surgery safe?",
-      a: "Laparoscopy is widely used and generally safe when performed by trained surgeons. It usually means smaller cuts and faster recovery, but suitability depends on your condition.",
+      q: "Do I need an appointment?",
+      a: "Appointments are recommended to reduce your waiting time. Call +91 90797 65578 or message us on WhatsApp.",
     },
     {
-      q: "Can PCOS be treated?",
-      a: "Yes. PCOS is manageable with lifestyle changes, medicines and, when needed, fertility treatment. Early diagnosis helps.",
+      q: "When should I see a doctor after a positive pregnancy test?",
+      a: "As early as possible, ideally in the first few weeks, to start antenatal care and the right supplements.",
     },
     {
-      q: "When should we see a fertility specialist?",
-      a: "Consult one if you have been trying to conceive for a year without success, or six months if the woman is over 35 or has irregular periods or known reproductive problems.",
+      q: "Is it okay to visit a gynaecologist when I am on my period?",
+      a: "For most concerns, yes, but some tests, such as a Pap smear, are better done when you are not bleeding. You can call and ask before your visit.",
     },
     {
-      q: "Does the clinic offer care for newborn babies?",
-      a: "Yes. Paediatric consultations, newborn care and vaccinations are available.",
+      q: "Will my information be kept confidential?",
+      a: "Yes. Your privacy and confidentiality are respected.",
     },
     {
-      q: "How can I book an appointment?",
-      a: "Call +91 90797 65578, message on WhatsApp at +91 89796 70705 or email drpriyankagynaec@gmail.com.",
+      q: "Can unmarried girls consult a gynaecologist?",
+      a: "Absolutely. Period problems, PCOS, pain or hygiene concerns can be discussed by any woman or girl, in confidence and without judgement.",
+    },
+    {
+      q: "Do I need to bring anything to my appointment?",
+      a: "Bring previous reports, scans, a list of current medicines and the date of your last period.",
+    },
+    {
+      q: "How do I book an appointment?",
+      a: "Call +91 90797 65578, message on WhatsApp, or fill in the booking form on this page.",
     },
   ];
 
@@ -50,555 +57,681 @@ export default function BestGynaecologist() {
     <main className="bg-white">
       <Banner />
 
-      <section className="px-6 py-16">
-        <div className="mx-auto flex max-w-7xl flex-col gap-10 lg:flex-row">
-          <div className="order-1 flex-1">
-
+      <section className="px-4 py-12 sm:px-6 lg:px-8">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 lg:grid-cols-[1fr_380px] xl:grid-cols-[1fr_420px]">
+          {/* Main Content */}
+          <div className="order-1 min-w-0 space-y-10">
             {/* Introduction */}
-            <section className="mb-12">
-              <h1 className="mb-4 font-serif text-3xl text-gray-900">
-                Best Gynaecologist in Civil Lines, Moradabad: Complete Women&apos;s Health Care
+            <section>
+              <h1 className="mb-5 text-3xl font-bold leading-tight text-[#74122E] sm:text-4xl">
+                Best Gynaecologist in Civil Lines, Moradabad
               </h1>
 
-              <p className="mb-4 text-gray-700">
-                Choosing a gynaecologist is a personal decision. You want
-                someone who listens, explains clearly and respects your
-                choices. Women&apos;s health needs change across life, from
-                the first period and pregnancy to fertility concerns,
-                hormonal issues and menopause. A trusted gynaecologist can
-                guide you through all of these stages. If you are searching
-                for the best gynaecologist in Civil Lines, Moradabad,
-                Dr. Priyanka Pachauri of Dr. Priyanka Gynaec offers
-                comprehensive care built on the philosophy of
-                &quot;Her Health First.&quot;
+              <p className="mb-4 leading-8 text-gray-700">
+                Trusted, Compassionate Womens Healthcare with Dr. Priyanka
+              </p>
+
+              <p className="mb-4 leading-8 text-gray-700">
+                Choosing a gynaecologist is a deeply personal decision. You
+                want someone who is skilled, but also someone who listens,
+                respects your privacy and explains things honestly. Whether you
+                are a teenager with period problems, a newly married woman, an
+                expecting mother or a woman in midlife, the right doctor makes
+                all the difference.
+              </p>
+
+              <p className="leading-8 text-gray-700">
+                If you are searching for the{" "}
+                <strong>
+                  best gynaecologist in Civil Lines, Moradabad
+                </strong>
+                , Dr. Priyanka offers complete womens healthcare under one
+                roof, from pregnancy and delivery to PCOS, infertility,
+                menstrual problems and menopause, with care that is clear,
+                private and personal.
+              </p>
+
+              <p className="mt-4 leading-8 text-gray-700">
+                📞 Book an appointment: +91 90797 65578 | 📍 A2, near Old
+                Roadways, Gandhi Nagar, Civil Lines, Moradabad
               </p>
             </section>
 
-            {/* About Doctor */}
-            <section className="mb-12">
-              <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                About Dr. Priyanka Pachauri
+            {/* What Makes Best */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                What Makes a Gynaecologist the Best for You?
               </h2>
 
-              <p className="mb-4 text-gray-700">
-                Dr. Priyanka Pachauri is a gynaecologist in Moradabad known
-                for antenatal and postnatal care, high-risk pregnancy
-                management, laparoscopic gynaecological surgery and
-                treatment of menstrual disorders. Her clinic combines
-                compassionate, patient-centred care with modern technology.
+              <p className="mb-4 leading-8 text-gray-700">
+                The best doctor is not always the most advertised one. When
+                choosing a gynaecologist, look for:
               </p>
 
-              <p className="mb-4 text-gray-700">
-                According to the clinic&apos;s website, the practice
-                emphasises:
-              </p>
-
-              <ul className="list-disc space-y-2 pl-5 text-gray-700">
-                <li>Listening first, then recommending treatment</li>
-                <li>Continuity of care, with one team that knows your history</li>
-                <li>Minimally invasive surgery wherever possible</li>
-                <li>Safe motherhood and gentle birthing support</li>
-                <li>Care for women at every life stage</li>
+              <ul className="list-disc space-y-3 pl-6 leading-7 text-gray-700">
+                <li>
+                  Relevant qualifications and experience in the problem you are
+                  facing
+                </li>
+                <li>
+                  A doctor who listens and does not rush the consultation
+                </li>
+                <li>
+                  Clear, honest explanations of your diagnosis and options
+                </li>
+                <li>
+                  Ethical practice, meaning only necessary tests, medicines and
+                  procedures
+                </li>
+                <li>
+                  Privacy and comfort, especially for sensitive concerns
+                </li>
+                <li>
+                  Easy access and follow-up, so you are never left alone with
+                  your questions
+                </li>
               </ul>
+
+              <p className="mt-4 leading-8 text-gray-700">
+                These are the principles that guide care at Dr. Priyankas
+                clinic.
+              </p>
             </section>
 
-            {/* Choosing a Gynaecologist */}
-            <section className="mb-12">
-              <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                What Makes a Gynaecologist the &quot;Best&quot; for You?
+            {/* Meet Doctor */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Meet Dr. Priyanka: Gynaecologist in Moradabad
               </h2>
 
-              <p className="mb-4 text-gray-700">
-                No single doctor is right for every woman, but certain
-                qualities matter. When choosing a gynaecologist, look for:
+              <p className="mb-4 leading-8 text-gray-700">
+                Dr. Priyanka is a gynaecologist and obstetrician providing care
+                for women at every stage of life in Civil Lines, Moradabad.
+                Her approach is simple: listen carefully, diagnose accurately,
+                treat ethically and explain clearly.
               </p>
 
-              <ul className="list-disc space-y-2 pl-5 text-gray-700">
-                <li>
-                  <strong>Patient listening:</strong> She should hear your
-                  concerns without rushing or judging.
-                </li>
-                <li>
-                  <strong>Clear communication:</strong> Diagnosis and
-                  treatment options should be explained in simple language.
-                </li>
-                <li>
-                  <strong>Qualifications and experience:</strong> Check
-                  training, surgical experience and areas of expertise.
-                </li>
-                <li>
-                  <strong>Modern facilities:</strong> Reliable ultrasound,
-                  laboratory support and surgical technology improve
-                  accuracy and safety.
-                </li>
-                <li>
-                  <strong>Ethical advice:</strong> A good doctor recommends
-                  only the tests and procedures you truly need.
-                </li>
-                <li>
-                  <strong>Follow-up care:</strong> Women&apos;s health often
-                  needs ongoing monitoring.
-                </li>
-                <li>
-                  <strong>Privacy and comfort:</strong> Sensitive topics
-                  deserve a respectful setting.
-                </li>
-              </ul>
+              <p className="leading-8 text-gray-700">
+                Patients visit from Civil Lines and across Moradabad because
+                they want a doctor who treats them as a person, not just a
+                case file.
+              </p>
+            </section>
+
+            {/* Why Patients Choose */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Why Patients Choose Dr. Priyanka
+              </h2>
+
+              <div className="space-y-4">
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Complete womens healthcare in one place
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    From teenage health to pregnancy to menopause, you do not
+                    need to go from clinic to clinic.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    A private, judgement-free environment
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Many women hesitate to discuss intimate concerns. Here, you
+                    can speak openly and comfortably.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Clear communication in Hindi or English
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    You will understand your reports, diagnosis and treatment
+                    plan without confusing medical jargon.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Personalised treatment
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    No two women are alike. Your age, health history, lifestyle
+                    and goals shape your care.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Ethical, evidence-based practice
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Tests and treatments are advised only when needed, and you
+                    will always be told why.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Support through every stage of life
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Adolescence, marriage, pregnancy, motherhood, perimenopause
+                    and beyond.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Convenient location in Civil Lines
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Easy to reach from Civil Lines and nearby areas of
+                    Moradabad.
+                  </p>
+                </div>
+              </div>
             </section>
 
             {/* Services */}
-            <section className="mb-12">
-              <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Services Offered at Dr. Priyanka Gynaec
+            <section>
+              <h2 className="mb-5 text-2xl font-bold text-[#74122E]">
+                Our Gynaecology and Obstetrics Services
               </h2>
 
-              <p className="mb-4 text-gray-700">
-                The clinic offers a wide range of services under one roof.
-              </p>
-
-              <div className="space-y-5 text-gray-700">
-                <div>
-                  <h3 className="mb-2 font-semibold text-gray-900">
-                    Pregnancy and Birthing Care
+              <div className="space-y-4">
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Pregnancy Care and Antenatal Check-ups
                   </h3>
-                  <p>
-                    Structured antenatal checkups, ultrasound and screening
-                    tests through every trimester, along with support for
-                    safe and gentle childbirth. The clinic prioritises
-                    normal vaginal delivery where it is medically suitable.
+                  <p className="leading-7 text-gray-700">
+                    Regular monitoring, scans, nutrition guidance and
+                    preparation for delivery, so you feel supported through all
+                    nine months.
                   </p>
                 </div>
 
-                <div>
-                  <h3 className="mb-2 font-semibold text-gray-900">
-                    High-Risk Pregnancy Care
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    High Risk Pregnancy Care
                   </h3>
-                  <p>
-                    Closer monitoring for women with diabetes, thyroid
-                    problems, high blood pressure, twin pregnancies or
-                    previous pregnancy complications.
+                  <p className="leading-7 text-gray-700">
+                    Close monitoring for conditions such as gestational
+                    diabetes, high blood pressure, thyroid disorders, twin
+                    pregnancy, previous miscarriage or C-section, and pregnancy
+                    after 35.
                   </p>
                 </div>
 
-                <div>
-                  <h3 className="mb-2 font-semibold text-gray-900">
-                    Fertility and IVF
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Normal Delivery and C-Section
                   </h3>
-                  <p>
-                    Personalised fertility evaluation and treatment for
-                    couples who find conceiving difficult. The website
-                    describes advanced tools such as time-lapse embryo
-                    monitoring and AI-based semen analysis.
+                  <p className="leading-7 text-gray-700">
+                    Safe delivery planning based on your medical needs. The
+                    method is chosen for the safety of mother and baby, not for
+                    convenience.
                   </p>
                 </div>
 
-                <div>
-                  <h3 className="mb-2 font-semibold text-gray-900">
-                    Gynaecology and 3D Laparoscopy
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Postnatal Care
                   </h3>
-                  <p>
-                    Minimally invasive keyhole surgery for ovarian cysts,
-                    fibroids, endometriosis, prolapse and hysterectomy,
-                    with smaller incisions and faster recovery than open
-                    surgery.
+                  <p className="leading-7 text-gray-700">
+                    Recovery support, breastfeeding guidance, contraception
+                    advice and emotional wellbeing after delivery.
                   </p>
                 </div>
 
-                <div>
-                  <h3 className="mb-2 font-semibold text-gray-900">
-                    Hysteroscopy
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Irregular, Delayed and Painful Periods
                   </h3>
-                  <p>
-                    Diagnostic hysteroscopy to examine the uterine cavity
-                    and hysteroscopic removal of uterine polyps without cuts.
+                  <p className="leading-7 text-gray-700">
+                    Accurate diagnosis of the cause and treatment aimed at
+                    restoring a healthy cycle.
                   </p>
                 </div>
 
-                <div>
-                  <h3 className="mb-2 font-semibold text-gray-900">
-                    Menstrual Disorder Treatment
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Heavy Bleeding and Anaemia
                   </h3>
-                  <p>
-                    Evaluation and treatment of irregular periods, heavy
-                    bleeding, painful periods and hormonal imbalance.
+                  <p className="leading-7 text-gray-700">
+                    Evaluation of excessive menstrual bleeding and correction of
+                    related weakness or low haemoglobin.
                   </p>
                 </div>
 
-                <div>
-                  <h3 className="mb-2 font-semibold text-gray-900">
-                    Sterilization
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    PCOS / PCOD Treatment
                   </h3>
-                  <p>
-                    Laparoscopic tubal ligation as a day-care procedure
-                    for women seeking permanent contraception.
+                  <p className="leading-7 text-gray-700">
+                    Lifestyle, diet and medical management, including support if
+                    you wish to conceive.
                   </p>
                 </div>
 
-                <div>
-                  <h3 className="mb-2 font-semibold text-gray-900">
-                    Paediatric Care
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Infertility Evaluation and Treatment
                   </h3>
-                  <p>
-                    Paediatric consultations, newborn care and vaccinations.
+                  <p className="leading-7 text-gray-700">
+                    Assessment for both partners where needed, ovulation
+                    tracking and guidance on suitable treatment options.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Fibroids, Ovarian Cysts and Endometriosis
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Ultrasound-based evaluation and advice on medical or
+                    surgical management when required.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    White Discharge, Vaginal Infections and UTIs
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Prompt diagnosis and treatment of common infections that
+                    affect comfort and health.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Family Planning and Contraception
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Counselling on safe, suitable methods for your situation.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Adolescent Gynaecology
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Guidance for teenage girls on period problems, hygiene,
+                    PCOS and growth concerns.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Premarital and Preconception Counselling
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Planning ahead for a healthy marriage and pregnancy.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Menopause and Perimenopause Care
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Relief from hot flushes, mood changes, bone health concerns
+                    and sleep problems.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Pap Smear and Cervical Screening
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Preventive screening to detect problems early, when they
+                    are easiest to treat.
                   </p>
                 </div>
               </div>
-            </section>
-
-            {/* Conditions Treated */}
-            <section className="mb-12">
-              <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Common Conditions Treated
-              </h2>
-
-              <p className="mb-4 text-gray-700">
-                Women visit a gynaecologist for many reasons, including:
-              </p>
-
-              <ul className="list-disc space-y-2 pl-5 text-gray-700">
-                <li>Irregular, delayed, heavy or painful periods</li>
-                <li>PCOS and hormonal imbalance</li>
-                <li>Difficulty in conceiving</li>
-                <li>Pregnancy checkups and delivery planning</li>
-                <li>Ovarian cysts</li>
-                <li>Uterine fibroids and polyps</li>
-                <li>Endometriosis and chronic pelvic pain</li>
-                <li>White discharge, itching and vaginal infections</li>
-                <li>Urinary problems and uterine prolapse</li>
-                <li>Menopause symptoms</li>
-                <li>Contraception advice and family planning</li>
-              </ul>
-            </section>
-
-            {/* Technology */}
-            <section className="mb-12">
-              <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Technology That Supports Accurate Care
-              </h2>
-
-              <p className="mb-4 text-gray-700">
-                Good care depends on accurate diagnosis. The clinic&apos;s
-                website lists advanced facilities, including:
-              </p>
-
-              <ul className="list-disc space-y-2 pl-5 text-gray-700">
-                <li>High-definition 3D laparoscopic surgery</li>
-                <li>3D and 4D ultrasound</li>
-                <li>
-                  Time-lapse embryo imaging incubator for fertility treatment
-                </li>
-                <li>AI-powered semen analysis and DNA integrity testing</li>
-              </ul>
-
-              <p className="mt-4 text-gray-700">
-                Technology is a tool. What matters is how thoughtfully it is
-                used, and the clinic&apos;s stated approach is to apply it
-                with patience and empathy.
-              </p>
-            </section>
-
-            {/* Laparoscopic Surgery */}
-            <section className="mb-12">
-              <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Laparoscopic Surgery: Smaller Cuts, Faster Recovery
-              </h2>
-
-              <p className="mb-4 text-gray-700">
-                Many gynaecological problems once needed large abdominal
-                incisions. Laparoscopy uses a few tiny cuts and a camera,
-                which usually means:
-              </p>
-
-              <ul className="list-disc space-y-2 pl-5 text-gray-700">
-                <li>Less pain after surgery</li>
-                <li>Smaller scars</li>
-                <li>Shorter hospital stay</li>
-                <li>Quicker return to normal activities</li>
-                <li>Lower risk of some wound complications</li>
-              </ul>
-
-              <p className="mt-4 text-gray-700">
-                Laparoscopic procedures at the clinic include cystectomy
-                for ovarian cysts, myomectomy for fibroids, hysterectomy,
-                endometriosis excision and prolapse repair. Whether surgery
-                is needed, and which type, depends on your condition. Your
-                doctor will explain the options, risks and benefits before
-                any decision.
-              </p>
             </section>
 
             {/* When to Visit */}
-            <section className="mb-12">
-              <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                When Should You See a Gynaecologist?
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                When Should You Visit a Gynaecologist?
               </h2>
 
-              <p className="mb-4 text-gray-700">
-                Do not wait for a serious problem. Consult a gynaecologist if
-                you have:
+              <p className="mb-4 leading-8 text-gray-700">
+                Many women delay a visit out of hesitation. Please consult a
+                gynaecologist if you have:
               </p>
 
-              <ul className="list-disc space-y-2 pl-5 text-gray-700">
-                <li>Periods that are very painful, very heavy or irregular</li>
-                <li>Missed periods and possible pregnancy</li>
-                <li>Pelvic pain that does not settle</li>
-                <li>Abnormal discharge, itching or a bad smell</li>
+              <ul className="list-disc space-y-2 pl-6 leading-7 text-gray-700">
+                <li>Irregular, missed, very heavy or painful periods</li>
+                <li>A positive pregnancy test, or you are planning pregnancy</li>
+                <li>Difficulty conceiving after 6 to 12 months of trying</li>
+                <li>Unusual or foul-smelling vaginal discharge</li>
+                <li>Pelvic pain, or pain during intercourse</li>
+                <li>Burning during urination or repeated infections</li>
+                <li>A lump, swelling or pain in the lower abdomen</li>
                 <li>Bleeding between periods or after intercourse</li>
+                <li>Symptoms of menopause affecting your daily life</li>
                 <li>
-                  Difficulty conceiving after a year of trying, or six
-                  months if over 35
-                </li>
-                <li>Lumps or heaviness in the lower abdomen</li>
-                <li>
-                  Hot flashes, mood changes or irregular bleeding near
-                  menopause
-                </li>
-                <li>
-                  Leaking urine or a feeling of something coming down in
-                  the vagina
+                  Not had a routine check-up or Pap smear in the last 3 years
                 </li>
               </ul>
 
-              <p className="mt-4 text-gray-700">
-                Routine checkups matter even when you feel well. Regular
-                visits help detect problems early.
+              <p className="mt-4 leading-8 text-gray-700">
+                A routine visit once a year is a healthy habit, not only when
+                something is wrong.
               </p>
-            </section>
-
-            {/* Preventive Care */}
-            <section className="mb-12">
-              <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Preventive Care for Every Age
-              </h2>
-
-              <div className="space-y-4 text-gray-700">
-                <p>
-                  <strong>Teenagers:</strong> Guidance on periods, hygiene,
-                  nutrition and vaccination.
-                </p>
-
-                <p>
-                  <strong>Young adults:</strong> Contraception advice, PCOS
-                  care and preconception planning.
-                </p>
-
-                <p>
-                  <strong>Pregnancy:</strong> Regular antenatal care, healthy
-                  nutrition and safe delivery planning.
-                </p>
-
-                <p>
-                  <strong>After delivery:</strong> Recovery, breastfeeding
-                  support and family planning.
-                </p>
-
-                <p>
-                  <strong>Midlife:</strong> Evaluation of heavy bleeding,
-                  fibroids and perimenopause symptoms.
-                </p>
-
-                <p>
-                  <strong>After menopause:</strong> Bone health, heart health
-                  and attention to any unusual bleeding.
-                </p>
-              </div>
             </section>
 
             {/* First Visit */}
-            <section className="mb-12">
-              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
                 What to Expect at Your First Visit
               </h2>
 
-              <p className="mb-4 text-gray-700">
-                Bring any previous medical reports, ultrasound scans and a
-                list of medicines. Note the dates of your last few periods
-                and write down your questions. During the visit the doctor
-                will:
-              </p>
-
-              <ol className="list-decimal space-y-2 pl-5 text-gray-700">
-                <li>Listen to your concerns and take a detailed history</li>
+              <ul className="list-disc space-y-3 pl-6 leading-7 text-gray-700">
                 <li>
-                  Examine you if needed, with your consent and in privacy
+                  <strong>A warm, unhurried conversation:</strong> You share
+                  your concerns, and the doctor listens.
                 </li>
-                <li>Suggest tests only when necessary</li>
                 <li>
-                  Explain the likely cause and the treatment options
+                  <strong>Examination, only if and when necessary:</strong>{" "}
+                  Everything is explained first, and your comfort comes first.
                 </li>
-                <li>Plan follow-up visits</li>
-              </ol>
+                <li>
+                  <strong>Tests and scans:</strong> Only what is clinically
+                  required.
+                </li>
+                <li>
+                  <strong>A clear diagnosis:</strong> In simple language.
+                </li>
+                <li>
+                  <strong>Your treatment plan:</strong> Medicines, lifestyle
+                  guidance and follow-up schedule.
+                </li>
+              </ul>
 
-              <p className="mt-4 text-gray-700">
-                You are welcome to bring a family member for support.
+              <p className="mt-4 leading-8 text-gray-700">
+                You will leave with answers, not more confusion.
               </p>
             </section>
 
-            {/* Location */}
-            <section className="mb-12">
-              <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Location and Accessibility
+            {/* Health Tips */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Womens Health Tips from Your Gynaecologist
               </h2>
 
-              <p className="mb-4 text-gray-700">
-                The clinic is at A2, near Old Roadways, Gandhi Nagar,
-                Moradabad, Uttar Pradesh 244001. Women from Civil Lines and
-                other parts of the city can reach it for consultations and
-                follow-ups. Easy access matters, because many women&apos;s
-                health conditions need more than one visit.
+              <p className="mb-4 leading-8 text-gray-700">
+                General guidance only. Please follow your own doctors advice.
+              </p>
+
+              <ul className="list-disc space-y-2 pl-6 leading-7 text-gray-700">
+                <li>Get a gynaecological check-up at least once a year</li>
+                <li>
+                  Eat a balanced diet with iron, calcium, protein and folic
+                  acid
+                </li>
+                <li>
+                  Stay active with at least 30 minutes of exercise most days
+                </li>
+                <li>Maintain good menstrual and genital hygiene</li>
+                <li>
+                  Do not ignore unusual symptoms, because early treatment is
+                  easier
+                </li>
+                <li>
+                  Avoid self-medication, especially hormone and emergency pills
+                </li>
+                <li>Get screened for cervical health as advised</li>
+                <li>Prioritise sleep and manage stress</li>
+                <li>
+                  Plan your pregnancy and start folic acid before conceiving
+                </li>
+              </ul>
+            </section>
+
+            {/* Myths */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Common Myths About Womens Health
+              </h2>
+
+              <div className="space-y-5">
+                <div>
+                  <p className="font-semibold text-red-700">
+                    Myth: Only pregnant or married women need a gynaecologist.
+                  </p>
+                  <p className="leading-7 text-gray-700">
+                    <strong>Fact:</strong> Women of every age can consult for
+                    periods, hormones, infections and preventive care.
+                  </p>
+                </div>
+
+                <div>
+                  <p className="font-semibold text-red-700">
+                    Myth: Normal delivery is always possible and C-section is
+                    always a choice.
+                  </p>
+                  <p className="leading-7 text-gray-700">
+                    <strong>Fact:</strong> The safest method depends on medical
+                    factors. Your doctor will guide you honestly.
+                  </p>
+                </div>
+
+                <div>
+                  <p className="font-semibold text-red-700">
+                    Myth: White discharge is always a disease.
+                  </p>
+                  <p className="leading-7 text-gray-700">
+                    <strong>Fact:</strong> Some discharge is normal. A change in
+                    colour, smell or itching needs evaluation.
+                  </p>
+                </div>
+
+                <div>
+                  <p className="font-semibold text-red-700">
+                    Myth: PCOS means you can never have a baby.
+                  </p>
+                  <p className="leading-7 text-gray-700">
+                    <strong>Fact:</strong> Many women with PCOS conceive with
+                    the right treatment and guidance.
+                  </p>
+                </div>
+
+                <div>
+                  <p className="font-semibold text-red-700">
+                    Myth: A Pap smear is painful and only for older women.
+                  </p>
+                  <p className="leading-7 text-gray-700">
+                    <strong>Fact:</strong> It is a quick, simple screening test
+                    that can prevent serious problems.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            {/* Patient Value */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                What Patients Value Most
+              </h2>
+
+              <p className="leading-8 text-gray-700">
+                Women who visit us tell us what matters most: being listened
+                to, being treated with respect, and receiving honest advice.
+                That is what we aim to give every patient, every time.
               </p>
             </section>
 
-            {/* Appointment and Contact */}
-            <section className="mb-12">
-              <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Book an Appointment
+            {/* Appointment CTA */}
+            <section className="rounded-2xl bg-[#F8F4EA] p-6 sm:p-8">
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Book Your Appointment Today
               </h2>
 
-              <p className="mb-4 text-gray-700">
-                Call <strong>+91 90797 65578</strong> or message on WhatsApp
-                at <strong>+91 89796 70705</strong>. You can also write to
-                <strong> drpriyankagynaec@gmail.com</strong>. If you are
-                looking for the best gynaecologist in Civil Lines,
-                Moradabad, schedule a consultation and find out whether the
-                clinic&apos;s approach suits you.
+              <p className="mb-6 leading-8 text-gray-700">
+                Your health deserves attention, respect and expert care. If you
+                are looking for the best gynaecologist in Civil Lines,
+                Moradabad, take the first step today. A single conversation can
+                bring clarity and relief.
               </p>
 
-              <div className="rounded-2xl bg-[#F8F4EA] p-8 text-black">
-                <div className="mb-6 space-y-4">
+              <div className="flex flex-wrap gap-3">
+                <a
+                  href="tel:+919079765578"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#8F1738] px-6 py-3 font-semibold text-white transition hover:bg-[#74122E]"
+                >
+                  <Phone size={18} />
+                  Call Now
+                </a>
 
-                  <div className="flex items-start gap-3">
-                    <Award className="mt-1 shrink-0" size={20} />
-                    <div>
-                      <p className="font-semibold">Doctor</p>
-                      <p>Dr. Priyanka Pachauri</p>
-                      <p className="text-sm text-gray-600">
-                        Gynaecologist &amp; Fertility Specialist (MBBS, MS)
-                      </p>
-                    </div>
+                <a
+                  href="https://wa.me/918979670705"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg border border-[#8F1738] px-6 py-3 font-semibold text-[#8F1738] transition hover:bg-white"
+                >
+                  WhatsApp Us
+                </a>
+              </div>
+            </section>
+
+            {/* Contact Card */}
+            <section className="rounded-2xl bg-[#F8F4EA] p-6 sm:p-8">
+              <h2 className="mb-6 text-2xl font-bold text-[#74122E]">
+                Contact Dr. Priyanka Gynaec
+              </h2>
+
+              <div className="space-y-5">
+                <div className="flex items-start gap-3">
+                  <Award className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Doctor</h3>
+                    <p className="text-gray-700">Dr. Priyanka Pachauri</p>
                   </div>
-
-                  <div className="flex items-start gap-3">
-                    <Phone className="mt-1 shrink-0" size={20} />
-                    <div>
-                      <p className="font-semibold">Call</p>
-                      <a
-                        href="tel:+919079765578"
-                        className="hover:underline"
-                      >
-                        +91 90797 65578
-                      </a>
-                    </div>
-                  </div>
-
-                  <div className="flex items-start gap-3">
-                    <Phone className="mt-1 shrink-0" size={20} />
-                    <div>
-                      <p className="font-semibold">WhatsApp</p>
-                      <a
-                        href="https://wa.me/918979670705"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="hover:underline"
-                      >
-                        +91 89796 70705
-                      </a>
-                    </div>
-                  </div>
-
-                  <div className="flex items-start gap-3">
-                    <Mail className="mt-1 shrink-0" size={20} />
-                    <div>
-                      <p className="font-semibold">Email</p>
-                      <a
-                        href="mailto:drpriyankagynaec@gmail.com"
-                        className="break-all hover:underline"
-                      >
-                        drpriyankagynaec@gmail.com
-                      </a>
-                    </div>
-                  </div>
-
-                  <div className="flex items-start gap-3">
-                    <MapPin className="mt-1 shrink-0" size={20} />
-                    <div>
-                      <p className="font-semibold">Clinic Address</p>
-                      <p>
-                        A2, near Old Roadways, Gandhi Nagar, Moradabad,
-                        Uttar Pradesh – 244001
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="flex items-start gap-3">
-                    <Globe className="mt-1 shrink-0" size={20} />
-                    <div>
-                      <p className="font-semibold">Website</p>
-                      <a
-                        href="https://www.gynaecologistmoradabad.com/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="break-all hover:underline"
-                      >
-                        www.gynaecologistmoradabad.com
-                      </a>
-                    </div>
-                  </div>
-
                 </div>
 
-                <div className="flex flex-wrap gap-4">
-                  <Link
-                    href="/contact"
-                    className="rounded-lg bg-white px-6 py-3 font-semibold text-blue-900 transition hover:bg-blue-50"
-                  >
-                    <Phone className="mr-2 inline" size={18} />
-                    Contact Us
-                  </Link>
-
-                  <Link
-                    href="/services"
-                    className="rounded-lg border-2 border-white px-6 py-3 font-semibold transition hover:bg-[#e181b5]"
-                  >
-                    Explore Services
-                  </Link>
+                <div className="flex items-start gap-3">
+                  <Phone className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Phone</h3>
+                    <a
+                      href="tel:+919079765578"
+                      className="text-gray-700 hover:text-[#8F1738]"
+                    >
+                      +91 90797 65578
+                    </a>
+                  </div>
                 </div>
+
+                <div className="flex items-start gap-3">
+                  <Phone className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">WhatsApp</h3>
+                    <a
+                      href="https://wa.me/918979670705"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-gray-700 hover:text-[#8F1738]"
+                    >
+                      +91 89796 70705
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <Mail className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Email</h3>
+                    <a
+                      href="mailto:drpriyankagynaec@gmail.com"
+                      className="break-all text-gray-700 hover:text-[#8F1738]"
+                    >
+                      drpriyankagynaec@gmail.com
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <MapPin className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Address</h3>
+                    <p className="text-gray-700">
+                      A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar
+                      Pradesh – 244001
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <Globe className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Website</h3>
+                    <a
+                      href="https://www.gynaecologistmoradabad.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="break-all text-gray-700 hover:text-[#8F1738]"
+                    >
+                      www.gynaecologistmoradabad.com
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Link
+                  href="/contact"
+                  className="rounded-lg bg-[#8F1738] px-6 py-3 font-semibold text-white transition hover:bg-[#74122E]"
+                >
+                  Book Appointment
+                </Link>
+
+                <Link
+                  href="/services"
+                  className="rounded-lg border border-[#8F1738] px-6 py-3 font-semibold text-[#8F1738] transition hover:bg-white"
+                >
+                  Our Services
+                </Link>
               </div>
             </section>
 
             {/* FAQs */}
-            <section className="mb-12">
-              <h2 className="mb-6 font-serif text-3xl text-gray-900">
+            <section>
+              <h2 className="mb-6 text-2xl font-bold text-[#74122E]">
                 Frequently Asked Questions (FAQs)
               </h2>
 
-              <div className="space-y-5">
+              <div className="space-y-4">
                 {faqs.map((faq) => (
                   <article
                     key={faq.q}
-                    className="rounded-lg border border-gray-200 p-5"
+                    className="rounded-xl border border-gray-200 p-5"
                   >
-                    <h3 className="mb-2 font-semibold text-gray-900">
+                    <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
                       {faq.q}
                     </h3>
-
-                    <p className="text-gray-700">
-                      {faq.a}
-                    </p>
+                    <p className="leading-7 text-gray-700">{faq.a}</p>
                   </article>
                 ))}
               </div>
             </section>
-
           </div>
 
-          {/* Enquiry Form */}
+          {/* Sidebar Enquiry Form */}
           <aside className="order-2 w-full lg:w-[380px] xl:w-[420px]">
             <div className="space-y-6 lg:sticky lg:top-28">
               <LandingEnquiryForm />
             </div>
           </aside>
-
         </div>
       </section>
     </main>

@@ -1,967 +1,631 @@
-
 import Link from "next/link";
 import {
-  Award,
   Globe,
   Mail,
   MapPin,
   Phone,
-  CalendarCheck,
-  Clock,
-  Heart,
-  ClipboardList,
-  ShieldCheck,
+  Shield,
 } from "lucide-react";
 import LandingEnquiryForm from "@/components/LandingEnquiryForm";
 import Banner from "./Banner";
 
-export default function GynaecologistAppointment() {
+export default function GynaecologistAppointmentCivilLines() {
   const faqs = [
     {
-      q: "How do I book an appointment with Dr. Priyanka Pachauri?",
-      a: "Call +91 90797 65578, message on WhatsApp at +91 89796 70705, email drpriyankagynaec@gmail.com, or use the appointment option on the website.",
+      q: "How can I book a gynaecologist appointment near Civil Lines, Moradabad?",
+      a: "You can call the clinic or submit the enquiry form on this website with your preferred date and time. The team will confirm your appointment promptly.",
     },
     {
-      q: "Do I need to be married to see a gynaecologist?",
-      a: "No. Women of any age or marital status can consult a gynaecologist for periods, infections, PCOS or any other concern.",
+      q: "Is Dr. Priyanka a female gynaecologist?",
+      a: "Yes, Dr. Priyanka is a lady gynaecologist, and many women find it comforting to discuss personal health concerns with a female doctor.",
     },
     {
-      q: "Will I need an internal examination at my first visit?",
-      a: "Not always. The doctor decides after listening to your history, and any examination is done with your consent and privacy.",
+      q: "Do I need an appointment, or can I walk in?",
+      a: "Booking in advance is recommended so that you receive adequate time and avoid waiting. For urgent concerns, please call the clinic directly.",
     },
     {
-      q: "Can I visit during my period?",
-      a: "Yes, for most concerns. For certain tests, such as a Pap smear, the doctor may advise a different time.",
+      q: "Is my consultation private and confidential?",
+      a: "Yes. Your information, history and reports are kept strictly confidential.",
     },
     {
-      q: "What should I bring to my appointment?",
-      a: "Bring previous reports, scans, prescriptions, a list of medicines and the dates of your last periods.",
+      q: "Can I consult for PCOS and irregular periods?",
+      a: "Yes. Dr. Priyanka evaluates and treats PCOS, PCOD and all types of menstrual problems with a personalised approach.",
     },
     {
-      q: "Can I bring my partner or a family member?",
-      a: "Yes. You are welcome to bring someone for support during your consultation.",
+      q: "When should I visit a doctor after a positive pregnancy test?",
+      a: "It is advisable to consult a gynaecologist as early as possible, ideally in the first few weeks, to confirm the pregnancy, begin supplements and plan your antenatal care.",
     },
     {
-      q: "How soon should I see a doctor if I think I am pregnant?",
-      a: "Ideally, book a consultation within the first eight weeks of pregnancy, or earlier if you have pain, bleeding or a history of miscarriage.",
+      q: "How long should we try before consulting for infertility?",
+      a: "If you are under 35 and have not conceived after one year of regular attempts, or if you are 35 or older and have tried for six months, an evaluation is recommended. Consult earlier if you have irregular cycles or known health issues.",
     },
     {
-      q: "Does the clinic offer care for newborn babies?",
-      a: "Yes. Paediatric consultations, newborn care and vaccinations are available.",
-    },
-  ];
-
-  const appointmentReasons = [
-    "Find the cause of symptoms early",
-    "Get treatment before a problem grows",
-    "Plan a pregnancy or confirm one",
-    "Learn about contraception",
-    "Receive preventive health advice",
-    "Ask private questions in a safe space",
-  ];
-
-  const symptoms = [
-    "Irregular, delayed, heavy or painful periods",
-    "A missed period and possible pregnancy",
-    "Pelvic or lower abdominal pain",
-    "White discharge, itching, burning or an unpleasant smell",
-    "Bleeding between periods or after intercourse",
-    "Difficulty conceiving after a year of trying, or six months if over 35",
-    "Acne, unwanted hair growth or weight gain with irregular periods",
-    "A known ovarian cyst, fibroid or polyp",
-    "A feeling of heaviness in the vagina or urine leakage",
-    "Menopause symptoms such as hot flashes and sleep problems",
-    "A need for contraception or family planning advice",
-  ];
-
-  const urgentSymptoms = [
-    "Heavy bleeding soaking a pad every hour",
-    "Sudden, severe pelvic or abdominal pain",
-    "Bleeding, leaking of fluid or reduced baby movements during pregnancy",
-    "Fever with pelvic pain or foul discharge",
-    "Fainting or severe dizziness",
-    "Heavy or persistent bleeding after menopause",
-  ];
-
-  const preparationTips = [
-    "Note the dates of your last few periods",
-    "Write down your symptoms, when they began and what makes them better or worse",
-    "Carry previous medical records, prescriptions and ultrasound reports",
-    "Make a list of the medicines and supplements you take",
-    "Note any allergies and past surgeries",
-    "Write your questions so nothing is forgotten",
-    "Wear comfortable clothing",
-    "Bring a family member or friend if you want support",
-  ];
-
-  const comfortTips = [
-    "Remember that doctors discuss these topics every day, and nothing you say is too embarrassing",
-    "Be honest about your symptoms, habits and medicines, as accurate information leads to better care",
-    "Ask for explanations if anything is unclear",
-    "Tell the doctor if you feel nervous, so the visit can be paced to suit you",
-    "Ask for a female staff member to be present during an examination if you prefer",
-  ];
-
-  const services = [
-    {
-      title: "Periods and Hormonal Health",
-      description:
-        "Consultations for irregular, heavy or painful periods, PCOS and thyroid-related menstrual cycle changes.",
+      q: "Is a gynaecology check-up painful?",
+      a: "Most check-ups are comfortable. Any examination is explained in advance and done gently. You can always ask questions or request a pause.",
     },
     {
-      title: "Pregnancy and Maternity Care",
-      description:
-        "Antenatal checkups, ultrasound, high-risk pregnancy monitoring, birth planning and postnatal care. Normal vaginal delivery is prioritised where medically suitable.",
+      q: "Can unmarried women or teenagers consult a gynaecologist?",
+      a: "Yes. Anyone with menstrual, hormonal or reproductive health concerns can consult, and teenagers are welcomed with sensitivity and respect.",
     },
     {
-      title: "Fertility and IVF",
-      description:
-        "Evaluation and personalised treatment guidance for couples experiencing difficulty conceiving.",
+      q: "What should I carry for my appointment?",
+      a: "Bring previous medical reports, ultrasound scans, a list of current medicines, and the date of your last period.",
     },
-    {
-      title: "Laparoscopic Gynaecological Surgery",
-      description:
-        "Keyhole procedures for ovarian cysts, fibroids, endometriosis, prolapse and hysterectomy using high-definition 3D technology.",
-    },
-    {
-      title: "Hysteroscopy",
-      description:
-        "Diagnostic hysteroscopy and removal of uterine polyps without external cuts.",
-    },
-    {
-      title: "Sterilization",
-      description:
-        "Laparoscopic tubal ligation as a day-care procedure.",
-    },
-    {
-      title: "Paediatric Care",
-      description:
-        "Child and newborn consultations, routine care and vaccinations.",
-    },
-  ];
-
-  const consultationSteps = [
-    {
-      title: "Conversation",
-      description:
-        "The doctor listens to your concerns and takes a detailed history, including periods, pregnancies, medical conditions and family history.",
-    },
-    {
-      title: "Examination",
-      description:
-        "If needed, the doctor examines you with your consent and in privacy. You can ask questions or pause at any time.",
-    },
-    {
-      title: "Tests",
-      description:
-        "Blood tests, an ultrasound or other investigations are suggested only when necessary, with the reasons explained.",
-    },
-    {
-      title: "Explanation",
-      description:
-        "The doctor discusses the likely cause of your concern and available treatment options in simple language.",
-    },
-    {
-      title: "Care Plan",
-      description:
-        "You receive a clear plan for treatment, further investigations if required and a follow-up date.",
-    },
-  ];
-
-  const appointmentTypes = [
-    {
-      title: "First-Time Visit for a Teenager",
-      description:
-        "A consultation may include a conversation about periods, hygiene and nutrition. A parent can be present if the teenager prefers.",
-    },
-    {
-      title: "Premarital or Preconception Advice",
-      description:
-        "Guidance on health checks, supplements and planning a healthy pregnancy.",
-    },
-    {
-      title: "Pregnancy Consultation",
-      description:
-        "Review of pregnancy history, recommended tests, ultrasound and nutrition advice.",
-    },
-    {
-      title: "Fertility Consultation",
-      description:
-        "Evaluation of both partners and discussion of a personalised plan for conception.",
-    },
-    {
-      title: "Surgical Consultation",
-      description:
-        "Discussion about whether surgery is needed, available options and alternatives, with time to ask questions or seek a second opinion.",
-    },
-    {
-      title: "Menopause Consultation",
-      description:
-        "Review of menopause symptoms, related health risks and possible management options.",
-    },
-  ];
-
-  const visitTiming = [
-    {
-      title: "Period Problems",
-      description:
-        "You can usually visit at any time, but note your cycle dates. Some tests are best performed on specific days, which the doctor can advise you about.",
-    },
-    {
-      title: "Pregnancy",
-      description:
-        "Book a consultation as soon as a home pregnancy test is positive, ideally within the first eight weeks.",
-    },
-    {
-      title: "Pap Smear or Cervical Screening",
-      description:
-        "Avoid scheduling during your period unless advised. You may also be asked to avoid intercourse or vaginal products for a day or two beforehand.",
-    },
-    {
-      title: "Fertility Concerns",
-      description:
-        "Come together as a couple if possible, as both partners are part of the fertility evaluation.",
-    },
-    {
-      title: "Heavy Bleeding",
-      description:
-        "Do not wait for a convenient appointment date if bleeding is severe. Seek urgent medical care.",
-    },
-  ];
-
-  const afterVisit = [
-    "Follow the prescribed treatment and do not stop medicines on your own",
-    "Complete recommended tests and scans on time",
-    "Keep your follow-up appointment",
-    "Contact the clinic if your symptoms worsen or new ones appear",
-    "Keep your medical reports together in a folder for future visits",
   ];
 
   return (
     <main className="bg-white">
       <Banner />
 
-      <section className="px-4 py-12 sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 lg:grid-cols-[1fr_380px] xl:grid-cols-[1fr_420px]">
-          <div className="order-1 min-w-0 space-y-10">
-            {/* Introduction */}
-            <section className="space-y-5">
-              <div className="inline-flex items-center gap-2 rounded-full bg-[#FCEEF2] px-4 py-2 text-sm font-semibold text-[#8F1738]">
-                <CalendarCheck size={17} />
-                Gynaecologist Appointment in Moradabad
-              </div>
-
-              <h1 className="text-3xl font-bold leading-tight text-[#74122E] sm:text-4xl">
-                Gynaecologist Appointment Near Civil Lines, Moradabad: Simple
-                Booking, Comfortable Care
+      <section className="px-6 py-16">
+        <div className="mx-auto flex max-w-7xl flex-col gap-10 lg:flex-row">
+          <div className="order-1 flex-1">
+            <section className="mb-12">
+              <h1 className="mb-4 font-serif text-3xl text-gray-900">
+                Gynaecologist Appointment near Civil Lines, Moradabad: Caring,
+                Confidential Womens Healthcare with Dr. Priyanka
               </h1>
 
-              <p className="leading-8 text-gray-600">
-                Many women put off seeing a gynaecologist. Some feel shy, some
-                are unsure what will happen during the visit, and others simply
-                wait for symptoms to settle. A little preparation and a clear
-                idea of what to expect can make the visit much easier.
+              <p className="mb-4 font-serif text-xl text-green-800">
+                Your Health, Her Priority
               </p>
 
-              <p className="leading-8 text-gray-600">
-                If you want to book a gynaecologist appointment near Civil
-                Lines, Moradabad, Dr. Priyanka Pachauri at Dr. Priyanka Gynaec
-                offers consultations for women at every stage of life, in a
-                private and respectful setting.
+              <p className="mb-4 text-gray-700">
+                Your health deserves attention that is timely, respectful and
+                easy to access. If you are searching for a gynaecologist
+                appointment near Civil Lines, Moradabad, Dr. Priyanka offers
+                compassionate, evidence-based womens healthcare for every stage
+                of life, from the first period to pregnancy, motherhood and
+                menopause.
               </p>
 
-              <div className="flex flex-wrap gap-3 pt-2">
-                <a
-                  href="tel:+919079765578"
-                  className="inline-flex items-center gap-2 rounded-lg bg-[#8F1738] px-6 py-3 font-semibold text-white transition hover:bg-[#74122E]"
-                >
-                  <Phone size={18} />
-                  Call Now
-                </a>
-                <a
-                  href="https://wa.me/918979670705"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-lg border border-[#8F1738] px-6 py-3 font-semibold text-[#8F1738] transition hover:bg-[#FCEEF2]"
-                >
-                  WhatsApp Us
-                </a>
-              </div>
+              <p className="mb-4 text-gray-700">
+                Many women delay a visit to the gynaecologist because of
+                hesitation, a busy routine or the belief that a problem will
+                settle by itself. Small symptoms, however, often have simple
+                solutions when they are caught early. A conversation with a
+                trusted lady doctor can bring clarity, relief and peace of
+                mind.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Booking a consultation is quick, and you can reach Dr.
+                Priyankas clinic easily from Civil Lines and nearby areas of
+                Moradabad.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                📞 Book an appointment: +91 90797 65578 | 📍 A2, near Old
+                Roadways, Gandhi Nagar, Civil Lines, Moradabad
+              </p>
             </section>
 
-            {/* Website Overview */}
-            <section className="space-y-4">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Website Overview: Dr. Priyanka Gynaec
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Why Choose Dr. Priyanka for Your Gynaecologist Appointment in
+                Moradabad?
               </h2>
 
-              <p className="leading-8 text-gray-600">
-                The clinic&apos;s website describes a women&apos;s health and
-                fertility centre guided by the philosophy &quot;Her Health
-                First.&quot; Dr. Priyanka Pachauri is presented as a
-                gynaecologist in Moradabad focused on antenatal and postnatal
-                care, high-risk pregnancies, laparoscopic gynaecological
-                surgery and menstrual disorder treatment.
+              <p className="mb-4 text-gray-700">
+                Choosing a gynaecologist is a personal decision. You need a
+                doctor who listens, explains clearly and treats you with
+                dignity. Women who visit Dr. Priyanka value the following:
               </p>
 
-              <p className="leading-8 text-gray-600">
-                The homepage lists pregnancy and birthing care, normal
-                delivery, fertility and IVF, 3D laparoscopy, hysteroscopy,
-                endometriosis surgery, sterilization and paediatric care. It
-                also names 3D and 4D ultrasound among its facilities.
-                Appointment options include a booking route, phone and
-                WhatsApp contact, and an email address.
-              </p>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>
+                  <strong>A patient, private consultation:</strong> You are
+                  given time to describe your concerns without feeling rushed
+                  or judged.
+                </li>
+                <li>
+                  <strong>Clear explanations:</strong> Every diagnosis, test
+                  and treatment option is explained in simple language so that
+                  you can decide with confidence.
+                </li>
+                <li>
+                  <strong>Personalised treatment plans:</strong> No two women
+                  have the same health history. Your care plan is built around
+                  your age, symptoms, lifestyle and goals.
+                </li>
+                <li>
+                  <strong>Complete care under one roof:</strong> From routine
+                  check-ups and ultrasound guidance to pregnancy care and
+                  fertility advice, you do not have to run from place to place.
+                </li>
+                <li>
+                  <strong>A comfortable, confidential environment:</strong>{" "}
+                  Your privacy is respected at every step of the visit.
+                </li>
+                <li>
+                  <strong>Convenient location:</strong> The clinic is easy to
+                  reach for families living in Civil Lines, Moradabad and
+                  surrounding localities.
+                </li>
+              </ul>
             </section>
 
-            {/* Why Book */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Why Book a Gynaecologist Appointment?
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Conditions and Concerns Treated by Dr. Priyanka
               </h2>
 
-              <p className="leading-8 text-gray-600">
-                A gynaecologist looks after the health of the female
-                reproductive system and supports women through pregnancy,
-                fertility, hormonal changes and menopause. A visit can help
-                you:
+              <p className="mb-4 text-gray-700">
+                A gynaecologist looks after the female reproductive system and
+                overall hormonal and reproductive wellbeing. You can book an
+                appointment with Dr. Priyanka for any of the following
+                concerns.
               </p>
 
-              <div className="grid gap-3 sm:grid-cols-2">
-                {appointmentReasons.map((reason) => (
-                  <div
-                    key={reason}
-                    className="flex items-start gap-3 rounded-xl border border-gray-100 bg-gray-50 p-4"
-                  >
-                    <ShieldCheck
-                      className="mt-1 shrink-0 text-[#8F1738]"
-                      size={19}
-                    />
-                    <p className="text-gray-700">{reason}</p>
-                  </div>
-                ))}
-              </div>
-
-              <p className="rounded-xl border-l-4 border-[#8F1738] bg-[#FCEEF2] p-4 font-medium leading-7 text-[#74122E]">
-                You do not need to wait until something is seriously wrong.
-                Routine consultations can help you understand your health and
-                address concerns early.
-              </p>
-            </section>
-
-            {/* When to See */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                When Should You See a Gynaecologist?
-              </h2>
-
-              <p className="leading-8 text-gray-600">
-                Consider booking a visit if you experience any of the
-                following concerns:
-              </p>
-
-              <div className="grid gap-3 sm:grid-cols-2">
-                {symptoms.map((symptom) => (
-                  <div
-                    key={symptom}
-                    className="flex items-start gap-3 rounded-lg border border-gray-100 p-4"
-                  >
-                    <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#8F1738]" />
-                    <p className="text-sm leading-7 text-gray-700">
-                      {symptom}
-                    </p>
-                  </div>
-                ))}
-              </div>
-
-              <p className="leading-8 text-gray-600">
-                Routine yearly checkups are also valuable, even when you feel
-                well. Your doctor can advise you about preventive care and
-                screening based on your age and health history.
-              </p>
-            </section>
-
-            {/* Urgent Symptoms */}
-            <section className="space-y-5 rounded-2xl border border-red-200 bg-red-50 p-6">
-              <div className="flex items-center gap-3">
-                <div className="rounded-full bg-red-100 p-2 text-red-700">
-                  <Clock size={22} />
+              <div className="space-y-6">
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Irregular, Painful or Heavy Periods
+                  </h3>
+                  <p className="text-gray-700">
+                    Periods that come too early, too late, too heavy or with
+                    severe pain are not something you simply have to put up
+                    with. Irregular menstrual cycles can be linked to hormonal
+                    imbalance, PCOS, thyroid problems, stress, fibroids or
+                    other conditions.
+                  </p>
                 </div>
-                <h2 className="text-xl font-bold text-red-800">
-                  Urgent Symptoms: Do Not Wait for an Appointment
-                </h2>
-              </div>
 
-              <p className="leading-7 text-gray-700">
-                Some symptoms need immediate medical attention. Seek urgent
-                care at the nearest hospital if you have:
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    PCOS and PCOD Treatment
+                  </h3>
+                  <p className="text-gray-700">
+                    Polycystic ovary syndrome can show up as irregular periods,
+                    weight gain, acne, excess facial hair, hair thinning and
+                    difficulty in conceiving. PCOS can be managed effectively
+                    with lifestyle guidance, diet advice, medication and
+                    regular monitoring.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Pregnancy Care and Antenatal Check-Ups
+                  </h3>
+                  <p className="text-gray-700">
+                    Dr. Priyanka offers complete antenatal support, including
+                    early pregnancy confirmation, regular check-ups, ultrasound
+                    guidance, nutrition and supplement advice, and monitoring
+                    of both mother and baby.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    High-Risk Pregnancy Guidance
+                  </h3>
+                  <p className="text-gray-700">
+                    Some pregnancies need extra attention because of conditions
+                    such as diabetes, high blood pressure, thyroid disorders,
+                    previous complications or advanced maternal age. Early
+                    identification and close follow-up make a major difference.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Infertility Evaluation and Treatment
+                  </h3>
+                  <p className="text-gray-700">
+                    Difficulty in conceiving can be emotionally exhausting. A
+                    gynaecologist can assess ovulation, hormonal health, the
+                    uterus and fallopian tubes, and suggest the right next
+                    steps.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Vaginal Infections, White Discharge and Itching
+                  </h3>
+                  <p className="text-gray-700">
+                    Unusual discharge, itching, burning or a foul smell are
+                    common complaints, and most are easily treatable. A timely
+                    examination ensures accurate diagnosis and the right
+                    treatment.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Fibroids, Ovarian Cysts and Pelvic Pain
+                  </h3>
+                  <p className="text-gray-700">
+                    Persistent lower abdominal pain, heavy bleeding or a
+                    feeling of pressure may point to fibroids, cysts or other
+                    conditions. Through examination and appropriate
+                    investigations, Dr. Priyanka determines whether simple
+                    monitoring, medication or further treatment is required.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Family Planning and Contraception Advice
+                  </h3>
+                  <p className="text-gray-700">
+                    Choosing the right method of contraception is a personal
+                    decision that depends on your health, age and future plans.
+                    Dr. Priyanka explains the available options, including
+                    their benefits and limitations.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Adolescent Gynaecology
+                  </h3>
+                  <p className="text-gray-700">
+                    Young girls often have questions about periods, hygiene,
+                    cramps and body changes. A gentle, informative consultation
+                    helps them and their parents understand what is normal and
+                    what needs attention.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Menopause and Perimenopause Care
+                  </h3>
+                  <p className="text-gray-700">
+                    Hot flushes, mood changes, sleep problems, irregular
+                    bleeding and bone health concerns can affect quality of
+                    life during menopause. With the right advice and treatment,
+                    this stage can be managed comfortably and confidently.
+                  </p>
+                </div>
+
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Routine Womens Health Check-Ups
+                  </h3>
+                  <p className="text-gray-700">
+                    Preventive care is one of the best investments in your
+                    health. Regular gynaecological check-ups, including breast
+                    and pelvic examination and screening advice, help detect
+                    problems early.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                When Should You Book a Gynaecologist Appointment?
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                You do not need to wait for severe symptoms. Consider booking a
+                consultation if you notice any of the following:
               </p>
 
-              <ul className="space-y-3">
-                {urgentSymptoms.map((symptom) => (
-                  <li
-                    key={symptom}
-                    className="flex items-start gap-3 text-gray-700"
-                  >
-                    <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-red-600" />
-                    <span className="leading-7">{symptom}</span>
-                  </li>
-                ))}
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Missed, delayed or irregular periods</li>
+                <li>Very heavy bleeding or bleeding between periods</li>
+                <li>Severe period pain that disrupts daily life</li>
+                <li>Pain in the lower abdomen or pelvis</li>
+                <li>Unusual vaginal discharge, itching or odour</li>
+                <li>Pain during intercourse</li>
+                <li>Difficulty conceiving after trying for several months</li>
+                <li>A positive pregnancy test or suspected pregnancy</li>
+                <li>
+                  Weight gain, acne or excess hair growth with irregular cycles
+                </li>
+                <li>Symptoms of menopause</li>
+                <li>A routine check-up that you have been postponing</li>
               </ul>
 
-              <p className="font-semibold leading-7 text-red-800">
-                Do not delay emergency care while waiting for a routine clinic
-                appointment.
-              </p>
-            </section>
-
-            {/* Services */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Services You Can Consult For
-              </h2>
-
-              <p className="leading-8 text-gray-600">
-                Dr. Priyanka Gynaec lists a range of women&apos;s healthcare
-                services. Depending on your concern, you can seek consultation
-                for:
-              </p>
-
-              <div className="grid gap-4 sm:grid-cols-2">
-                {services.map((service) => (
-                  <article
-                    key={service.title}
-                    className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm transition hover:shadow-md"
-                  >
-                    <div className="mb-3 inline-flex rounded-lg bg-[#FCEEF2] p-3 text-[#8F1738]">
-                      <Heart size={21} />
-                    </div>
-                    <h3 className="mb-2 text-lg font-bold text-[#74122E]">
-                      {service.title}
-                    </h3>
-                    <p className="text-sm leading-7 text-gray-600">
-                      {service.description}
-                    </p>
-                  </article>
-                ))}
-              </div>
-
-              <Link
-                href="/services"
-                className="inline-flex items-center gap-2 font-semibold text-[#8F1738] hover:underline"
-              >
-                Explore Our Services
-                <span aria-hidden="true">→</span>
-              </Link>
-            </section>
-
-            {/* Booking */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                How to Book Your Appointment
-              </h2>
-
-              <p className="leading-8 text-gray-600">
-                You can book your gynaecologist appointment near Civil Lines,
-                Moradabad, through any of these contact options:
-              </p>
-
-              <div className="grid gap-4 sm:grid-cols-2">
-                <a
-                  href="tel:+919079765578"
-                  className="flex items-center gap-4 rounded-xl border border-gray-200 p-5 transition hover:border-[#8F1738]"
-                >
-                  <div className="rounded-lg bg-[#FCEEF2] p-3 text-[#8F1738]">
-                    <Phone size={22} />
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-[#74122E]">Phone</h3>
-                    <p className="text-sm text-gray-600">
-                      +91 90797 65578
-                    </p>
-                  </div>
-                </a>
-
-                <a
-                  href="https://wa.me/918979670705"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-4 rounded-xl border border-gray-200 p-5 transition hover:border-[#8F1738]"
-                >
-                  <div className="rounded-lg bg-[#FCEEF2] p-3 text-[#8F1738]">
-                    <Phone size={22} />
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-[#74122E]">WhatsApp</h3>
-                    <p className="text-sm text-gray-600">
-                      +91 89796 70705
-                    </p>
-                  </div>
-                </a>
-
-                <a
-                  href="mailto:drpriyankagynaec@gmail.com"
-                  className="flex items-center gap-4 rounded-xl border border-gray-200 p-5 transition hover:border-[#8F1738]"
-                >
-                  <div className="rounded-lg bg-[#FCEEF2] p-3 text-[#8F1738]">
-                    <Mail size={22} />
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-[#74122E]">Email</h3>
-                    <p className="break-all text-sm text-gray-600">
-                      drpriyankagynaec@gmail.com
-                    </p>
-                  </div>
-                </a>
-
-                <a
-                  href="https://www.gynaecologistmoradabad.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-4 rounded-xl border border-gray-200 p-5 transition hover:border-[#8F1738]"
-                >
-                  <div className="rounded-lg bg-[#FCEEF2] p-3 text-[#8F1738]">
-                    <Globe size={22} />
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-[#74122E]">Website</h3>
-                    <p className="text-sm text-gray-600">
-                      Book an appointment online
-                    </p>
-                  </div>
-                </a>
-              </div>
-
-              <p className="leading-8 text-gray-600">
-                When you call or message, share your name, age, reason for your
-                visit and preferred time. Mention if your concern is urgent,
-                so the team can guide you.
-              </p>
-            </section>
-
-            {/* Choosing Time */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Choosing the Right Time for the Visit
-              </h2>
-
-              <div className="space-y-4">
-                {visitTiming.map((item) => (
-                  <div
-                    key={item.title}
-                    className="rounded-xl border border-gray-200 p-5"
-                  >
-                    <h3 className="mb-2 font-bold text-[#74122E]">
-                      {item.title}
-                    </h3>
-                    <p className="leading-7 text-gray-600">
-                      {item.description}
-                    </p>
-                  </div>
-                ))}
+              <div className="mt-6 rounded-lg border border-red-200 bg-red-50 p-5">
+                <h3 className="mb-2 font-semibold text-red-700">
+                  Seek immediate medical attention
+                </h3>
+                <p className="text-gray-700">
+                  If you experience sudden severe pain, very heavy bleeding or
+                  any pregnancy emergency, seek immediate medical attention.
+                </p>
               </div>
             </section>
 
-            {/* Preparation */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                How to Prepare for Your Appointment
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                What to Expect During Your First Visit
               </h2>
 
-              <p className="leading-8 text-gray-600">
-                A little preparation makes the consultation more useful. Before
-                visiting, try to:
+              <p className="mb-4 text-gray-700">
+                Many women feel nervous before their first gynaecology visit.
+                Knowing what happens can make the experience far more
+                comfortable.
               </p>
 
-              <div className="rounded-2xl bg-gray-50 p-6">
-                <ul className="space-y-4">
-                  {preparationTips.map((tip) => (
-                    <li key={tip} className="flex items-start gap-3">
-                      <ClipboardList
-                        size={19}
-                        className="mt-1 shrink-0 text-[#8F1738]"
-                      />
-                      <span className="leading-7 text-gray-700">{tip}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>
+                  <strong>Warm welcome and brief history:</strong> You will be
+                  asked about your symptoms, menstrual cycle, medical history,
+                  medicines and any previous treatment.
+                </li>
+                <li>
+                  <strong>Open conversation:</strong> You can ask any question
+                  freely. Nothing is too small or too personal to discuss.
+                </li>
+                <li>
+                  <strong>Examination, only if needed:</strong> Any examination
+                  is explained beforehand and performed with care and respect
+                  for your comfort and privacy.
+                </li>
+                <li>
+                  <strong>Tests and ultrasound, if required:</strong>{" "}
+                  Investigations are advised only when they are truly necessary
+                  for diagnosis.
+                </li>
+                <li>
+                  <strong>Clear treatment plan:</strong> You leave with a
+                  simple, practical plan, along with guidance on diet,
+                  lifestyle and follow-up.
+                </li>
+              </ul>
+            </section>
 
-              <p className="leading-8 text-gray-600">
-                If you are pregnant, bring your antenatal reports and any
-                previous scans so the doctor can review your pregnancy history.
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                How to Book a Gynaecologist Appointment near Civil Lines,
+                Moradabad
+              </h2>
+
+              <p className="mb-4 text-gray-700">Booking is simple:</p>
+
+              <ol className="list-decimal space-y-2 pl-5 text-gray-700">
+                <li>
+                  Call the clinic or send an enquiry through the contact form
+                  on this website.
+                </li>
+                <li>
+                  Share your name, preferred date and a short note about your
+                  concern.
+                </li>
+                <li>
+                  Receive your appointment confirmation and visit at the
+                  scheduled time.
+                </li>
+              </ol>
+
+              <p className="mt-4 text-gray-700">
+                Call now to book your appointment with Dr. Priyanka. Early
+                consultation can bring faster relief, and the clinic team is
+                happy to answer your questions before you visit.
               </p>
             </section>
 
-            {/* Consultation Process */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                What Happens During the Consultation?
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Why Early Consultation Matters
               </h2>
 
-              <p className="leading-8 text-gray-600">
-                Knowing what to expect can make your first visit feel less
-                stressful. A consultation may include the following steps:
+              <p className="mb-4 text-gray-700">
+                Women often put their own health last while caring for family,
+                work and home. Yet conditions such as PCOS, thyroid-related
+                menstrual problems, infections and fibroids respond best when
+                treated early. Regular check-ups also help you:
               </p>
 
-              <div className="space-y-4">
-                {consultationSteps.map((step, index) => (
-                  <div
-                    key={step.title}
-                    className="flex gap-4 rounded-xl border border-gray-200 p-5"
-                  >
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#8F1738] font-bold text-white">
-                      {index + 1}
-                    </div>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Detect problems before they become complicated</li>
+                <li>Protect your fertility and plan pregnancy at the right time</li>
+                <li>Manage hormonal changes with confidence</li>
+                <li>Reduce long-term health risks</li>
+                <li>Gain peace of mind about your body and your health</li>
+              </ul>
+
+              <p className="mt-4 text-gray-700">
+                A single appointment can answer questions you have carried for
+                months.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Healthy Habits Recommended for Women
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Along with medical care, small daily habits support
+                reproductive and hormonal health:
+              </p>
+
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>
+                  Eat a balanced diet with plenty of vegetables, fruits,
+                  protein and iron-rich foods
+                </li>
+                <li>Stay physically active, even with a daily walk</li>
+                <li>Maintain a healthy weight</li>
+                <li>Sleep well and manage stress</li>
+                <li>Practise good intimate hygiene</li>
+                <li>Take prescribed supplements regularly during pregnancy</li>
+                <li>Never ignore changes in your cycle or body</li>
+              </ul>
+
+              <p className="mt-4 text-gray-700">
+                Dr. Priyanka provides practical, personalised advice on these
+                areas during consultation.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Serving Women from Civil Lines and Across Moradabad
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Patients visit the clinic from Civil Lines, Moradabad city and
+                nearby areas for gynaecology and pregnancy care. Whether you
+                are a student, a working professional, a newly married woman,
+                an expecting mother or a woman approaching menopause, you will
+                find respectful, expert care that fits your needs.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                What Patients Value Most
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Women choose a gynaecologist they can trust. They look for a
+                doctor who listens carefully, explains patiently, respects
+                privacy and offers treatment that is honest and practical.
+                These are the principles that guide every consultation at this
+                clinic. Your comfort, understanding and health always come
+                first.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Book Your Appointment Today
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Your health deserves attention, respect and expert care. If you
+                are looking for the best gynaecologist in Civil Lines,
+                Moradabad, take the first step today. A single conversation can
+                bring clarity and relief.
+              </p>
+
+              <div className="rounded-2xl bg-[#F8F4EA] p-8 text-black">
+                <div className="mb-6 space-y-4">
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
                     <div>
-                      <h3 className="mb-2 text-lg font-bold text-[#74122E]">
-                        {step.title}
-                      </h3>
-                      <p className="leading-7 text-gray-600">
-                        {step.description}
+                      <p className="font-semibold">Call Now</p>
+                      <a
+                        href="tel:+919079765578"
+                        className="hover:underline"
+                      >
+                        +91 90797 65578
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">WhatsApp</p>
+                      <a
+                        href="https://wa.me/918979670705"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:underline"
+                      >
+                        +91 89796 70705
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Mail className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Email</p>
+                      <a
+                        href="mailto:drpriyankagynaec@gmail.com"
+                        className="break-all hover:underline"
+                      >
+                        drpriyankagynaec@gmail.com
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <MapPin className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Clinic Address</p>
+                      <p>
+                        A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar
+                        Pradesh 244001
                       </p>
                     </div>
                   </div>
-                ))}
-              </div>
 
-              <p className="rounded-xl bg-[#FCEEF2] p-5 leading-8 text-[#74122E]">
-                Most visits involve talking and, if needed, a brief
-                examination. An internal examination is not always necessary.
-                Any examination should be explained and performed with your
-                consent.
-              </p>
-            </section>
-
-            {/* Comfort Tips */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Tips to Feel More Comfortable
-              </h2>
-
-              <p className="leading-8 text-gray-600">
-                It is normal to feel nervous before a gynaecologist
-                appointment, especially if it is your first visit. These
-                simple steps may help:
-              </p>
-
-              <div className="space-y-3">
-                {comfortTips.map((tip) => (
-                  <div
-                    key={tip}
-                    className="flex items-start gap-3 rounded-lg bg-gray-50 p-4"
-                  >
-                    <Heart
-                      size={19}
-                      className="mt-1 shrink-0 text-[#8F1738]"
-                    />
-                    <p className="leading-7 text-gray-700">{tip}</p>
-                  </div>
-                ))}
-              </div>
-            </section>
-
-            {/* Different Appointment Needs */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Appointments for Different Needs
-              </h2>
-
-              <p className="leading-8 text-gray-600">
-                Women may visit a gynaecologist for different reasons at
-                different stages of life. The consultation is guided by your
-                age, symptoms and health requirements.
-              </p>
-
-              <div className="grid gap-4 sm:grid-cols-2">
-                {appointmentTypes.map((item) => (
-                  <article
-                    key={item.title}
-                    className="rounded-xl border border-gray-200 p-5"
-                  >
-                    <h3 className="mb-2 font-bold text-[#74122E]">
-                      {item.title}
-                    </h3>
-                    <p className="text-sm leading-7 text-gray-600">
-                      {item.description}
-                    </p>
-                  </article>
-                ))}
-              </div>
-            </section>
-
-            {/* After Visit */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                After Your Visit
-              </h2>
-
-              <p className="leading-8 text-gray-600">
-                Following your care plan and attending follow-up visits can
-                help you manage your health. After the consultation:
-              </p>
-
-              <div className="rounded-2xl border border-gray-200 p-6">
-                <ul className="space-y-4">
-                  {afterVisit.map((item) => (
-                    <li key={item} className="flex items-start gap-3">
-                      <ShieldCheck
-                        size={19}
-                        className="mt-1 shrink-0 text-[#8F1738]"
-                      />
-                      <span className="leading-7 text-gray-700">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </section>
-
-            {/* Why Choose */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Why Women Choose Dr. Priyanka Gynaec
-              </h2>
-
-              <p className="leading-8 text-gray-600">
-                Choosing a gynaecologist is a personal decision. Dr. Priyanka
-                Gynaec presents a women&apos;s healthcare practice with
-                services and facilities for different stages of life.
-              </p>
-
-              <div className="grid gap-4 sm:grid-cols-2">
-                {[
-                  "A doctor who listens patiently and explains clearly",
-                  "A wide range of women's health services in one place",
-                  "Advanced facilities, including 3D and 4D ultrasound and 3D laparoscopy",
-                  "Fertility, pregnancy and paediatric care in the same practice",
-                  "Continuity, with a team that knows your history",
-                  "A private, respectful environment",
-                ].map((item) => (
-                  <div
-                    key={item}
-                    className="flex items-start gap-3 rounded-xl bg-gray-50 p-4"
-                  >
-                    <Award
-                      size={20}
-                      className="mt-1 shrink-0 text-[#8F1738]"
-                    />
-                    <p className="leading-7 text-gray-700">{item}</p>
-                  </div>
-                ))}
-              </div>
-            </section>
-
-            {/* Contact CTA */}
-            <section className="space-y-5 rounded-2xl bg-[#F8F4F6] p-6 sm:p-8">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Book Your Gynaecologist Appointment Today
-              </h2>
-
-              <p className="leading-8 text-gray-700">
-                If you are looking for a gynaecologist appointment near Civil
-                Lines, Moradabad, contact Dr. Priyanka Gynaec to ask about
-                consultation availability. You can call, send a WhatsApp
-                message or use the website appointment option.
-              </p>
-
-              <div className="flex flex-wrap gap-3">
-                <a
-                  href="tel:+919079765578"
-                  className="inline-flex items-center gap-2 rounded-lg bg-[#8F1738] px-6 py-3 font-semibold text-white transition hover:bg-[#74122E]"
-                >
-                  <Phone size={18} />
-                  Call for Appointment
-                </a>
-
-                <a
-                  href="https://wa.me/918979670705"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-lg border border-[#8F1738] px-6 py-3 font-semibold text-[#8F1738] transition hover:bg-white"
-                >
-                  WhatsApp Now
-                </a>
-              </div>
-            </section>
-
-            {/* Location */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Location and Contact
-              </h2>
-
-              <p className="leading-8 text-gray-600">
-                Dr. Priyanka Gynaec is located at A2, near Old Roadways, Gandhi
-                Nagar, Moradabad, Uttar Pradesh 244001. The clinic is
-                accessible to women from Civil Lines and nearby areas.
-              </p>
-
-              <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
-                <h3 className="mb-5 text-xl font-bold text-[#74122E]">
-                  Dr. Priyanka Pachauri
-                </h3>
-
-                <div className="space-y-4">
                   <div className="flex items-start gap-3">
-                    <MapPin
-                      size={20}
-                      className="mt-1 shrink-0 text-[#8F1738]"
-                    />
-                    <p className="leading-7 text-gray-600">
-                      A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar
-                      Pradesh – 244001
-                    </p>
+                    <Globe className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Website</p>
+                      <a
+                        href="https://www.gynaecologistmoradabad.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="break-all hover:underline"
+                      >
+                        www.gynaecologistmoradabad.com
+                      </a>
+                    </div>
                   </div>
-
-                  <a
-                    href="tel:+919079765578"
-                    className="flex items-center gap-3 text-gray-600 hover:text-[#8F1738]"
-                  >
-                    <Phone size={19} className="text-[#8F1738]" />
-                    +91 90797 65578
-                  </a>
-
-                  <a
-                    href="mailto:drpriyankagynaec@gmail.com"
-                    className="flex items-center gap-3 break-all text-gray-600 hover:text-[#8F1738]"
-                  >
-                    <Mail size={19} className="shrink-0 text-[#8F1738]" />
-                    drpriyankagynaec@gmail.com
-                  </a>
-
-                  <a
-                    href="https://www.gynaecologistmoradabad.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-3 break-all text-gray-600 hover:text-[#8F1738]"
-                  >
-                    <Globe size={19} className="shrink-0 text-[#8F1738]" />
-                    www.gynaecologistmoradabad.com
-                  </a>
                 </div>
 
-                <div className="mt-6 flex flex-wrap gap-3">
-                  <a
-                    href="tel:+919079765578"
-                    className="rounded-lg bg-[#8F1738] px-5 py-3 font-semibold text-white transition hover:bg-[#74122E]"
+                <div className="flex flex-wrap gap-4">
+                  <Link
+                    href="/contact"
+                    className="rounded-lg bg-white px-6 py-3 font-semibold text-green-800 transition hover:bg-green-50"
                   >
-                    Call Now
-                  </a>
-                  <a
-                    href="https://wa.me/918979670705"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="rounded-lg border border-[#8F1738] px-5 py-3 font-semibold text-[#8F1738] transition hover:bg-[#FCEEF2]"
+                    <Phone className="mr-2 inline" size={18} />
+                    Book Appointment
+                  </Link>
+
+                  <Link
+                    href="/services"
+                    className="rounded-lg border-2 border-white px-6 py-3 font-semibold transition hover:bg-green-600"
                   >
-                    WhatsApp
-                  </a>
+                    Explore Services
+                  </Link>
                 </div>
               </div>
             </section>
 
-            {/* FAQs */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Frequently Asked Questions (FAQs)
+            <section className="mb-12">
+              <h2 className="mb-6 font-serif text-3xl text-gray-900">
+                Frequently Asked Questions (FAQ)
               </h2>
 
-              <div className="space-y-4">
+              <div className="space-y-5">
                 {faqs.map((faq) => (
                   <article
                     key={faq.q}
-                    className="rounded-xl border border-gray-200 p-5"
+                    className="rounded-lg border border-gray-200 p-5"
                   >
-                    <h3 className="mb-2 text-lg font-bold text-[#74122E]">
+                    <h3 className="mb-2 font-semibold text-gray-900">
                       {faq.q}
                     </h3>
-                    <p className="leading-7 text-gray-600">{faq.a}</p>
+                    <p className="text-gray-700">{faq.a}</p>
                   </article>
                 ))}
               </div>
             </section>
 
-            {/* Final CTA */}
-            <section className="rounded-2xl bg-[#8F1738] p-7 text-center text-white sm:p-9">
-              <h2 className="text-2xl font-bold">
-                Take the First Step Towards Better Women&apos;s Health
-              </h2>
-              <p className="mx-auto mt-3 max-w-2xl leading-7 text-white/90">
-                Book a consultation with Dr. Priyanka Pachauri at Dr. Priyanka
-                Gynaec near Civil Lines, Moradabad. Get guidance for your
-                concerns in a private and respectful setting.
-              </p>
-
-              <div className="mt-6 flex flex-wrap justify-center gap-3">
-                <a
-                  href="tel:+919079765578"
-                  className="inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3 font-semibold text-[#8F1738] transition hover:bg-gray-100"
-                >
-                  <Phone size={18} />
-                  Call Now
-                </a>
-                <a
-                  href="https://wa.me/918979670705"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-lg border border-white px-6 py-3 font-semibold text-white transition hover:bg-white/10"
-                >
-                  WhatsApp Us
-                </a>
+            <section className="mb-12">
+              <div className="rounded-2xl bg-[#F8F4EA] p-8 text-black">
+                <div className="flex items-start gap-3">
+                  <Shield className="mt-1 shrink-0" size={20} />
+                  <div>
+                    <p className="font-semibold">Disclaimer</p>
+                    <p className="text-sm text-gray-600">
+                      This content is for general information and does not
+                      replace personal medical advice. Please consult a
+                      qualified doctor for diagnosis and treatment.
+                    </p>
+                  </div>
+                </div>
               </div>
             </section>
           </div>
 
-          {/* Sidebar */}
           <aside className="order-2 w-full lg:w-[380px] xl:w-[420px]">
             <div className="space-y-6 lg:sticky lg:top-28">
               <LandingEnquiryForm />
-
-              <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
-                <h3 className="mb-4 text-xl font-bold text-[#74122E]">
-                  Need an Appointment?
-                </h3>
-                <p className="mb-5 leading-7 text-gray-600">
-                  Contact the clinic to enquire about your consultation and
-                  preferred appointment time.
-                </p>
-
-                <a
-                  href="tel:+919079765578"
-                  className="mb-3 flex w-full items-center justify-center gap-2 rounded-lg bg-[#8F1738] px-5 py-3 font-semibold text-white transition hover:bg-[#74122E]"
-                >
-                  <Phone size={18} />
-                  +91 90797 65578
-                </a>
-
-                <a
-                  href="https://wa.me/918979670705"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex w-full items-center justify-center rounded-lg border border-[#8F1738] px-5 py-3 font-semibold text-[#8F1738] transition hover:bg-[#FCEEF2]"
-                >
-                  WhatsApp Appointment
-                </a>
-              </div>
-
-              <div className="rounded-2xl bg-[#F8F4F6] p-6">
-                <h3 className="mb-4 text-lg font-bold text-[#74122E]">
-                  Quick Links
-                </h3>
-                <div className="space-y-3">
-                  <Link
-                    href="/services"
-                    className="block text-gray-700 transition hover:text-[#8F1738]"
-                  >
-                    Our Services
-                  </Link>
-                  <Link
-                    href="/contact"
-                    className="block text-gray-700 transition hover:text-[#8F1738]"
-                  >
-                    Contact Us
-                  </Link>
-                </div>
-              </div>
             </div>
           </aside>
         </div>

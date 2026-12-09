@@ -1,505 +1,652 @@
-
 import Link from "next/link";
-import { Phone, MapPin, Mail, Globe } from "lucide-react";
+import {
+  Award,
+  Globe,
+  Mail,
+  MapPin,
+  Phone,
+} from "lucide-react";
 import LandingEnquiryForm from "@/components/LandingEnquiryForm";
 import Banner from "./Banner";
 
-const faqs = [
-  {
-    q: "Who is a PCOS specialist near Katghar, Moradabad?",
-    a: "Dr. Priyanka Pachauri of Dr. Priyanka Gynaec provides PCOS evaluation, treatment and fertility care for patients from Katghar and across Moradabad.",
-  },
-  {
-    q: "What are the first signs of PCOS?",
-    a: "Irregular periods, acne, excess facial or body hair, weight gain and difficulty conceiving are common signs, though they vary between women.",
-  },
-  {
-    q: "Can PCOS be cured?",
-    a: "PCOS is a long-term condition, but symptoms can be managed very well with lifestyle changes, medication and regular follow-up.",
-  },
-  {
-    q: "Can I get pregnant if I have PCOS?",
-    a: "Yes, many women with PCOS conceive naturally or with treatment such as ovulation induction. Your doctor will guide you on the best approach.",
-  },
-  {
-    q: "Does PCOS always cause weight gain?",
-    a: "No. Many women with PCOS are of normal weight, though weight gain is common and can worsen symptoms.",
-  },
-  {
-    q: "Is PCOS the same as PCOD?",
-    a: "The terms are often used interchangeably in everyday conversation. Your doctor will explain the diagnosis and what it means for your treatment.",
-  },
-  {
-    q: "What diet is best for PCOS?",
-    a: "A balanced diet with vegetables, fruit, whole grains, pulses and adequate protein, with limited sugary and highly refined foods. Your doctor can personalise this.",
-  },
-  {
-    q: "Will I need IVF for PCOS?",
-    a: "Not always. Many women conceive with lifestyle changes and ovulation induction. IVF is considered when other treatments do not work or other factors are present.",
-  },
-  {
-    q: "Does PCOS increase the risk of diabetes?",
-    a: "It can, because of insulin resistance, so periodic blood sugar checks and a healthy lifestyle are important.",
-  },
-  {
-    q: "How do I book an appointment?",
-    a: "Call +91 90797 65578, message on WhatsApp at +91 89796 70705, or use the Book Appointment option on the clinic website.",
-  },
-];
+export default function PcosSpecialistKatghar() {
+  const faqs = [
+    {
+      q: "Who is a good PCOS specialist in Katghar, Moradabad?",
+      a: "Dr. Priyanka is a lady gynaecologist in Moradabad who diagnoses and treats PCOS and PCOD with personalised care for periods, weight, skin, hair and fertility.",
+    },
+    {
+      q: "Is PCOS curable?",
+      a: "PCOS is a long-term condition that cannot usually be removed completely, but it can be controlled very effectively. With proper treatment and lifestyle changes, symptoms improve and many women lead healthy lives.",
+    },
+    {
+      q: "Are PCOS and PCOD the same?",
+      a: "The terms are often used interchangeably in everyday talk. Your doctor will explain your exact diagnosis and what it means for your treatment.",
+    },
+    {
+      q: "Can I get pregnant if I have PCOS?",
+      a: "Yes. Many women with PCOS conceive, sometimes naturally and sometimes with treatment. Early consultation and monitoring improve the chances.",
+    },
+    {
+      q: "Do I need medicines for PCOS, or is diet enough?",
+      a: "It depends on your symptoms and goals. Some women improve with lifestyle changes alone, while others need medicines as well. Your doctor will advise what suits you.",
+    },
+    {
+      q: "Can thin women have PCOS?",
+      a: "Yes. PCOS can occur in women of normal or low weight, so irregular periods should always be evaluated.",
+    },
+    {
+      q: "Will PCOS affect my periods forever?",
+      a: "With treatment and lifestyle management, many women achieve regular or more predictable cycles.",
+    },
+    {
+      q: "Can PCOS cause hair fall and acne?",
+      a: "Yes. Raised androgen levels can cause acne, scalp hair thinning and excess facial hair. These can be treated, though improvement takes time.",
+    },
+    {
+      q: "When should I see a doctor for irregular periods?",
+      a: "If your periods are often delayed, missed or very infrequent, or if you also have acne, hair changes or weight gain, it is wise to consult a gynaecologist.",
+    },
+    {
+      q: "What should I bring to my appointment?",
+      a: "Bring previous reports, ultrasound scans, current medicines and a note of your last few period dates.",
+    },
+  ];
 
-export default function PCOSSpecialistKatgharMoradabad() {
   return (
     <main className="bg-white">
       <Banner />
 
-      <section className="section-width mx-auto px-4 py-12 lg:py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
+      <section className="px-4 py-12 sm:px-6 lg:px-8">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 lg:grid-cols-[1fr_380px] xl:grid-cols-[1fr_420px]">
           {/* Main Content */}
-          <article className="lg:col-span-2 space-y-8 text-gray-700 leading-8">
-            <div>
-              <h1 className="text-3xl md:text-4xl font-bold text-gray-900 leading-tight mb-5">
-                PCOS Specialist in Katghar Moradabad – Dr. Priyanka Pachauri
+          <div className="order-1 min-w-0 space-y-10">
+            {/* Introduction */}
+            <section>
+              <h1 className="mb-5 text-3xl font-bold leading-tight text-[#74122E] sm:text-4xl">
+                PCOS Specialist in Katghar, Moradabad: Expert, Personalised
+                Care for PCOS and PCOD
               </h1>
 
-              <p className="mb-4">
-                Irregular periods, stubborn weight gain, acne, unwanted facial
-                hair and difficulty conceiving can leave many women feeling
-                confused and alone. Often these symptoms point to one common
-                hormonal condition: <strong>polycystic ovary syndrome (PCOS)</strong>.
-                It affects women of many ages, yet it is also one of the most
-                treatable causes of difficulty in conceiving.
+              <p className="mb-4 leading-8 text-gray-700">
+                Irregular periods, sudden weight gain, stubborn acne, unwanted
+                facial hair, thinning hair and difficulty in conceiving can
+                leave you confused, frustrated and worried. If these problems
+                sound familiar, you may be dealing with PCOS. If you are
+                looking for a PCOS specialist in Katghar, Moradabad, Dr.
+                Priyanka offers careful diagnosis, practical guidance and
+                effective, personalised treatment in a warm and confidential
+                setting.
               </p>
 
-              <p>
-                If you live in Katghar or nearby areas of Moradabad,{" "}
-                <strong>Dr. Priyanka Pachauri</strong> of Dr. Priyanka Gynaec
-                offers personalised PCOS care, from diagnosis and lifestyle
-                guidance to ovulation induction and fertility treatment. The
-                clinic follows the philosophy{" "}
-                <strong>&quot;Her Health First,&quot;</strong> so your symptoms,
-                your goals and your story guide the plan.
+              <p className="leading-8 text-gray-700">
+                PCOS is one of the most common hormonal conditions in women,
+                yet many suffer for years without proper answers. The
+                reassuring truth is that PCOS can be managed. With the right
+                plan, many women regain regular cycles, improve their skin and
+                weight, and go on to conceive and have healthy pregnancies.
               </p>
-            </div>
+            </section>
 
-            <div>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">
+            {/* What Is PCOS */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
                 What Is PCOS?
               </h2>
-              <p className="mb-4">
-                PCOS is a hormonal condition in which the ovaries may not
-                release eggs regularly, and levels of certain hormones,
-                especially androgens (often called &quot;male hormones,&quot;
-                though all women have small amounts), may be higher than usual.
-                Insulin resistance is also common and plays a major role.
-              </p>
-              <p>
-                The word &quot;polycystic&quot; can be misleading. The ovaries
-                may show many small follicles on ultrasound, but these are not
-                harmful cysts in the usual sense. Some women with PCOS do not
-                have polycystic-looking ovaries at all, and some women with such
-                ovaries do not have PCOS.
-              </p>
-            </div>
 
-            <div>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                Common Symptoms of PCOS
-              </h2>
-              <p className="mb-4">
-                Symptoms vary from woman to woman and may include:
+              <p className="mb-4 leading-8 text-gray-700">
+                Polycystic ovary syndrome, commonly called PCOS or PCOD, is a
+                hormonal condition in which the bodys balance of reproductive
+                hormones is disturbed. In many women, this leads to irregular
+                ovulation, higher levels of male-type hormones (androgens) and,
+                often, resistance to the action of insulin.
               </p>
-              <ul className="list-disc pl-6 space-y-2">
-                <li>Irregular, infrequent or absent periods</li>
-                <li>Very heavy or prolonged periods in some women</li>
-                <li>Difficulty conceiving</li>
-                <li>Acne and oily skin</li>
-                <li>Excess hair growth on the face, chest or abdomen</li>
-                <li>Thinning hair on the scalp</li>
-                <li>Weight gain, especially around the abdomen</li>
-                <li>Dark, velvety patches of skin on the neck or underarms</li>
-                <li>Mood changes, tiredness and low confidence</li>
+
+              <p className="leading-8 text-gray-700">
+                Despite the name, PCOS is not simply about cysts. Many women
+                with PCOS have ovaries with multiple small follicles, but
+                diagnosis depends on a combination of symptoms, hormone levels
+                and ultrasound findings, assessed by a doctor.
+              </p>
+            </section>
+
+            {/* Symptoms */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Common Signs and Symptoms of PCOS
+              </h2>
+
+              <p className="mb-4 leading-8 text-gray-700">
+                PCOS looks different in every woman. You may notice some or
+                many of these signs:
+              </p>
+
+              <ul className="list-disc space-y-2 pl-6 leading-7 text-gray-700">
+                <li>Irregular, delayed or missed periods</li>
+                <li>
+                  Very few periods in a year, or sometimes very heavy bleeding
+                </li>
+                <li>
+                  Weight gain, especially around the abdomen, or difficulty
+                  losing weight
+                </li>
+                <li>Acne, oily skin or pimples that do not settle</li>
+                <li>Excess hair on the face, chest or abdomen</li>
+                <li>Hair thinning or hair fall on the scalp</li>
+                <li>
+                  Darkening of skin around the neck, underarms or groin
+                </li>
+                <li>Difficulty in conceiving</li>
+                <li>Mood swings, low energy and tiredness</li>
+                <li>Sleep problems</li>
               </ul>
-              <p className="mt-4">
-                Having one symptom does not automatically mean PCOS. A proper
-                evaluation is needed.
-              </p>
-            </div>
 
-            <div>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                How Is PCOS Diagnosed?
-              </h2>
-              <p className="mb-4">
-                There is no single test for PCOS. Diagnosis is usually based on
-                a combination of:
+              <p className="mt-4 leading-8 text-gray-700">
+                If you have even a few of these, a proper evaluation is
+                worthwhile. Early diagnosis makes treatment easier and helps
+                prevent long-term complications.
               </p>
-              <ul className="list-disc pl-6 space-y-2">
-                <li>Your menstrual history and symptoms</li>
+            </section>
+
+            {/* Why Choose */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Why Choose Dr. Priyanka as Your PCOS Specialist in Katghar,
+                Moradabad?
+              </h2>
+
+              <p className="mb-4 leading-8 text-gray-700">
+                PCOS is a long-term condition, so the doctor you choose becomes
+                a partner in your health. Women who consult Dr. Priyanka value:
+              </p>
+
+              <ul className="list-disc space-y-3 pl-6 leading-7 text-gray-700">
                 <li>
-                  Physical examination, including signs of excess androgen
+                  <strong>Careful diagnosis.</strong> Your symptoms, cycle
+                  history, examination, blood tests and ultrasound are reviewed
+                  together to confirm PCOS and rule out other causes.
                 </li>
                 <li>
-                  Blood tests for hormones, thyroid function, blood sugar and
-                  other markers as advised
+                  <strong>Treatment tailored to your goals.</strong> The plan
+                  differs for a teenager, a woman who wants to conceive soon,
+                  and one who wants regular cycles and healthy weight first.
                 </li>
                 <li>
-                  Ultrasound of the ovaries and uterus. The clinic uses a
-                  Voluson E22 3D/4D ultrasound machine for detailed imaging
+                  <strong>Practical lifestyle guidance.</strong> Diet and
+                  exercise advice is realistic and suited to your daily
+                  routine, not a rigid chart you cannot follow.
+                </li>
+                <li>
+                  <strong>A complete approach.</strong> Periods, skin, hair,
+                  weight, fertility and emotional wellbeing are all addressed.
+                </li>
+                <li>
+                  <strong>Patient listening.</strong> You are given time to
+                  share your worries and ask questions without judgement.
+                </li>
+                <li>
+                  <strong>A lady doctor for comfort.</strong> Many women prefer
+                  discussing hormonal and intimate concerns with a female
+                  gynaecologist.
+                </li>
+                <li>
+                  <strong>Easy access from Katghar.</strong> The clinic is
+                  convenient for patients from Katghar and nearby areas of
+                  Moradabad, which helps when regular follow-up is needed.
                 </li>
               </ul>
-              <p className="mt-4">
-                Other conditions, such as thyroid problems or raised prolactin,
-                can mimic PCOS, so they are checked before a diagnosis is made.
-              </p>
-            </div>
+            </section>
 
-            <div>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                Why PCOS Needs Attention
+            {/* Causes */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                What Causes PCOS?
               </h2>
-              <p className="mb-4">
-                PCOS is not only about periods or pregnancy. If left unmanaged,
-                it may be linked with:
+
+              <p className="mb-4 leading-8 text-gray-700">
+                The exact cause is not fully understood, but several factors
+                are believed to play a role:
               </p>
-              <ul className="list-disc pl-6 space-y-2">
-                <li>Difficulty conceiving</li>
-                <li>Insulin resistance and a higher risk of type 2 diabetes</li>
-                <li>Raised cholesterol and blood pressure</li>
+
+              <ul className="list-disc space-y-3 pl-6 leading-7 text-gray-700">
+                <li>
+                  <strong>Insulin resistance.</strong> The body does not
+                  respond properly to insulin, leading to higher insulin levels
+                  that can increase androgen production.
+                </li>
+                <li>
+                  <strong>Hormonal imbalance.</strong> Changes in reproductive
+                  hormones disturb ovulation.
+                </li>
+                <li>
+                  <strong>Family history.</strong> PCOS often runs in families.
+                </li>
+                <li>
+                  <strong>Weight and lifestyle.</strong> Weight gain,
+                  inactivity and poor sleep can worsen symptoms, although PCOS
+                  can also occur in women of normal weight.
+                </li>
+                <li>
+                  <strong>Stress.</strong> Ongoing stress can affect hormonal
+                  balance.
+                </li>
+              </ul>
+
+              <p className="mt-4 leading-8 text-gray-700">
+                Importantly, PCOS is not caused by anything you did wrong, and
+                it is not a character flaw. It is a medical condition that
+                deserves proper care.
+              </p>
+            </section>
+
+            {/* Diagnosis */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                How PCOS Is Diagnosed
+              </h2>
+
+              <p className="mb-4 leading-8 text-gray-700">
+                There is no single test for PCOS. Dr. Priyanka begins with a
+                detailed discussion of your periods, weight changes, skin and
+                hair concerns, family history and fertility plans. Evaluation
+                may include:
+              </p>
+
+              <ul className="list-disc space-y-2 pl-6 leading-7 text-gray-700">
+                <li>
+                  Physical examination, including weight, blood pressure and
+                  signs of excess hair or acne
+                </li>
+                <li>
+                  Blood tests, such as hormone levels, thyroid tests, blood
+                  sugar and, where needed, cholesterol and other parameters
+                </li>
+                <li>
+                  Pelvic ultrasound to look at the ovaries and uterine lining
+                </li>
+                <li>
+                  Tests to rule out other conditions that can mimic PCOS, such
+                  as thyroid disease or raised prolactin
+                </li>
+              </ul>
+
+              <p className="mt-4 leading-8 text-gray-700">
+                Only the tests that are needed for you are advised, so that
+                diagnosis is accurate without being excessive.
+              </p>
+            </section>
+
+            {/* Treatment */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                PCOS Treatment Options
+              </h2>
+
+              <p className="mb-4 leading-8 text-gray-700">
+                Treatment is built around your symptoms and your life goals.
+                There is no one-size-fits-all solution.
+              </p>
+
+              <div className="space-y-4">
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Lifestyle and Diet Guidance
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Even modest weight loss in women who are overweight can
+                    improve cycles, hormone balance and fertility. Dr. Priyanka
+                    offers practical advice on balanced meals, portion control,
+                    regular activity, sleep and stress management that you can
+                    follow in your own home.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Medicines to Regulate Periods and Hormones
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Depending on your needs, medicines may be used to regulate
+                    cycles, protect the uterine lining and reduce symptoms such
+                    as acne and excess hair growth.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Treatment for Insulin Resistance
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Where insulin resistance or raised blood sugar is present,
+                    appropriate treatment and monitoring help improve both
+                    metabolic health and hormonal balance.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Treatment for Skin and Hair Concerns
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Acne, hair fall and unwanted hair can affect confidence
+                    deeply. Targeted treatment, along with hormonal management,
+                    can bring visible improvement over time. Patience and
+                    consistency are important, as results take time.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Fertility Treatment for Women with PCOS
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    If you wish to conceive, medicines that help the ovaries
+                    release eggs, along with timing guidance and monitoring,
+                    can improve the chances of pregnancy. If needed, further
+                    options are discussed step by step.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Long-Term Follow-Up
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    PCOS needs periodic review. Regular follow-up allows
+                    treatment to be adjusted and helps monitor blood sugar,
+                    cholesterol, blood pressure and weight over the years.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            {/* PCOS and Pregnancy */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                PCOS and Pregnancy: Hope for Motherhood
+              </h2>
+
+              <p className="mb-4 leading-8 text-gray-700">
+                Many women with PCOS worry about whether they will be able to
+                have a baby. PCOS can make ovulation irregular, which may delay
+                pregnancy, but it does not mean you cannot conceive. With the
+                right treatment, healthy lifestyle changes and professional
+                monitoring, a large number of women with PCOS conceive and
+                deliver healthy babies.
+              </p>
+
+              <p className="leading-8 text-gray-700">
+                Women with PCOS may have a higher chance of certain pregnancy
+                complications, such as gestational diabetes and high blood
+                pressure, so early antenatal care and regular monitoring are
+                valuable. If you are planning pregnancy, a preconception
+                consultation helps you prepare in advance.
+              </p>
+            </section>
+
+            {/* Long-Term Risks */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Possible Long-Term Risks If PCOS Is Left Untreated
+              </h2>
+
+              <p className="mb-4 leading-8 text-gray-700">
+                Ignoring PCOS can allow the condition to progress silently.
+                Over time, untreated PCOS may be linked with:
+              </p>
+
+              <ul className="list-disc space-y-2 pl-6 leading-7 text-gray-700">
+                <li>Type 2 diabetes and insulin resistance</li>
+                <li>High blood pressure and raised cholesterol</li>
+                <li>Fertility problems</li>
                 <li>
                   Thickening of the uterine lining due to infrequent periods
                 </li>
-                <li>Pregnancy complications such as gestational diabetes</li>
-                <li>Emotional strain, anxiety and low mood</li>
+                <li>Sleep apnoea</li>
+                <li>Anxiety, low mood and reduced self-confidence</li>
               </ul>
-              <p className="mt-4">
-                With regular follow-up and the right plan, these risks can be
-                reduced.
-              </p>
-            </div>
 
-            <div>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                PCOS Treatment at Dr. Priyanka Gynaec
+              <p className="mt-4 leading-8 text-gray-700">
+                Early treatment and regular follow-up greatly reduce these
+                risks.
+              </p>
+            </section>
+
+            {/* Habits */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Everyday Habits That Support PCOS Management
               </h2>
-              <p>
-                There is no single cure for PCOS, but symptoms can be managed
-                very effectively. Treatment depends on whether your main
-                concern is irregular periods, skin and hair changes, weight, or
-                getting pregnant.
-              </p>
-            </div>
 
-            <div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">
-                Lifestyle Changes
-              </h3>
-              <p className="mb-4">
-                For many women, lifestyle is the foundation of treatment.
-              </p>
-              <ul className="list-disc pl-6 space-y-2">
+              <ul className="list-disc space-y-2 pl-6 leading-7 text-gray-700">
                 <li>
-                  <strong>Balanced diet:</strong> Whole grains, vegetables,
-                  fruit, pulses and adequate protein, with fewer sugary drinks
-                  and highly refined foods.
+                  Eat regular, balanced meals with vegetables, fruits, protein
+                  and whole grains
                 </li>
+                <li>Choose lower-sugar and less processed foods</li>
+                <li>Walk, exercise or practise yoga on most days</li>
+                <li>Aim for healthy sleep of seven to eight hours</li>
                 <li>
-                  <strong>Regular physical activity:</strong> Brisk walking,
-                  yoga, strength training or other exercise you enjoy and can
-                  sustain.
+                  Manage stress through relaxation, hobbies or talking to
+                  someone you trust
                 </li>
-                <li>
-                  <strong>Gradual weight management:</strong> Even modest
-                  weight loss may help restore regular ovulation in women who
-                  are overweight.
-                </li>
-                <li>
-                  <strong>Good sleep and stress management:</strong> Both
-                  affect hormones.
-                </li>
-                <li>
-                  <strong>Avoiding smoking:</strong> It worsens hormonal and
-                  metabolic health.
-                </li>
+                <li>Avoid crash diets and unsupervised supplements</li>
+                <li>Track your periods in a diary or app</li>
+                <li>Attend follow-up visits even when you feel better</li>
               </ul>
-              <p className="mt-4">
-                Please avoid crash diets or unproven supplements. Your doctor
-                can guide you on a realistic, sustainable plan.
-              </p>
-            </div>
 
-            <div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">
-                Medication
-              </h3>
-              <p className="mb-4">
-                Depending on your needs, your doctor may suggest:
+              <p className="mt-4 leading-8 text-gray-700">
+                Small, steady changes often make the biggest difference over
+                time.
               </p>
-              <ul className="list-disc pl-6 space-y-2">
-                <li>
-                  Hormonal treatment to regulate periods and protect the
-                  uterine lining
-                </li>
-                <li>
-                  Medicines that improve insulin sensitivity, where appropriate
-                </li>
-                <li>Treatment for acne or excess hair growth</li>
-                <li>
-                  Medicines to induce ovulation if you are trying to conceive
-                </li>
-              </ul>
-              <p className="mt-4">
-                Never start or stop hormonal medicines on your own. They need
-                proper evaluation and monitoring.
-              </p>
-            </div>
+            </section>
 
-            <div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">
-                Ovulation Induction for Pregnancy
-              </h3>
-              <p>
-                If you are trying to conceive, ovulation induction uses
-                medicines to help the ovaries release eggs. Your doctor
-                monitors response with ultrasound and adjusts the plan to lower
-                risks and improve success. Many women with PCOS conceive with
-                lifestyle changes and ovulation induction alone, and the
-                clinic&apos;s fertility services support those who need further
-                help.
-              </p>
-            </div>
-
-            <div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">
-                Advanced Fertility Treatment
-              </h3>
-              <p>
-                When simpler measures do not work, further options may be
-                considered, including IVF. The clinic offers fertility and IVF
-                care with advanced technology, such as time-lapse embryo
-                monitoring and AI-powered semen analysis with DNA integrity
-                testing for male partners. Treatment is tailored to your age,
-                test results and history.
-              </p>
-            </div>
-
-            <div>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                PCOS and Pregnancy
+            {/* Teenagers */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                PCOS in Teenagers and Young Women
               </h2>
-              <p>
-                Many women with PCOS have healthy pregnancies. Some may face a
-                higher chance of gestational diabetes, high blood pressure or
-                miscarriage, so regular antenatal care is important. Dr.
-                Priyanka Pachauri provides structured antenatal services and
-                high-risk pregnancy monitoring, so care can continue under one
-                roof from conception to delivery.
-              </p>
-            </div>
 
-            <div>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                PCOS Is Not Only About Fertility
-              </h2>
-              <p>
-                Not every woman with PCOS wants a baby right now. If your
-                concern is acne, hair growth, weight or irregular periods,
-                treatment is still valuable. Managing PCOS early also protects
-                long-term health, including heart health and diabetes risk.
-              </p>
-            </div>
-
-            <div>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                PCOS in Teenagers
-              </h2>
-              <p>
+              <p className="leading-8 text-gray-700">
                 Irregular periods are common in the first couple of years after
-                a girl&apos;s first period, so a doctor will assess carefully
-                before labelling it as PCOS. Persistent irregular cycles,
-                significant acne, excess hair or rapid weight gain in teenagers
-                should be evaluated. Gentle guidance on diet, activity and
-                emotional support often forms the first step of treatment.
+                menstruation begins, but persistent irregularity with acne,
+                excess hair or weight gain deserves attention. A gentle,
+                parent-friendly consultation provides clear answers and starts
+                healthy habits early, protecting long-term health.
               </p>
-            </div>
+            </section>
 
-            <div>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">
+            {/* Emotional Wellbeing */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
                 Emotional Wellbeing and PCOS
               </h2>
-              <p>
-                Living with visible symptoms and fertility worries can affect
-                confidence and mood. It is common to feel frustrated or
-                anxious. Talking openly with your doctor, family or a trusted
-                friend helps. If low mood or anxiety becomes persistent, please
-                seek support, as emotional health is part of good PCOS care.
+
+              <p className="leading-8 text-gray-700">
+                PCOS affects more than the body. Changes in weight, skin and
+                hair, along with worries about fertility, can lead to stress,
+                low self-esteem and anxiety. These feelings are real and
+                deserve support. Dr. Priyanka listens with empathy and treats
+                you as a whole person, not only a set of reports. You are not
+                alone, and you do not have to manage this by yourself.
               </p>
-            </div>
+            </section>
 
-            <div>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                When Should You See a PCOS Specialist?
+            {/* Serving Area */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Serving Women from Katghar and Across Moradabad
               </h2>
-              <p className="mb-4">
-                Book a consultation if you have:
+
+              <p className="leading-8 text-gray-700">
+                Women from Katghar, Moradabad city and nearby areas visit the
+                clinic for PCOS, menstrual problems, fertility concerns,
+                pregnancy care and routine womens health. Whether you are a
+                student, a working professional, a newly married woman or a
+                mother, you will find respectful, expert care shaped around
+                your needs.
               </p>
-              <ul className="list-disc pl-6 space-y-2">
-                <li>
-                  Periods that come less than every 35 days, more than a few
-                  months apart or not at all
-                </li>
-                <li>Difficulty conceiving after 6 to 12 months of trying</li>
-                <li>Persistent acne, excess hair growth or hair thinning</li>
-                <li>Rapid or unexplained weight gain</li>
-                <li>
-                  A diagnosis of PCOS and uncertainty about the next steps
-                </li>
-                <li>Very heavy or prolonged bleeding</li>
-              </ul>
-            </div>
+            </section>
 
-            <div>
-              <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                Why Women Trust Dr. Priyanka Gynaec
+            {/* Appointment CTA */}
+            <section className="rounded-2xl bg-[#F8F4EA] p-6 sm:p-8">
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Book Your Appointment Today
               </h2>
-              <ul className="list-disc pl-6 space-y-2">
-                <li>A patient-first, listening-focused approach</li>
-                <li>Personalised plans, never one-size-fits-all</li>
-                <li>
-                  Complete support from PCOS diagnosis to fertility treatment,
-                  pregnancy and delivery
-                </li>
-                <li>Advanced imaging and laboratory technology</li>
-                <li>Honest guidance on what is needed and what is not</li>
-              </ul>
-            </div>
 
-            {/* Clinic Address */}
-            <div className="bg-[#F8F4EA] text-black rounded-2xl p-8">
-              <h2 className="text-2xl font-bold mb-4">
-                Clinic Address and Appointments
-              </h2>
-              <p className="mb-5">
-                Dr. Priyanka Gynaec is located at{" "}
-                <strong>
-                  A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh
-                  – 244001
-                </strong>
-                , reachable for patients from Katghar and other parts of the
-                city.
+              <p className="mb-6 leading-8 text-gray-700">
+                Your health deserves attention, respect and expert care. If you
+                are looking for the best gynaecologist in Civil Lines,
+                Moradabad, take the first step today. A single conversation can
+                bring clarity and relief.
               </p>
 
-              <div className="space-y-3">
-                <p className="flex items-center gap-3">
-                  <Phone size={20} />
-                  <strong>Call for appointment:</strong>
-                  <a href="tel:+919079765578" className="hover:underline">
-                    +91 90797 65578
-                  </a>
-                </p>
-                <p className="flex items-center gap-3">
-                  <Phone size={20} />
-                  <strong>WhatsApp:</strong>
-                  <a
-                    href="https://wa.me/918979670705"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:underline"
-                  >
-                    +91 89796 70705
-                  </a>
-                </p>
-                <p className="flex items-center gap-3">
-                  <Mail size={20} />
-                  <strong>Email:</strong>
-                  <a
-                    href="mailto:drpriyankagynaec@gmail.com"
-                    className="hover:underline"
-                  >
-                    drpriyankagynaec@gmail.com
-                  </a>
-                </p>
-                <p className="flex items-center gap-3">
-                  <Globe size={20} />
-                  <strong>Website:</strong>
-                  <a
-                    href="https://www.gynaecologistmoradabad.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:underline"
-                  >
-                    www.gynaecologistmoradabad.com
-                  </a>
-                </p>
+              <div className="flex flex-wrap gap-3">
+                <a
+                  href="tel:+919079765578"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#8F1738] px-6 py-3 font-semibold text-white transition hover:bg-[#74122E]"
+                >
+                  <Phone size={18} />
+                  Call Now
+                </a>
+
+                <a
+                  href="https://wa.me/918979670705"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg border border-[#8F1738] px-6 py-3 font-semibold text-[#8F1738] transition hover:bg-white"
+                >
+                  WhatsApp Us
+                </a>
+              </div>
+            </section>
+
+            {/* Contact Card */}
+            <section className="rounded-2xl bg-[#F8F4EA] p-6 sm:p-8">
+              <h2 className="mb-6 text-2xl font-bold text-[#74122E]">
+                Contact Dr. Priyanka Gynaec
+              </h2>
+
+              <div className="space-y-5">
+                <div className="flex items-start gap-3">
+                  <Award className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Doctor</h3>
+                    <p className="text-gray-700">Dr. Priyanka Pachauri</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <Phone className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Phone</h3>
+                    <a
+                      href="tel:+919079765578"
+                      className="text-gray-700 hover:text-[#8F1738]"
+                    >
+                      +91 90797 65578
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <Phone className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">WhatsApp</h3>
+                    <a
+                      href="https://wa.me/918979670705"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-gray-700 hover:text-[#8F1738]"
+                    >
+                      +91 89796 70705
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <Mail className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Email</h3>
+                    <a
+                      href="mailto:drpriyankagynaec@gmail.com"
+                      className="break-all text-gray-700 hover:text-[#8F1738]"
+                    >
+                      drpriyankagynaec@gmail.com
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <MapPin className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Address</h3>
+                    <p className="text-gray-700">
+                      A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar
+                      Pradesh – 244001
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <Globe className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Website</h3>
+                    <a
+                      href="https://www.gynaecologistmoradabad.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="break-all text-gray-700 hover:text-[#8F1738]"
+                    >
+                      www.gynaecologistmoradabad.com
+                    </a>
+                  </div>
+                </div>
               </div>
 
-              <div className="flex flex-wrap gap-4 mt-7">
+              <div className="mt-8 flex flex-wrap gap-3">
                 <Link
                   href="/contact"
-                  className="inline-flex items-center justify-center bg-[#8F1738] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#74122E] transition"
+                  className="rounded-lg bg-[#8F1738] px-6 py-3 font-semibold text-white transition hover:bg-[#74122E]"
                 >
                   Book Appointment
                 </Link>
+
                 <Link
                   href="/services"
-                  className="inline-flex items-center justify-center border border-[#8F1738] text-[#8F1738] px-6 py-3 rounded-lg font-semibold hover:bg-[#8F1738] hover:text-white transition"
+                  className="rounded-lg border border-[#8F1738] px-6 py-3 font-semibold text-[#8F1738] transition hover:bg-white"
                 >
                   Our Services
                 </Link>
               </div>
-            </div>
+            </section>
 
             {/* FAQs */}
-            <div>
-              <h2 className="text-2xl font-bold text-gray-900 mb-6">
+            <section>
+              <h2 className="mb-6 text-2xl font-bold text-[#74122E]">
                 Frequently Asked Questions (FAQs)
               </h2>
 
-              <div className="space-y-5">
-                {faqs.map((faq, index) => (
-                  <div
+              <div className="space-y-4">
+                {faqs.map((faq) => (
+                  <article
                     key={faq.q}
-                    className="border border-gray-200 rounded-xl p-5"
+                    className="rounded-xl border border-gray-200 p-5"
                   >
-                    <h3 className="font-semibold text-lg text-gray-900 mb-2">
-                      Q{index + 1}. {faq.q}
+                    <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                      {faq.q}
                     </h3>
-                    <p>{faq.a}</p>
-                  </div>
+                    <p className="leading-7 text-gray-700">{faq.a}</p>
+                  </article>
                 ))}
               </div>
-            </div>
-          </article>
+            </section>
+          </div>
 
-          {/* Sidebar */}
-          <aside className="lg:col-span-1">
-            <div className="sticky top-24 space-y-6">
+          {/* Sidebar Enquiry Form */}
+          <aside className="order-2 w-full lg:w-[380px] xl:w-[420px]">
+            <div className="space-y-6 lg:sticky lg:top-28">
               <LandingEnquiryForm />
-
-              <div className="bg-[#F8F4EA] text-black rounded-2xl p-6">
-                <h3 className="text-xl font-bold mb-4">
-                  Dr. Priyanka Gynaec
-                </h3>
-                <p className="flex items-start gap-3 mb-4">
-                  <MapPin size={20} className="mt-1 shrink-0" />
-                  A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh
-                  – 244001
-                </p>
-                <p className="flex items-center gap-3 mb-4">
-                  <Phone size={20} className="shrink-0" />
-                  <a href="tel:+919079765578" className="hover:underline">
-                    +91 90797 65578
-                  </a>
-                </p>
-                <p className="flex items-center gap-3">
-                  <Mail size={20} className="shrink-0" />
-                  <a
-                    href="mailto:drpriyankagynaec@gmail.com"
-                    className="break-all hover:underline"
-                  >
-                    drpriyankagynaec@gmail.com
-                  </a>
-                </p>
-              </div>
             </div>
           </aside>
         </div>

@@ -1,31 +1,28 @@
-
 import React from "react";
-import Banner from "./Banner";
+import Content from "./Content";
 
 // SEO METADATA – Normal Delivery Specialist in Katghar, Moradabad
 export const metadata = {
-  title:
-    "Normal Delivery Specialist in Katghar Moradabad – Dr. Priyanka Pachauri",
+  title: "Normal Delivery Specialist in Katghar Moradabad | Dr. Priyanka",
 
   description:
-    "Looking for a normal delivery specialist in Katghar, Moradabad? Dr. Priyanka Pachauri offers gentle labour support, antenatal care, 3D/4D ultrasound and high-risk care. Call now.",
+    "Looking for a normal delivery specialist in Katghar, Moradabad? Consult Dr. Priyanka for safe, supportive pregnancy care and natural birth guidance. Book your appointment today.",
 
   keywords: [
     "normal delivery specialist in Katghar Moradabad",
-    "normal delivery doctor Moradabad",
-    "normal delivery in Katghar",
-    "painless normal delivery Moradabad",
-    "vaginal delivery doctor Moradabad",
-    "Dr. Priyanka Pachauri",
-    "gynaecologist in Moradabad",
-    "best gynaecologist for delivery Moradabad",
-    "pregnancy and birthing care Moradabad",
-    "antenatal care Moradabad",
-    "high-risk pregnancy doctor Moradabad",
-    "lady doctor for delivery",
-    "maternity care Moradabad",
-    "labour and delivery care",
-    "safe motherhood Moradabad",
+    "normal delivery doctor in Moradabad",
+    "lady doctor for normal delivery in Katghar",
+    "pregnancy doctor in Katghar Moradabad",
+    "natural birth doctor in Moradabad",
+    "antenatal care in Moradabad",
+    "painless normal delivery guidance Moradabad",
+    "safe delivery doctor in Moradabad",
+    "delivery and maternity care Katghar Moradabad",
+    "Dr. Priyanka gynaecologist Moradabad",
+    "pregnancy care near Katghar",
+    "labour and delivery care Moradabad",
+    "postnatal care in Moradabad",
+    "book normal delivery consultation Moradabad",
   ],
 
   authors: [{ name: "Dr. Priyanka Gynaec" }],
@@ -41,30 +38,35 @@ export const metadata = {
   },
 
   openGraph: {
-    title:
-      "Normal Delivery Specialist in Katghar Moradabad – Dr. Priyanka Pachauri",
+    title: "Normal Delivery Specialist in Katghar Moradabad | Dr. Priyanka",
+
     description:
-      "Get antenatal care, labour support, ultrasound and high-risk pregnancy care with Dr. Priyanka Pachauri in Katghar, Moradabad.",
+      "Looking for a normal delivery specialist in Katghar, Moradabad? Consult Dr. Priyanka for safe, supportive pregnancy care and natural birth guidance. Book your appointment today.",
+
     url: "https://www.gynaecologistmoradabad.com/normal-delivery-specialist-in-katghar-moradabad",
+
     siteName: "Dr. Priyanka Gynaec",
     locale: "en_IN",
     type: "website",
+
     images: [
       {
         url: "https://res.cloudinary.com/yu4j3qdc/image/upload/v1788252804/dr.priyanka.log-10kb.jpg",
         width: 1200,
         height: 630,
-        alt: "Dr. Priyanka Pachauri – Normal Delivery Specialist in Katghar, Moradabad",
+        alt: "Normal Delivery Specialist in Katghar Moradabad | Dr. Priyanka",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title:
-      "Normal Delivery Specialist in Katghar Moradabad – Dr. Priyanka Pachauri",
+
+    title: "Normal Delivery Specialist in Katghar Moradabad | Dr. Priyanka",
+
     description:
-      "Antenatal care, labour support and maternity care in Katghar, Moradabad.",
+      "Consult Dr. Priyanka for safe, supportive pregnancy care and natural birth guidance in Katghar, Moradabad. Book your appointment today.",
+
     images: [
       "https://res.cloudinary.com/yu4j3qdc/image/upload/v1788252804/dr.priyanka.log-10kb.jpg",
     ],
@@ -84,7 +86,7 @@ export const metadata = {
 const Page = () => {
   return (
     <div>
-      <Banner />
+      <Content />
     </div>
   );
 };

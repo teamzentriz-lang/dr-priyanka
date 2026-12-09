@@ -1,887 +1,670 @@
-
 import Link from "next/link";
 import {
-  Activity,
   Award,
-  CalendarDays,
-  CheckCircle2,
-  ClipboardList,
   Globe,
-  HeartPulse,
   Mail,
   MapPin,
   Phone,
-  ShieldCheck,
-  Stethoscope,
+  Shield,
 } from "lucide-react";
-
 import LandingEnquiryForm from "@/components/LandingEnquiryForm";
 import Banner from "./Banner";
 
-export default function IrregularPeriodsDoctor() {
+export default function IrregularPeriodsDoctorCivilLines() {
   const faqs = [
     {
-      q: "What is considered an irregular period?",
-      a: "Cycles shorter than 21 days or longer than 35 days, widely varying cycles, skipped periods, or unusually heavy or light bleeding may be considered irregular.",
+      q: "Who is the best irregular periods doctor near Civil Lines, Moradabad?",
+      a: "The best doctor for you is one with relevant experience who listens carefully and explains clearly. Dr. Priyanka provides dedicated care for menstrual problems in Civil Lines, Moradabad. Book a consultation to see if it suits you.",
     },
     {
-      q: "What are the most common causes?",
-      a: "PCOS, thyroid disorders, stress, weight changes, high prolactin, contraceptive changes and perimenopause are common causes of irregular periods.",
-    },
-    {
-      q: "When should I see a doctor?",
-      a: "Consult a doctor if you miss periods for three months, bleed very heavily, experience severe pain, or notice a sudden change in your cycle after years of regular periods.",
-    },
-    {
-      q: "Can stress delay periods?",
-      a: "Yes. Ongoing stress and poor sleep can disturb ovulation and delay or sometimes skip periods.",
-    },
-    {
-      q: "Which tests are done for irregular periods?",
-      a: "Depending on your symptoms, tests may include a pregnancy test, thyroid and prolactin tests, blood sugar, reproductive hormone tests and pelvic ultrasound. Additional tests are recommended only when needed.",
+      q: "How many months of irregular periods is a concern?",
+      a: "If your periods are irregular for three months or more, or you miss periods altogether, it is advisable to see a gynaecologist.",
     },
     {
       q: "Can irregular periods affect fertility?",
-      a: "They can, especially when associated with PCOS or ovulation problems. Many women are able to conceive after identifying and treating the underlying cause.",
+      a: "Sometimes, because they may signal irregular ovulation. The good news is that many causes are treatable. Early evaluation helps.",
     },
     {
-      q: "Can irregular periods be treated without surgery?",
-      a: "Yes. Most cases are managed with lifestyle changes and medicines. Procedures are considered only for specific structural problems when necessary.",
+      q: "Is PCOS curable?",
+      a: "PCOS is a long-term condition, but its symptoms can be managed effectively with lifestyle changes and, when needed, medicines.",
     },
     {
-      q: "How do I book an appointment?",
-      a: "Call +91 90797 65578, message on WhatsApp at +91 89796 70705, or email drpriyankagynaec@gmail.com to book a consultation.",
-    },
-  ];
-
-  const contactDetails = [
-    {
-      icon: Phone,
-      label: "Call",
-      value: "+91 90797 65578",
-      href: "tel:+919079765578",
+      q: "Can stress really delay my periods?",
+      a: "Yes. Stress can disturb the hormones that control your cycle.",
     },
     {
-      icon: Mail,
-      label: "Email",
-      value: "drpriyankagynaec@gmail.com",
-      href: "mailto:drpriyankagynaec@gmail.com",
+      q: "Should I take a pill to get my periods?",
+      a: "Please do not do this without medical advice. Find out why the cycle is disturbed first.",
     },
     {
-      icon: MapPin,
-      label: "Clinic Address",
-      value:
-        "A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh – 244001",
-      href: null,
+      q: "My periods are heavy and I feel weak. What should I do?",
+      a: "Heavy bleeding can cause anaemia. Please consult a doctor soon for evaluation and treatment.",
     },
     {
-      icon: Globe,
-      label: "Website",
-      value: "www.gynaecologistmoradabad.com",
-      href: "https://www.gynaecologistmoradabad.com/",
+      q: "Do I need tests on my first visit?",
+      a: "Not always. The doctor will advise tests based on your symptoms.",
     },
   ];
 
   return (
-    <main className="min-h-screen bg-white">
+    <main className="bg-white">
       <Banner />
 
-      <section className="px-4 py-12 sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 lg:grid-cols-[1fr_380px] xl:grid-cols-[1fr_420px]">
-          {/* Main Article */}
-          <div className="order-1 min-w-0 space-y-10">
-            {/* Introduction */}
-            <section className="space-y-5">
-              <div className="inline-flex items-center gap-2 rounded-full bg-[#F8F4F6] px-4 py-2 text-sm font-semibold text-[#8F1738]">
-                <HeartPulse size={17} />
-                Women's Health & Menstrual Care
-              </div>
-
-              <h1 className="text-3xl font-bold leading-tight text-[#74122E] sm:text-4xl">
-                Irregular Periods Doctor Near Civil Lines, Moradabad: Finding
-                the Cause, Restoring the Cycle
+      <section className="px-6 py-16">
+        <div className="mx-auto flex max-w-7xl flex-col gap-10 lg:flex-row">
+          <div className="order-1 flex-1">
+            <section className="mb-12">
+              <h1 className="mb-4 font-serif text-3xl text-gray-900">
+                Irregular Periods Doctor Near Civil Lines, Moradabad
               </h1>
 
-              <p className="text-base leading-8 text-gray-600">
-                Periods that arrive late, come twice a month or disappear for
-                months can be stressful and confusing. Many women are told to
-                "wait and see" or to try home remedies, and months pass without
-                answers. Your cycle is a sign of your overall health, and a
-                change in its pattern deserves attention. If you are looking
-                for an{" "}
-                <strong className="text-gray-800">
-                  irregular periods doctor near Civil Lines, Moradabad
-                </strong>
-                , Dr. Priyanka Pachauri at Dr. Priyanka Gynaec offers
-                evaluation and treatment for menstrual disorders in a
-                respectful, private setting.
+              <p className="mb-4 font-serif text-xl text-green-800">
+                Understand the Cause. Restore Your Cycle. Consult Dr. Priyanka,
+                Gynaecologist in Moradabad
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Periods that come early, come late, or do not come at all can
+                be confusing and stressful. Maybe you have been told it is
+                normal and to wait. Maybe you have tried home remedies without
+                lasting results. Or maybe you worry about PCOS, thyroid
+                problems or your future fertility.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                You deserve clear answers, not guesswork. If you are looking
+                for an irregular periods doctor near Civil Lines, Moradabad,
+                Dr. Priyanka offers careful evaluation, accurate diagnosis and
+                treatment aimed at the root cause, not only the symptom.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                📞 Book an appointment: +91 90797 65578 | 📍 A2, near Old
+                Roadways, Gandhi Nagar, Civil Lines, Moradabad
               </p>
             </section>
 
-            {/* Website Overview */}
-            <section className="space-y-4">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Website Overview: Dr. Priyanka Gynaec
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                What Are Irregular Periods?
               </h2>
 
-              <p className="leading-8 text-gray-600">
-                The clinic's website describes a women's health and fertility
-                centre guided by the philosophy "Her Health First." Dr.
-                Priyanka Pachauri is presented as a gynaecologist in Moradabad
-                focused on menstrual disorder treatment, antenatal and
-                postnatal care, high-risk pregnancies and laparoscopic
-                surgery. The services list includes fertility and IVF,
-                hysteroscopy, laparoscopic surgery and paediatric care. The
-                clinic also lists 3D and 4D ultrasound. The site stresses
-                listening first and continuity of care, which suits menstrual
-                problems that often need follow-up.
-              </p>
-            </section>
-
-            {/* What Counts */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                What Counts as an Irregular Period?
-              </h2>
-
-              <p className="leading-8 text-gray-600">
-                A typical cycle runs 21 to 35 days from the first day of one
-                period to the first day of the next, with bleeding lasting
-                about three to seven days. Your periods may be irregular if:
+              <p className="mb-4 text-gray-700">
+                A normal menstrual cycle typically lasts between 21 and 35
+                days, though it varies from person to person. Your periods may
+                be considered irregular if:
               </p>
 
-              <ul className="space-y-3">
-                {[
-                  "The gap between periods varies a lot from month to month",
-                  "Cycles are shorter than 21 days or longer than 35 days",
-                  "You skip periods or have none for three months or more",
-                  "Bleeding is much heavier or lighter than usual",
-                  "Periods last longer than seven days",
-                  "You bleed between periods or after intercourse",
-                  "Your periods suddenly change after years of being regular",
-                ].map((item, index) => (
-                  <li key={index} className="flex gap-3 text-gray-600">
-                    <CheckCircle2
-                      size={19}
-                      className="mt-1 shrink-0 text-[#8F1738]"
-                    />
-                    <span className="leading-7">{item}</span>
-                  </li>
-                ))}
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Your cycle is shorter than 21 days or longer than 35 days</li>
+                <li>
+                  The gap between periods keeps changing from month to month
+                </li>
+                <li>You miss periods for several months</li>
+                <li>Bleeding is unusually heavy or very light</li>
+                <li>Periods last longer than 7 days</li>
+                <li>You bleed between periods or after intercourse</li>
+                <li>Periods are accompanied by severe pain</li>
               </ul>
 
-              <p className="leading-8 text-gray-600">
-                Cycles may be irregular in the first few years after periods
-                begin, after childbirth, during breastfeeding and near
-                menopause. Outside these phases, persistent irregularity
-                should be evaluated.
+              <p className="mt-4 text-gray-700">
+                Occasional changes can happen with stress, travel or illness.
+                But repeated irregularity is your bodys signal that something
+                needs attention, and it is worth getting checked.
               </p>
             </section>
 
-            {/* Common Causes */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
                 Common Causes of Irregular Periods
               </h2>
 
-              <div className="grid gap-4 sm:grid-cols-2">
-                {[
-                  {
-                    title: "PCOS",
-                    description:
-                      "One of the most frequent causes in young women. It can bring delayed periods, acne, excess hair growth and weight gain.",
-                  },
-                  {
-                    title: "Thyroid Disorders",
-                    description:
-                      "An underactive or overactive thyroid can alter cycle length and menstrual flow.",
-                  },
-                  {
-                    title: "Stress and Poor Sleep",
-                    description:
-                      "Emotional strain, exam or job pressure and disturbed sleep can delay ovulation.",
-                  },
-                  {
-                    title: "Weight Changes",
-                    description:
-                      "Rapid weight loss or gain, crash dieting and excessive exercise can upset hormones.",
-                  },
-                  {
-                    title: "High Prolactin",
-                    description:
-                      "Excess prolactin can stop ovulation and cause missed periods.",
-                  },
-                  {
-                    title: "Uterine and Ovarian Conditions",
-                    description:
-                      "Fibroids, polyps, endometriosis and ovarian cysts can cause unpredictable or heavy bleeding.",
-                  },
-                  {
-                    title: "Contraceptive Changes",
-                    description:
-                      "Starting, stopping or changing hormonal contraception can alter cycles for a few months.",
-                  },
-                  {
-                    title: "Perimenopause",
-                    description:
-                      "Women in their late thirties and forties may notice changing menstrual cycles.",
-                  },
-                ].map((item, index) => (
-                  <div
-                    key={index}
-                    className="rounded-2xl border border-gray-100 bg-[#FAFAFA] p-5 transition hover:border-[#E8C7D1]"
-                  >
-                    <h3 className="mb-2 font-bold text-[#74122E]">
-                      {item.title}
-                    </h3>
-                    <p className="text-sm leading-7 text-gray-600">
-                      {item.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
+              <p className="mb-4 text-gray-700">
+                Finding the cause is the key to the right treatment. Common
+                reasons include:
+              </p>
 
-              <p className="rounded-xl border-l-4 border-[#8F1738] bg-[#F8F4F6] p-4 leading-7 text-gray-700">
-                <strong>Other causes:</strong> Diabetes, insulin resistance,
-                anaemia, pelvic infection and certain medicines. Pregnancy is
-                always the first thing to rule out if a period is late.
+              <ol className="list-decimal space-y-4 pl-5 text-gray-700">
+                <li>
+                  <strong>PCOS / PCOD (Polycystic Ovary Syndrome):</strong> One
+                  of the most common causes in young women. It can also bring
+                  acne, excess facial hair, weight gain, hair thinning and
+                  difficulty conceiving.
+                </li>
+                <li>
+                  <strong>Thyroid disorders:</strong> An underactive or
+                  overactive thyroid can disturb your cycle significantly.
+                </li>
+                <li>
+                  <strong>Hormonal imbalance:</strong> Changes in oestrogen,
+                  progesterone or prolactin levels affect ovulation and
+                  periods.
+                </li>
+                <li>
+                  <strong>Stress and lifestyle:</strong> Chronic stress, poor
+                  sleep, crash diets, sudden weight changes and excessive
+                  exercise can all delay or disrupt periods.
+                </li>
+                <li>
+                  <strong>Weight changes:</strong> Both being overweight and
+                  being underweight can affect hormone balance.
+                </li>
+                <li>
+                  <strong>Fibroids, polyps and endometriosis:</strong> Growths
+                  and conditions of the uterus can cause heavy, painful or
+                  irregular bleeding.
+                </li>
+                <li>
+                  <strong>Perimenopause:</strong> Women in their 40s may notice
+                  changing patterns as they approach menopause.
+                </li>
+                <li>
+                  <strong>Pregnancy and postpartum changes:</strong> A missed
+                  period may mean pregnancy. Periods can also take time to
+                  settle after delivery or while breastfeeding.
+                </li>
+                <li>
+                  <strong>Medicines and contraceptives:</strong> Some
+                  medicines, emergency pills and contraceptives can alter your
+                  cycle.
+                </li>
+                <li>
+                  <strong>Other medical conditions:</strong> Anaemia, diabetes,
+                  and uterine or ovarian conditions can also play a role.
+                </li>
+              </ol>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                When Should You See a Doctor?
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Please consult a gynaecologist if:
+              </p>
+
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Your periods are irregular for 3 months or more</li>
+                <li>You miss periods and pregnancy test is negative</li>
+                <li>
+                  You have very heavy bleeding, such as soaking a pad every 1
+                  to 2 hours
+                </li>
+                <li>You experience severe period pain affecting daily life</li>
+                <li>You bleed between periods or after menopause</li>
+                <li>
+                  You have excess facial hair, acne or rapid weight gain along
+                  with irregular periods
+                </li>
+                <li>
+                  You are trying to conceive and your cycles are unpredictable
+                </li>
+                <li>
+                  You are a young girl whose periods have not started by age 15
+                </li>
+              </ul>
+
+              <p className="mt-4 text-gray-700">
+                Do not wait or ignore it. Early treatment is simpler, and it
+                protects your long-term health and fertility.
               </p>
             </section>
 
-            {/* Warning Symptoms */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Symptoms That Deserve Prompt Attention
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Why Choose Dr. Priyanka for Irregular Periods Treatment in
+                Moradabad?
               </h2>
 
-              <p className="leading-8 text-gray-600">
-                See a doctor soon if you have any of the following symptoms:
-              </p>
-
-              <div className="rounded-2xl border border-red-100 bg-red-50/50 p-5">
-                <ul className="space-y-3">
-                  {[
-                    "No period for three months when you are not pregnant",
-                    "Bleeding that soaks a pad every one to two hours",
-                    "Severe pelvic pain",
-                    "Bleeding between periods or after intercourse",
-                    "Any bleeding after menopause",
-                    "Facial hair growth, severe acne or scalp hair thinning",
-                    "Unexplained tiredness, dizziness or breathlessness",
-                    "Difficulty in conceiving after a year of trying",
-                  ].map((item, index) => (
-                    <li key={index} className="flex gap-3 text-gray-700">
-                      <ShieldCheck
-                        size={19}
-                        className="mt-1 shrink-0 text-[#8F1738]"
-                      />
-                      <span className="leading-7">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <ol className="list-decimal space-y-4 pl-5 text-gray-700">
+                <li>
+                  <strong>Root-cause treatment, not just a quick fix:</strong>{" "}
+                  Hormone pills may bring a period, but if the underlying cause
+                  is not treated, the problem returns. The focus here is on
+                  finding and treating why your cycle is disturbed.
+                </li>
+                <li>
+                  <strong>A comfortable space to talk openly:</strong> Period
+                  problems can feel awkward to discuss. You will find a
+                  respectful, private and judgement-free environment, whether
+                  you are a teenager, a newly married woman or in midlife.
+                </li>
+                <li>
+                  <strong>Clear explanation in your language:</strong> You will
+                  understand your reports, your diagnosis and your options in
+                  simple Hindi or English.
+                </li>
+                <li>
+                  <strong>Personalised treatment plan:</strong> Your age,
+                  health history, weight, lifestyle and goals, such as planning
+                  pregnancy or not, all shape your treatment.
+                </li>
+                <li>
+                  <strong>Care for every age group:</strong> From teenage girls
+                  to women approaching menopause, we provide guidance at each
+                  stage of life.
+                </li>
+                <li>
+                  <strong>Convenient location in Civil Lines:</strong> Easy to
+                  reach from Civil Lines and nearby areas of Moradabad.
+                </li>
+              </ol>
             </section>
 
-            {/* Evaluation */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                How Irregular Periods Are Evaluated
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Our Services for Menstrual and Hormonal Problems
               </h2>
 
-              <p className="leading-8 text-gray-600">
-                A good consultation starts with listening. Your doctor will
-                ask about your cycle pattern, last period date, flow, pain,
-                weight changes, stress, medicines and family history. Keeping
-                a period diary for two or three months before the visit is
-                very helpful.
-              </p>
+              <div className="space-y-6">
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Evaluation of Irregular and Delayed Periods
+                  </h3>
+                  <p className="text-gray-700">
+                    A detailed history, examination and appropriate tests to
+                    find the cause.
+                  </p>
+                </div>
 
-              <div className="space-y-3">
-                {[
-                  {
-                    title: "Physical Examination",
-                    description:
-                      "Weight, blood pressure and signs of hormonal imbalance may be assessed.",
-                  },
-                  {
-                    title: "Pregnancy Test",
-                    description: "Used to rule out pregnancy.",
-                  },
-                  {
-                    title: "Blood Tests",
-                    description:
-                      "Thyroid, prolactin, blood sugar, haemoglobin and reproductive hormones may be checked.",
-                  },
-                  {
-                    title: "Pelvic Ultrasound",
-                    description:
-                      "Helps examine the uterus and ovaries; the clinic lists 3D and 4D ultrasound facilities.",
-                  },
-                  {
-                    title: "Hysteroscopy",
-                    description:
-                      "In selected cases, a hysteroscopy may be used to look inside the uterus. The clinic lists diagnostic hysteroscopy.",
-                  },
-                ].map((item, index) => (
-                  <div
-                    key={index}
-                    className="flex gap-4 rounded-xl border border-gray-100 p-4"
-                  >
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#F8F4F6] font-bold text-[#8F1738]">
-                      {index + 1}
-                    </div>
-                    <div>
-                      <h3 className="font-semibold text-gray-800">
-                        {item.title}
-                      </h3>
-                      <p className="mt-1 text-sm leading-7 text-gray-600">
-                        {item.description}
-                      </p>
-                    </div>
-                  </div>
-                ))}
-              </div>
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    PCOS / PCOD Management
+                  </h3>
+                  <p className="text-gray-700">
+                    A combined approach of lifestyle guidance, diet advice and
+                    medical treatment as needed.
+                  </p>
+                </div>
 
-              <p className="leading-8 text-gray-600">
-                You will not necessarily need every test. A responsible doctor
-                orders only what is needed and explains why.
-              </p>
-            </section>
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Thyroid and Hormonal Assessment
+                  </h3>
+                  <p className="text-gray-700">
+                    Blood tests to check thyroid, prolactin and other hormones
+                    that influence your cycle.
+                  </p>
+                </div>
 
-            {/* Treatment Options */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Treatment Options
-              </h2>
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Heavy Bleeding Treatment
+                  </h3>
+                  <p className="text-gray-700">
+                    Evaluation and treatment of heavy or prolonged periods,
+                    including checking for anaemia.
+                  </p>
+                </div>
 
-              <p className="leading-8 text-gray-600">
-                Treatment depends on the cause, your age and whether you plan
-                pregnancy. The goal is not only to bring on a period but to
-                restore hormonal balance and protect long-term health.
-              </p>
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Painful Periods Management
+                  </h3>
+                  <p className="text-gray-700">
+                    Relief for severe cramps and pelvic pain after identifying
+                    the cause.
+                  </p>
+                </div>
 
-              <div className="grid gap-4 sm:grid-cols-2">
-                {[
-                  {
-                    title: "Lifestyle Changes",
-                    description:
-                      "Balanced meals, regular activity, better sleep and healthy weight are often the foundation, especially in PCOS.",
-                  },
-                  {
-                    title: "Hormonal Treatment",
-                    description:
-                      "Where suitable, medicines can regulate the cycle, reduce heavy bleeding and protect the uterine lining.",
-                  },
-                  {
-                    title: "Thyroid and Metabolic Care",
-                    description:
-                      "Correcting thyroid levels or managing insulin resistance often restores normal cycles.",
-                  },
-                  {
-                    title: "Ovulation Support",
-                    description:
-                      "For women trying to conceive, medicines may be used with careful monitoring. The clinic lists fertility and IVF services if more advanced care is needed.",
-                  },
-                  {
-                    title: "Treating Heavy Bleeding",
-                    description:
-                      "Medicines can reduce menstrual flow, and iron supplements may help correct anaemia.",
-                  },
-                  {
-                    title: "Procedures When Needed",
-                    description:
-                      "Polyps can be removed hysteroscopically, and fibroids or cysts may be treated with keyhole surgery in selected cases. Surgery is considered only when truly needed.",
-                  },
-                  {
-                    title: "Stress Support",
-                    description:
-                      "Relaxation, counselling and routine changes can support hormonal health.",
-                  },
-                ].map((item, index) => (
-                  <div
-                    key={index}
-                    className="rounded-2xl bg-[#FAFAFA] p-5"
-                  >
-                    <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-[#F8E9EE] text-[#8F1738]">
-                      <Activity size={21} />
-                    </div>
-                    <h3 className="mb-2 font-bold text-[#74122E]">
-                      {item.title}
-                    </h3>
-                    <p className="text-sm leading-7 text-gray-600">
-                      {item.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Fibroid, Polyp and Endometriosis Evaluation
+                  </h3>
+                  <p className="text-gray-700">
+                    Ultrasound-based assessment and guidance on suitable
+                    treatment options.
+                  </p>
+                </div>
 
-              <p className="rounded-xl bg-[#F8F4F6] p-4 text-sm leading-7 text-gray-700">
-                <strong>Important:</strong> Please do not take hormonal pills
-                or emergency contraception repeatedly without medical advice.
-              </p>
-            </section>
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Fertility and Ovulation Guidance
+                  </h3>
+                  <p className="text-gray-700">
+                    If you want to conceive, we help you understand ovulation
+                    and plan your next step.
+                  </p>
+                </div>
 
-            {/* Daily Habits */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Daily Habits That Support a Regular Cycle
-              </h2>
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Adolescent Gynaecology
+                  </h3>
+                  <p className="text-gray-700">
+                    Support for teenage girls with delayed, irregular or
+                    painful periods.
+                  </p>
+                </div>
 
-              <p className="leading-8 text-gray-600">
-                Healthy daily habits can support hormonal health and
-                complement medical treatment. Helpful steps include:
-              </p>
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Perimenopause and Menopause Care
+                  </h3>
+                  <p className="text-gray-700">
+                    Guidance on symptom relief and long-term health.
+                  </p>
+                </div>
 
-              <div className="rounded-2xl border border-gray-100 p-5">
-                <ul className="space-y-3">
-                  {[
-                    "Eat regular meals with vegetables, fruit, protein, whole grains and healthy fats",
-                    "Cut back on sugary drinks, processed food and excess caffeine",
-                    "Walk, practise yoga or exercise moderately most days",
-                    "Sleep seven to eight hours",
-                    "Maintain a healthy weight without extreme dieting",
-                    "Make time for rest, hobbies and people you trust",
-                    "Track your periods in a diary or mobile app",
-                    "Include iron-rich foods such as spinach, lentils, jaggery and dates if you bleed heavily",
-                  ].map((item, index) => (
-                    <li key={index} className="flex gap-3 text-gray-600">
-                      <CheckCircle2
-                        size={19}
-                        className="mt-1 shrink-0 text-[#8F1738]"
-                      />
-                      <span className="leading-7">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </section>
-
-            {/* Different Ages */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Irregular Periods at Different Ages
-              </h2>
-
-              <div className="grid gap-4 sm:grid-cols-2">
-                {[
-                  {
-                    title: "Teenagers",
-                    description:
-                      "Cycles often take two to three years to settle. Very heavy bleeding, severe pain or long gaps should be checked.",
-                  },
-                  {
-                    title: "Young Women",
-                    description:
-                      "PCOS, thyroid problems and stress are common causes, and fertility planning may be a concern.",
-                  },
-                  {
-                    title: "After Childbirth",
-                    description:
-                      "Cycles may take time to return, especially during breastfeeding.",
-                  },
-                  {
-                    title: "Forties",
-                    description:
-                      "Perimenopause can bring shorter, longer or heavier cycles.",
-                  },
-                ].map((item, index) => (
-                  <div
-                    key={index}
-                    className="rounded-xl border border-gray-100 p-5"
-                  >
-                    <h3 className="mb-2 font-bold text-[#74122E]">
-                      {item.title}
-                    </h3>
-                    <p className="text-sm leading-7 text-gray-600">
-                      {item.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-
-              <div className="rounded-xl border-l-4 border-[#8F1738] bg-[#F8F4F6] p-5">
-                <h3 className="font-bold text-[#74122E]">
-                  After Menopause
-                </h3>
-                <p className="mt-2 leading-7 text-gray-600">
-                  Any bleeding after menopause needs prompt medical
-                  evaluation.
-                </p>
-              </div>
-            </section>
-
-            {/* Fertility */}
-            <section className="space-y-4">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Irregular Periods and Fertility
-              </h2>
-
-              <p className="leading-8 text-gray-600">
-                Irregular periods often mean irregular ovulation, which can
-                make conception harder. The good news is that many causes are
-                treatable. If you are planning a pregnancy, note your cycle
-                dates, avoid delay in seeking advice and consider evaluation
-                if you have been trying for a year, or six months if you are
-                over 35.
-              </p>
-
-              <div className="rounded-2xl bg-[#F8F4F6] p-5">
-                <div className="flex gap-3">
-                  <HeartPulse
-                    size={24}
-                    className="mt-1 shrink-0 text-[#8F1738]"
-                  />
-                  <p className="leading-7 text-gray-700">
-                    Identifying the underlying cause of irregular ovulation
-                    can help your doctor recommend an appropriate fertility
-                    plan based on your health and pregnancy goals.
+                <div>
+                  <h3 className="mb-2 font-semibold text-gray-900">
+                    Contraception Counselling
+                  </h3>
+                  <p className="text-gray-700">
+                    Choosing the right method and managing cycle changes from
+                    contraceptives.
                   </p>
                 </div>
               </div>
             </section>
 
-            {/* First Visit */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                What to Bring to Your First Visit
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                How Is the Cause Diagnosed?
               </h2>
 
-              <p className="leading-8 text-gray-600">
-                A little preparation can help your doctor understand your
-                menstrual history and recommend suitable tests.
+              <p className="mb-4 text-gray-700">
+                Depending on your symptoms, Dr. Priyanka may advise:
               </p>
 
-              <div className="rounded-2xl border border-gray-100 p-5">
-                <div className="mb-4 flex items-center gap-3">
-                  <ClipboardList
-                    size={24}
-                    className="text-[#8F1738]"
-                  />
-                  <h3 className="font-bold text-[#74122E]">
-                    Your Consultation Checklist
-                  </h3>
-                </div>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>
+                  <strong>Detailed history:</strong> Cycle pattern, lifestyle,
+                  weight changes, medicines and family history
+                </li>
+                <li>
+                  <strong>Physical examination:</strong> Including signs of
+                  hormonal imbalance
+                </li>
+                <li>
+                  <strong>Pelvic ultrasound:</strong> To look at the uterus and
+                  ovaries
+                </li>
+                <li>
+                  <strong>Blood tests:</strong> Thyroid, prolactin, blood
+                  sugar, haemoglobin and other hormones as needed
+                </li>
+                <li>
+                  <strong>Pregnancy test:</strong> To rule out pregnancy
+                </li>
+                <li>
+                  <strong>Further tests:</strong> Only when clinically required
+                </li>
+              </ul>
 
-                <ul className="space-y-3">
-                  {[
-                    "Dates of your last few periods",
-                    "A list of your current medicines and supplements",
-                    "Previous reports and scans",
-                    "Notes on symptoms such as pain, flow, acne or weight change",
-                    "Your questions, written down",
-                  ].map((item, index) => (
-                    <li key={index} className="flex gap-3 text-gray-600">
-                      <CheckCircle2
-                        size={18}
-                        className="mt-1 shrink-0 text-[#8F1738]"
-                      />
-                      <span className="leading-7">{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <p className="leading-8 text-gray-600">
-                You will leave with a clear understanding of the likely cause,
-                the tests needed and a realistic plan.
+              <p className="mt-4 text-gray-700">
+                You will get a clear explanation of each test and why it is
+                needed. No unnecessary investigations.
               </p>
             </section>
 
-            {/* Why Choose */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Why Women Choose Dr. Priyanka Gynaec
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                What to Expect at Your First Visit
               </h2>
 
-              <p className="leading-8 text-gray-600">
-                Menstrual concerns can affect physical comfort, emotional
-                wellbeing and everyday life. A supportive consultation and
-                appropriate follow-up can help women understand their
-                condition and available treatment options.
-              </p>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>
+                  <strong>A relaxed conversation:</strong> Share your concerns
+                  without hesitation.
+                </li>
+                <li>
+                  <strong>Examination and tests:</strong> Only what is needed.
+                </li>
+                <li>
+                  <strong>Diagnosis:</strong> A simple explanation of what is
+                  happening in your body.
+                </li>
+                <li>
+                  <strong>Treatment plan:</strong> Medicines, if needed, along
+                  with diet and lifestyle guidance.
+                </li>
+                <li>
+                  <strong>Follow-up schedule:</strong> So your progress is
+                  tracked.
+                </li>
+              </ul>
 
-              <div className="grid gap-4 sm:grid-cols-2">
-                {[
-                  "A doctor who listens patiently and explains clearly",
-                  "Care for periods, hormones, fertility, pregnancy and surgery in one practice",
-                  "3D and 4D ultrasound and hysteroscopy facilities",
-                  "Honest advice about what is and is not needed",
-                  "Continuity of care through follow-up visits",
-                  "A private, respectful setting",
-                ].map((item, index) => (
-                  <div
-                    key={index}
-                    className="flex items-start gap-3 rounded-xl border border-gray-100 p-4"
-                  >
-                    <CheckCircle2
-                      size={20}
-                      className="mt-1 shrink-0 text-[#8F1738]"
-                    />
-                    <p className="leading-7 text-gray-700">{item}</p>
-                  </div>
-                ))}
-              </div>
+              <p className="mt-4 text-gray-700">
+                Most patients leave their first consultation with clarity and
+                relief, knowing there is a plan.
+              </p>
             </section>
 
-            {/* Location and Contact */}
-            <section className="space-y-5">
-              <h2 className="text-2xl font-bold text-[#74122E]">
-                Location and Contact
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Lifestyle Tips to Support a Regular Cycle
               </h2>
 
-              <p className="leading-8 text-gray-600">
-                The clinic is at A2, near Old Roadways, Gandhi Nagar,
-                Moradabad, Uttar Pradesh 244001, and is accessible to women
-                from Civil Lines and nearby areas. Call{" "}
-                <strong className="text-gray-800">
-                  +91 90797 65578
-                </strong>
-                , message on WhatsApp at{" "}
-                <strong className="text-gray-800">
-                  +91 89796 70705
-                </strong>
-                , or email{" "}
-                <strong className="text-gray-800">
-                  drpriyankagynaec@gmail.com
-                </strong>
-                . If you are looking for an{" "}
-                <strong className="text-gray-800">
-                  irregular periods doctor near Civil Lines, Moradabad
-                </strong>
-                , book a consultation and start finding answers.
+              <p className="mb-4 text-gray-700">
+                General guidance only. Please follow your own doctors advice.
               </p>
 
-              <div className="rounded-2xl bg-[#F8F4F6] p-6 sm:p-8">
-                <div className="mb-5 flex items-center gap-3">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-white text-[#8F1738]">
-                    <Award size={25} />
-                  </div>
-                  <div>
-                    <h3 className="text-lg font-bold text-[#74122E]">
-                      Dr. Priyanka Pachauri
-                    </h3>
-                    <p className="text-sm text-gray-600">
-                      Dr. Priyanka Gynaec, Moradabad
-                    </p>
-                  </div>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Maintain a healthy weight with a balanced diet</li>
+                <li>Include protein, iron-rich foods, fruits and vegetables</li>
+                <li>Exercise regularly, but avoid extreme workouts</li>
+                <li>
+                  Sleep 7 to 8 hours and manage stress with walking, yoga or
+                  meditation
+                </li>
+                <li>Avoid crash diets and skipping meals</li>
+                <li>
+                  Reduce excess sugar and processed food, especially with PCOS
+                </li>
+                <li>
+                  Track your periods using a calendar or app and bring the
+                  record to your visit
+                </li>
+                <li>
+                  Avoid taking emergency pills repeatedly or hormone tablets
+                  without a prescription
+                </li>
+              </ul>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Myths About Irregular Periods
+              </h2>
+
+              <div className="space-y-5">
+                <div>
+                  <p className="font-semibold text-red-700">
+                    Myth: Irregular periods are normal and will fix themselves.
+                  </p>
+                  <p className="text-gray-700">
+                    <strong>Fact:</strong> Occasionally, yes. But repeated
+                    irregularity needs evaluation.
+                  </p>
                 </div>
 
-                <div className="space-y-4">
-                  {contactDetails.map((item, index) => {
-                    const Icon = item.icon;
-
-                    return (
-                      <div key={index} className="flex gap-3">
-                        <Icon
-                          size={19}
-                          className="mt-1 shrink-0 text-[#8F1738]"
-                        />
-                        <div>
-                          <p className="text-sm font-semibold text-gray-800">
-                            {item.label}
-                          </p>
-                          {item.href ? (
-                            <a
-                              href={item.href}
-                              target={
-                                item.href.startsWith("http")
-                                  ? "_blank"
-                                  : undefined
-                              }
-                              rel={
-                                item.href.startsWith("http")
-                                  ? "noopener noreferrer"
-                                  : undefined
-                              }
-                              className="break-words text-sm leading-7 text-gray-600 transition hover:text-[#8F1738]"
-                            >
-                              {item.value}
-                            </a>
-                          ) : (
-                            <p className="text-sm leading-7 text-gray-600">
-                              {item.value}
-                            </p>
-                          )}
-                        </div>
-                      </div>
-                    );
-                  })}
+                <div>
+                  <p className="font-semibold text-red-700">
+                    Myth: PCOS means you can never become pregnant.
+                  </p>
+                  <p className="text-gray-700">
+                    <strong>Fact:</strong> Many women with PCOS conceive with
+                    proper guidance and treatment.
+                  </p>
                 </div>
 
-                <div className="mt-7 flex flex-wrap gap-3">
-                  <a
-                    href="tel:+919079765578"
-                    className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#8F1738] px-6 py-3 font-semibold text-white transition hover:bg-[#74122E]"
-                  >
-                    <Phone size={18} />
-                    Call Now
-                  </a>
+                <div>
+                  <p className="font-semibold text-red-700">
+                    Myth: Taking pills to bring periods is a good solution.
+                  </p>
+                  <p className="text-gray-700">
+                    <strong>Fact:</strong> Self-medication can worsen hormonal
+                    imbalance. Treat the cause.
+                  </p>
+                </div>
 
-                  <a
-                    href="https://wa.me/918979670705"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 rounded-lg border border-[#8F1738] bg-white px-6 py-3 font-semibold text-[#8F1738] transition hover:bg-[#F8E9EE]"
-                  >
-                    WhatsApp
-                  </a>
+                <div>
+                  <p className="font-semibold text-red-700">
+                    Myth: Only married women need to see a gynaecologist.
+                  </p>
+                  <p className="text-gray-700">
+                    <strong>Fact:</strong> Any woman with a period or hormonal
+                    concern can and should consult.
+                  </p>
                 </div>
               </div>
             </section>
 
-            {/* FAQs */}
-            <section className="space-y-6">
-              <div>
-                <h2 className="text-2xl font-bold text-[#74122E]">
-                  Frequently Asked Questions (FAQs)
-                </h2>
-                <p className="mt-2 leading-7 text-gray-600">
-                  Common questions about irregular periods, their causes and
-                  available treatment options.
-                </p>
-              </div>
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                What Patients Value Most
+              </h2>
 
-              <div className="space-y-4">
-                {faqs.map((faq, index) => (
-                  <div
-                    key={index}
-                    className="rounded-xl border border-gray-200 p-5 transition hover:border-[#D9A8B8]"
+              <p className="text-gray-700">
+                Women who consult us value feeling heard, getting a clear
+                explanation instead of vague advice, and finally understanding
+                why their body behaves the way it does.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Book Your Consultation Today
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Do not let irregular periods stay a worry in the back of your
+                mind. Answers exist, and treatment works best when it starts
+                early. If you are searching for an irregular periods doctor
+                near Civil Lines, Moradabad, take the first step today.
+              </p>
+
+              <div className="rounded-2xl bg-[#F8F4EA] p-8 text-black">
+                <div className="mb-6 space-y-4">
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Call Now</p>
+                      <a
+                        href="tel:+919079765578"
+                        className="hover:underline"
+                      >
+                        +91 90797 65578
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">WhatsApp</p>
+                      <a
+                        href="https://wa.me/918979670705"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:underline"
+                      >
+                        +91 89796 70705
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Mail className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Email</p>
+                      <a
+                        href="mailto:drpriyankagynaec@gmail.com"
+                        className="break-all hover:underline"
+                      >
+                        drpriyankagynaec@gmail.com
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <MapPin className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Clinic Address</p>
+                      <p>
+                        A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar
+                        Pradesh 244001
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Globe className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Website</p>
+                      <a
+                        href="https://www.gynaecologistmoradabad.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="break-all hover:underline"
+                      >
+                        www.gynaecologistmoradabad.com
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap gap-4">
+                  <Link
+                    href="/contact"
+                    className="rounded-lg bg-white px-6 py-3 font-semibold text-green-800 transition hover:bg-green-50"
                   >
-                    <h3 className="flex gap-3 font-bold leading-7 text-[#74122E]">
-                      <span className="text-[#8F1738]">
-                        {index + 1}.
-                      </span>
+                    <Phone className="mr-2 inline" size={18} />
+                    Book Appointment
+                  </Link>
+
+                  <Link
+                    href="/services"
+                    className="rounded-lg border-2 border-white px-6 py-3 font-semibold transition hover:bg-green-600"
+                  >
+                    Explore Services
+                  </Link>
+                </div>
+              </div>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-6 font-serif text-3xl text-gray-900">
+                Frequently Asked Questions (FAQ)
+              </h2>
+
+              <div className="space-y-5">
+                {faqs.map((faq) => (
+                  <article
+                    key={faq.q}
+                    className="rounded-lg border border-gray-200 p-5"
+                  >
+                    <h3 className="mb-2 font-semibold text-gray-900">
                       {faq.q}
                     </h3>
-                    <p className="mt-3 pl-6 leading-7 text-gray-600">
-                      {faq.a}
-                    </p>
-                  </div>
+                    <p className="text-gray-700">{faq.a}</p>
+                  </article>
                 ))}
               </div>
             </section>
 
-            {/* Bottom CTA */}
-            <section className="rounded-2xl bg-[#74122E] p-7 text-center text-white sm:p-9">
-              <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-white/15">
-                <Stethoscope size={28} />
-              </div>
-
-              <h2 className="text-2xl font-bold">
-                Get Help for Irregular Periods
-              </h2>
-
-              <p className="mx-auto mt-3 max-w-2xl leading-7 text-white/85">
-                Do not ignore persistent changes in your menstrual cycle.
-                Schedule a consultation with Dr. Priyanka Pachauri to discuss
-                your symptoms and understand the next steps.
-              </p>
-
-              <div className="mt-6 flex flex-wrap justify-center gap-3">
-                <a
-                  href="tel:+919079765578"
-                  className="inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3 font-semibold text-[#74122E] transition hover:bg-gray-100"
-                >
-                  <Phone size={18} />
-                  Call for Appointment
-                </a>
-
-                <a
-                  href="https://wa.me/918979670705"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-lg border border-white/70 px-6 py-3 font-semibold text-white transition hover:bg-white/10"
-                >
-                  WhatsApp Us
-                </a>
-              </div>
-
-              <div className="mt-6 flex flex-wrap justify-center gap-5 text-sm text-white/80">
-                <Link
-                  href="/services"
-                  className="underline underline-offset-4 hover:text-white"
-                >
-                  Explore Services
-                </Link>
-                <Link
-                  href="/contact"
-                  className="underline underline-offset-4 hover:text-white"
-                >
-                  Contact Clinic
-                </Link>
+            <section className="mb-12">
+              <div className="rounded-2xl bg-[#F8F4EA] p-8 text-black">
+                <div className="flex items-start gap-3">
+                  <Shield className="mt-1 shrink-0" size={20} />
+                  <div>
+                    <p className="font-semibold">Disclaimer</p>
+                    <p className="text-sm text-gray-600">
+                      This content is for general information and does not
+                      replace personal medical advice. Please consult a
+                      qualified doctor for diagnosis and treatment.
+                    </p>
+                  </div>
+                </div>
               </div>
             </section>
           </div>
 
-          {/* Sidebar */}
           <aside className="order-2 w-full lg:w-[380px] xl:w-[420px]">
             <div className="space-y-6 lg:sticky lg:top-28">
               <LandingEnquiryForm />
-
-              <div className="rounded-2xl border border-gray-100 bg-[#FAFAFA] p-6">
-                <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-[#F8E9EE] text-[#8F1738]">
-                  <CalendarDays size={22} />
-                </div>
-
-                <h3 className="text-lg font-bold text-[#74122E]">
-                  Book Your Consultation
-                </h3>
-
-                <p className="mt-2 text-sm leading-7 text-gray-600">
-                  Discuss your menstrual symptoms and get guidance about
-                  suitable evaluation and treatment options.
-                </p>
-
-                <a
-                  href="tel:+919079765578"
-                  className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#8F1738] px-5 py-3 font-semibold text-white transition hover:bg-[#74122E]"
-                >
-                  <Phone size={17} />
-                  +91 90797 65578
-                </a>
-
-                <a
-                  href="https://wa.me/918979670705"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-3 inline-flex w-full items-center justify-center rounded-lg border border-[#8F1738] bg-white px-5 py-3 font-semibold text-[#8F1738] transition hover:bg-[#F8E9EE]"
-                >
-                  Message on WhatsApp
-                </a>
-              </div>
-
-              <div className="rounded-2xl border border-gray-100 p-6">
-                <h3 className="mb-4 text-lg font-bold text-[#74122E]">
-                  Related Services
-                </h3>
-
-                <ul className="space-y-3 text-sm text-gray-600">
-                  {[
-                    "Menstrual Disorder Treatment",
-                    "PCOS Treatment",
-                    "Fertility and IVF Services",
-                    "Diagnostic Hysteroscopy",
-                    "Laparoscopic Gynaecological Surgery",
-                    "3D and 4D Ultrasound",
-                  ].map((service, index) => (
-                    <li key={index} className="flex items-start gap-2">
-                      <CheckCircle2
-                        size={17}
-                        className="mt-0.5 shrink-0 text-[#8F1738]"
-                      />
-                      <span>{service}</span>
-                    </li>
-                  ))}
-                </ul>
-
-                <Link
-                  href="/services"
-                  className="mt-5 inline-flex items-center gap-2 font-semibold text-[#8F1738] transition hover:text-[#74122E]"
-                >
-                  View All Services
-                  <span aria-hidden="true">→</span>
-                </Link>
-              </div>
             </div>
           </aside>
         </div>

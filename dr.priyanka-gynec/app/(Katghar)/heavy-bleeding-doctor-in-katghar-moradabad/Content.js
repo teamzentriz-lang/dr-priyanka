@@ -1,54 +1,55 @@
 import Link from "next/link";
 import {
-  Phone,
-  MapPin,
-  Mail,
+  Award,
   Globe,
+  Mail,
+  MapPin,
+  Phone,
 } from "lucide-react";
 import LandingEnquiryForm from "@/components/LandingEnquiryForm";
 import Banner from "./Banner";
 
-export default function HeavyBleedingDoctorKatgharMoradabad() {
+export default function HeavyBleedingDoctorKatghar() {
   const faqs = [
     {
-      q: "Who is a heavy bleeding doctor near Katghar, Moradabad?",
-      a: "Dr. Priyanka Pachauri of Dr. Priyanka Gynaec evaluates and treats heavy and abnormal bleeding for patients from Katghar and across Moradabad.",
+      q: "Who is a good heavy bleeding doctor near Katghar, Moradabad?",
+      a: "Dr. Priyanka is a lady gynaecologist in Moradabad who evaluates and treats heavy periods and abnormal bleeding with careful diagnosis and personalised treatment.",
     },
     {
-      q: "How do I know if my periods are too heavy?",
-      a: "If you soak a pad or tampon every hour or two, bleed for more than seven days, pass large clots or feel tired and dizzy, your bleeding may be heavier than normal.",
+      q: "How do I know if my period bleeding is too heavy?",
+      a: "If you soak a pad every hour or two, pass large clots, bleed for more than seven days, or feel weak and tired because of your periods, you should consult a doctor.",
     },
     {
-      q: "What causes heavy periods?",
-      a: "Common causes include fibroids, polyps, adenomyosis, endometriosis, hormonal imbalance, PCOS, thyroid problems and some medicines. A proper evaluation finds the cause.",
+      q: "Is heavy bleeding during periods dangerous?",
+      a: "It can lead to anaemia and weakness, and sometimes points to an underlying condition that needs treatment. That is why it should not be ignored.",
     },
     {
-      q: "Can heavy bleeding cause anaemia?",
-      a: "Yes. Ongoing heavy bleeding can reduce iron stores and cause anaemia, with symptoms like tiredness, pale skin, hair fall and breathlessness.",
+      q: "What tests will I need?",
+      a: "This depends on your situation. Commonly advised tests include blood tests, thyroid tests and an ultrasound. Only the tests needed for your diagnosis are recommended.",
     },
     {
-      q: "Do I need surgery for heavy bleeding?",
-      a: "Not always. Many women improve with medicines. Surgery is considered when a structural problem such as a fibroid or polyp needs treatment.",
+      q: "Will I need surgery for heavy periods?",
+      a: "Not necessarily. Many women improve with medicines and treatment of the underlying cause. Surgery is considered only when it is needed, after full discussion with you.",
     },
     {
-      q: "What is hysteroscopy and how does it help?",
-      a: "Hysteroscopy is a gentle endoscopic procedure that lets the doctor see inside the uterus and treat problems like polyps without any external cuts.",
+      q: "Can PCOS cause heavy bleeding?",
+      a: "Yes. PCOS can cause irregular, delayed and sometimes very heavy periods, and it can be managed effectively with proper treatment.",
     },
     {
-      q: "Is bleeding after menopause normal?",
-      a: "No. Any bleeding after menopause should be examined promptly by a gynaecologist.",
+      q: "Is bleeding between periods normal?",
+      a: "Occasional spotting can happen, but repeated bleeding between periods needs evaluation.",
     },
     {
-      q: "Can I get pregnant if I have fibroids or polyps causing heavy bleeding?",
-      a: "Many women can, but some of these growths may affect fertility. Treatment can sometimes improve the chances of conception, and your doctor will advise based on your situation.",
+      q: "Can teenagers consult for heavy periods?",
+      a: "Yes. Teenagers are welcomed with sensitivity, and parents are free to join the consultation.",
     },
     {
-      q: "Should I take hormonal pills on my own to stop bleeding?",
-      a: "It is best to consult a doctor first. Hormonal medicines need proper evaluation, and self-medication can hide the real cause.",
+      q: "Is bleeding after menopause serious?",
+      a: "Any bleeding after menopause is abnormal and should be checked promptly by a gynaecologist.",
     },
     {
-      q: "How do I book an appointment?",
-      a: "Call +91 90797 65578, message on WhatsApp at +91 89796 70705, or use the &quot;Book Appointment&quot; option on www.gynaecologistmoradabad.com.",
+      q: "What should I bring to my appointment?",
+      a: "Bring previous reports, scans, current medicines and details of your periods, including the last period date and how heavy the flow is.",
     },
   ];
 
@@ -56,386 +57,676 @@ export default function HeavyBleedingDoctorKatgharMoradabad() {
     <main className="bg-white">
       <Banner />
 
-      <section className="py-16 px-6">
-        <div className="max-w-7xl mx-auto flex flex-col lg:flex-row gap-10">
+      <section className="px-4 py-12 sm:px-6 lg:px-8">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 lg:grid-cols-[1fr_380px] xl:grid-cols-[1fr_420px]">
           {/* Main Content */}
-          <div className="flex-1 order-1">
-            {/* Section 1 — Introduction */}
-            <div className="mb-12">
-              <h1 className="text-3xl font-serif mb-4 text-gray-900">
-                Heavy Bleeding Doctor near Katghar Moradabad – Dr. Priyanka Pachauri
+          <div className="order-1 min-w-0 space-y-10">
+            {/* Introduction */}
+            <section>
+              <h1 className="mb-5 text-3xl font-bold leading-tight text-[#74122E] sm:text-4xl">
+                Heavy Bleeding Doctor near Katghar, Moradabad: Expert, Caring
+                Treatment for Heavy and Abnormal Periods
               </h1>
 
-              <p className="text-gray-700 mb-4">
-                Heavy bleeding during periods is more than an inconvenience. Changing pads every hour, planning your day around the bathroom, passing large clots, feeling exhausted and dizzy: many women live this way for years, believing it is simply how their body works. It is not something you have to accept. In most cases, the cause can be identified and treated.
+              <p className="mb-4 leading-8 text-gray-700">
+                Heavy bleeding can disrupt your entire life. It can leave you
+                tired, weak and anxious, force you to plan your day around the
+                nearest washroom, and make you avoid work, travel, family
+                events and even sleep. If you are searching for a heavy
+                bleeding doctor near Katghar, Moradabad, Dr. Priyanka offers
+                careful evaluation, clear answers and effective, personalised
+                treatment in a private and respectful environment.
               </p>
 
-              <p className="text-gray-700 mb-4">
-                If you live in Katghar or nearby areas of Moradabad, Dr. Priyanka Pachauri of Dr. Priyanka Gynaec offers careful evaluation and treatment of heavy and abnormal bleeding. The clinic follows the philosophy &quot;Her Health First,&quot; so you are listened to without judgement and every treatment option is explained clearly.
+              <p className="leading-8 text-gray-700">
+                Many women silently suffer for months or even years, believing
+                that heavy periods are simply normal for women. They are not.
+                Heavy or abnormal bleeding is a symptom, and finding its cause
+                is the first step to lasting relief. The good news is that most
+                causes are treatable, especially when addressed early.
               </p>
-            </div>
+            </section>
 
-            {/* Section 2 — What Counts as Heavy Bleeding */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                What Counts as Heavy Bleeding?
+            {/* What Counts */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                What Counts as Heavy Menstrual Bleeding?
               </h2>
 
-              <p className="text-gray-700 mb-4">
-                Doctors call heavy menstrual bleeding menorrhagia. You may have it if you:
+              <p className="mb-4 leading-8 text-gray-700">
+                Periods differ from woman to woman, but bleeding may be
+                considered heavy if you notice:
               </p>
 
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>Soak through a pad or tampon every hour or two for several hours</li>
-                <li>Need to double up on sanitary protection</li>
-                <li>Wake at night to change protection</li>
-                <li>Bleed for more than seven days</li>
-                <li>Pass clots larger than a coin</li>
-                <li>Avoid activities because of the flow</li>
-                <li>Feel tired, dizzy or breathless during or after periods</li>
+              <ul className="list-disc space-y-2 pl-6 leading-7 text-gray-700">
+                <li>
+                  Soaking through a pad or tampon every hour or two for several
+                  hours
+                </li>
+                <li>
+                  Needing to change pads at night or using double protection
+                </li>
+                <li>Passing large blood clots</li>
+                <li>Periods lasting longer than seven days</li>
+                <li>Bleeding that interferes with daily activities</li>
+                <li>
+                  Tiredness, dizziness, breathlessness or pale skin, which may
+                  point to anaemia
+                </li>
               </ul>
 
-              <p className="text-gray-700 mt-4">
-                Abnormal uterine bleeding also includes bleeding between periods, after intercourse, or after menopause, even if the flow is light.
+              <p className="mt-4 leading-8 text-gray-700">
+                Doctors call this heavy menstrual bleeding or menorrhagia.
+                Bleeding between periods, after intercourse or after menopause
+                is also abnormal and needs medical evaluation.
               </p>
-            </div>
+            </section>
 
-            {/* Section 3 — Why Not Ignore */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Why Heavy Bleeding Should Not Be Ignored
+            {/* Causes */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Common Causes of Heavy and Abnormal Bleeding
               </h2>
 
-              <p className="text-gray-700 mb-4">
-                Long-term heavy bleeding can lead to:
+              <p className="mb-4 leading-8 text-gray-700">
+                Heavy bleeding has many possible causes. Identifying yours is
+                essential for the right treatment.
               </p>
 
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>Iron-deficiency anaemia, causing fatigue, pale skin, hair fall, palpitations and poor concentration</li>
-                <li>Disruption of work, study and social life</li>
-                <li>Emotional strain and anxiety</li>
-                <li>Missed signs of an underlying condition that needs treatment</li>
-              </ul>
+              <div className="space-y-4">
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Hormonal Imbalance
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Irregular ovulation, especially in teenagers and women
+                    approaching menopause, can cause the uterine lining to
+                    build up and shed heavily.
+                  </p>
+                </div>
 
-              <p className="text-gray-700 mt-4">
-                Early evaluation helps you get relief and prevents complications.
-              </p>
-            </div>
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    PCOS and PCOD
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Polycystic ovary syndrome can cause irregular, delayed and
+                    sometimes very heavy periods, often along with weight gain,
+                    acne and excess hair growth.
+                  </p>
+                </div>
 
-            {/* Section 4 — Common Causes */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Common Causes of Heavy Bleeding
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Uterine Fibroids
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    These non-cancerous growths in the uterus may cause heavy,
+                    prolonged periods, pelvic pressure and pain.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Polyps
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Small growths in the uterine lining or cervix can cause
+                    irregular or heavy bleeding, or spotting between periods.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Adenomyosis and Endometriosis
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    These conditions can cause heavy, painful periods and
+                    pelvic pain.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Thyroid Disorders
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Both underactive and overactive thyroid can disturb
+                    menstrual cycles.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Bleeding Disorders and Blood Thinners
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Some blood clotting problems, or certain medicines, can
+                    increase menstrual blood loss.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Infections
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Pelvic infections can cause abnormal bleeding, discharge
+                    and pain.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Pregnancy-Related Causes
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Miscarriage, ectopic pregnancy and other pregnancy
+                    complications can cause heavy bleeding. This can be an
+                    emergency.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Intrauterine Devices and Contraceptives
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Some contraceptive methods can change bleeding patterns,
+                    and a review may be needed.
+                  </p>
+                </div>
+
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Other Causes
+                  </h3>
+                  <p className="leading-7 text-gray-700">
+                    Less commonly, abnormal growths or changes in the uterine
+                    lining, including precancerous or cancerous conditions, may
+                    cause abnormal bleeding. This is why persistent abnormal
+                    bleeding should never be ignored.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            {/* Why Choose */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Why Choose Dr. Priyanka as Your Heavy Bleeding Doctor in
+                Katghar, Moradabad?
               </h2>
 
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li><strong>Uterine fibroids:</strong> Non-cancerous growths that can enlarge the uterus and increase bleeding, especially if they push into the cavity.</li>
-                <li><strong>Uterine polyps:</strong> Soft growths on the lining that can cause heavy or irregular bleeding.</li>
-                <li><strong>Adenomyosis:</strong> A condition where lining tissue grows within the uterine wall, causing heavy, painful periods.</li>
-                <li><strong>Endometriosis:</strong> Often linked with severe pain, and in some women heavy bleeding.</li>
-                <li><strong>Hormonal imbalance:</strong> Including PCOS, thyroid disorders and perimenopausal changes.</li>
-                <li><strong>Ovulation problems:</strong> When ovulation is irregular, the lining may build up and shed heavily.</li>
-                <li><strong>Pregnancy-related causes:</strong> Such as miscarriage or ectopic pregnancy, which can be an emergency.</li>
-                <li><strong>Intrauterine devices (IUDs):</strong> Some types may increase bleeding, especially in the first months.</li>
-                <li><strong>Bleeding disorders and certain medicines:</strong> Including blood thinners.</li>
-                <li><strong>Infections or, rarely, cancers of the uterus or cervix:</strong> Which is why persistent or unusual bleeding must be examined properly.</li>
-              </ul>
-            </div>
+              <p className="mb-4 leading-8 text-gray-700">
+                When you are dealing with a distressing symptom, you need a
+                doctor who listens, explains and acts with care. Women who
+                consult Dr. Priyanka value:
+              </p>
 
-            {/* Section 5 — When Urgent */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                When to See a Doctor Urgently
+              <ul className="list-disc space-y-3 pl-6 leading-7 text-gray-700">
+                <li>
+                  <strong>Thorough evaluation.</strong> Your cycle history,
+                  symptoms, medical background and reports are reviewed
+                  carefully to find the cause.
+                </li>
+                <li>
+                  <strong>Gentle, respectful examination.</strong> Every step
+                  is explained, and your comfort and privacy come first.
+                </li>
+                <li>
+                  <strong>Personalised treatment.</strong> Whether you are a
+                  teenager, a young woman planning a family, or approaching
+                  menopause, your plan is tailored to you.
+                </li>
+                <li>
+                  <strong>Honest advice.</strong> Investigations and treatments
+                  are recommended only when needed, and options are explained
+                  clearly.
+                </li>
+                <li>
+                  <strong>A lady doctor for comfort.</strong> Many women feel
+                  more at ease discussing menstrual and intimate concerns with
+                  a female gynaecologist.
+                </li>
+                <li>
+                  <strong>Focus on the whole woman.</strong> Anaemia, fatigue,
+                  emotional stress and fertility plans are considered, not just
+                  the bleeding itself.
+                </li>
+                <li>
+                  <strong>Convenient location.</strong> The clinic is easily
+                  accessible from Katghar and nearby areas of Moradabad.
+                </li>
+              </ul>
+            </section>
+
+            {/* Diagnosis */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                How Heavy Bleeding Is Diagnosed
               </h2>
 
-              <p className="text-gray-700 mb-4">
-                Seek immediate medical care if you have:
+              <p className="mb-4 leading-8 text-gray-700">
+                Dr. Priyanka begins with a detailed conversation about your
+                periods, how many days and how heavy, any pain, clots,
+                medicines, previous pregnancies and family history. Depending
+                on your situation, the evaluation may include:
               </p>
 
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>Bleeding that soaks through a pad every hour for two or more hours</li>
-                <li>Dizziness, fainting or a racing heartbeat</li>
-                <li>Severe abdominal pain with bleeding</li>
-                <li>Bleeding during pregnancy</li>
-                <li>Fever with foul-smelling discharge</li>
-                <li>Heavy bleeding after delivery or miscarriage</li>
+              <ul className="list-disc space-y-2 pl-6 leading-7 text-gray-700">
+                <li>Physical and pelvic examination</li>
+                <li>
+                  Blood tests, including haemoglobin to check for anaemia,
+                  thyroid tests and others as needed
+                </li>
+                <li>Pregnancy test, when relevant</li>
+                <li>
+                  Ultrasound scan to look at the uterus, ovaries and lining
+                </li>
+                <li>
+                  Further tests, if required, to examine the uterine lining or
+                  cavity
+                </li>
               </ul>
 
-              <p className="text-gray-700 mt-4">
-                Book a prompt consultation if you have bleeding after menopause, bleeding between periods or after intercourse, or heavy periods that have lasted for several cycles.
+              <p className="mt-4 leading-8 text-gray-700">
+                Not every woman needs every test. The aim is to find the cause
+                accurately without unnecessary investigations.
               </p>
-            </div>
+            </section>
 
-            {/* Section 6 — How Cause Found */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                How Is the Cause Found?
-              </h2>
-
-              <p className="text-gray-700 mb-4">
-                At Dr. Priyanka Gynaec, evaluation starts with a conversation about your cycle, flow, pain, family history and medicines. Depending on your situation, tests may include:
-              </p>
-
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>A gentle clinical examination, if appropriate</li>
-                <li>Blood tests, such as haemoglobin, iron levels, thyroid function and hormones</li>
-                <li>A pregnancy test when relevant</li>
-                <li>Ultrasound of the uterus and ovaries. The clinic uses a Voluson E22 3D/4D ultrasound machine for detailed imaging</li>
-                <li>Diagnostic hysteroscopy, a gentle endoscopic look inside the uterine cavity, to find polyps, fibroids or other abnormalities and to take a biopsy if needed</li>
-                <li>Laparoscopy in selected cases, for example when endometriosis or other pelvic causes are suspected</li>
-              </ul>
-
-              <p className="text-gray-700 mt-4">
-                Each test is explained in advance so that you know why it is needed.
-              </p>
-            </div>
-
-            {/* Section 7 — Treatment Options */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
+            {/* Treatment */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
                 Treatment Options for Heavy Bleeding
               </h2>
 
-              <p className="text-gray-700 mb-4">
-                Treatment depends on the cause, your age, your general health and whether you wish to have children.
+              <p className="mb-4 leading-8 text-gray-700">
+                Treatment depends on the cause, your age, the severity of
+                bleeding and your plans for pregnancy. Options may include:
               </p>
 
-              <div className="space-y-6">
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-3 text-xl">
-                    Correcting Anaemia
+              <ul className="list-disc space-y-2 pl-6 leading-7 text-gray-700">
+                <li>Medicines to reduce blood loss and regulate cycles</li>
+                <li>
+                  Hormonal treatment to balance the uterine lining and cycle
+                </li>
+                <li>
+                  Iron and nutritional supplements to correct anaemia and
+                  restore energy
+                </li>
+                <li>
+                  Treatment of underlying conditions, such as thyroid disorders
+                  or PCOS
+                </li>
+                <li>
+                  Procedures for polyps or lining-related causes, when
+                  appropriate
+                </li>
+                <li>
+                  Surgical options for fibroids or other structural problems in
+                  selected cases, including minimally invasive approaches where
+                  suitable
+                </li>
+                <li>
+                  Lifestyle and diet guidance to support recovery and hormonal
+                  health
+                </li>
+              </ul>
+
+              <p className="mt-4 leading-8 text-gray-700">
+                Many women improve with simple, non-surgical treatment. Surgery
+                is considered only when needed, and always after careful
+                counselling.
+              </p>
+            </section>
+
+            {/* Anaemia */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Anaemia: The Hidden Effect of Heavy Bleeding
+              </h2>
+
+              <p className="leading-8 text-gray-700">
+                Losing too much blood month after month can quietly drain your
+                bodys iron stores. Signs of anaemia include constant tiredness,
+                weakness, hair fall, breathlessness on climbing stairs,
+                dizziness, headaches, pale skin and difficulty concentrating.
+                Many women blame these symptoms on work or household stress and
+                never connect them with heavy periods. Treating the bleeding
+                and correcting anaemia together can help you feel like yourself
+                again.
+              </p>
+            </section>
+
+            {/* Emergency */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                When to Seek Medical Help Without Delay
+              </h2>
+
+              <p className="mb-4 leading-8 text-gray-700">
+                Please see a doctor soon, or go to the nearest hospital, if you
+                experience:
+              </p>
+
+              <ul className="list-disc space-y-2 pl-6 leading-7 text-gray-700">
+                <li>Soaking a pad every hour for two or more hours</li>
+                <li>
+                  Bleeding with dizziness, fainting, fast heartbeat or
+                  breathlessness
+                </li>
+                <li>Severe abdominal pain with bleeding</li>
+                <li>
+                  Heavy bleeding during pregnancy, or bleeding with a positive
+                  pregnancy test
+                </li>
+                <li>Bleeding after menopause</li>
+                <li>Bleeding after intercourse</li>
+                <li>Bleeding between periods that keeps happening</li>
+                <li>Heavy bleeding that is getting worse</li>
+              </ul>
+
+              <p className="mt-4 leading-8 text-gray-700">
+                Do not wait to see if it settles on its own when these warning
+                signs are present.
+              </p>
+            </section>
+
+            {/* Life Stages */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Heavy Bleeding at Different Stages of Life
+              </h2>
+
+              <div className="space-y-4">
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Teenagers
                   </h3>
-                  <p className="text-gray-700">
-                    Iron supplements and diet changes, and sometimes further treatment, help restore haemoglobin and energy. Treating anaemia is an essential part of care, whatever else is done.
+                  <p className="leading-7 text-gray-700">
+                    Heavy or irregular periods are common in the first years
+                    after periods begin, but severe bleeding, anaemia or no
+                    improvement over time deserves evaluation. A gentle,
+                    parent-friendly consultation can bring reassurance and the
+                    right treatment.
                   </p>
                 </div>
 
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-3 text-xl">
-                    Medical Treatment
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Women in Their Twenties and Thirties
                   </h3>
-                  <p className="text-gray-700 mb-3">
-                    Your doctor may suggest, depending on the cause:
-                  </p>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Medicines that reduce bleeding during periods</li>
-                    <li>Hormonal treatment to regulate cycles and thin the lining</li>
-                    <li>Treatment of thyroid or other hormonal problems</li>
-                    <li>Pain relief for associated cramps</li>
-                  </ul>
-                  <p className="text-gray-700 mt-3">
-                    Please do not start hormonal pills or herbal remedies on your own. They can mask the cause or interact with other medicines.
+                  <p className="leading-7 text-gray-700">
+                    PCOS, fibroids, polyps, thyroid problems and stress are
+                    common causes. Treatment is planned with your plans for
+                    pregnancy in mind.
                   </p>
                 </div>
 
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-3 text-xl">
-                    Hysteroscopic Treatment
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    Women Approaching Menopause
                   </h3>
-                  <p className="text-gray-700">
-                    For problems inside the uterine cavity, hysteroscopy offers treatment without any cuts. Hysteroscopic polypectomy removes uterine polyps under direct vision, often resolving the source of bleeding in the same procedure.
+                  <p className="leading-7 text-gray-700">
+                    Hormonal changes often cause irregular and heavy bleeding.
+                    Evaluation is important to rule out other causes and to
+                    choose safe, effective treatment.
                   </p>
                 </div>
 
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-3 text-xl">
-                    Laparoscopic Surgery
+                <div className="rounded-xl border border-gray-200 p-5">
+                  <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
+                    After Menopause
                   </h3>
-                  <p className="text-gray-700 mb-3">
-                    When fibroids, endometriosis or other conditions are responsible, 3D keyhole surgery may be recommended:
-                  </p>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li><strong>Laparoscopic myomectomy:</strong> Removes fibroids while preserving the uterus</li>
-                    <li><strong>Endometriosis surgery:</strong> Excises endometriosis and relieves pelvic pain</li>
-                    <li><strong>Laparoscopic hysterectomy:</strong> Removal of the uterus when it is medically necessary and other options are not suitable or have not worked</li>
-                  </ul>
-                  <p className="text-gray-700 mt-3">
-                    Surgery is recommended only when it is truly the best choice, and alternatives are discussed first.
+                  <p className="leading-7 text-gray-700">
+                    Any bleeding after menopause is abnormal and needs prompt
+                    medical assessment.
                   </p>
                 </div>
               </div>
-            </div>
+            </section>
 
-            {/* Section 8 — Fertility */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Heavy Bleeding and Fertility
+            {/* Tips */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Helpful Tips While You Seek Treatment
               </h2>
 
-              <p className="text-gray-700">
-                If you hope to conceive, treatment choices matter. Procedures such as hysteroscopic polypectomy and laparoscopic myomectomy aim to treat the cause while preserving the uterus. The clinic also offers fertility and IVF services, so bleeding evaluation and fertility planning can be coordinated together.
-              </p>
-            </div>
-
-            {/* Section 9 — Teenagers */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Heavy Bleeding in Teenagers
-              </h2>
-
-              <p className="text-gray-700">
-                Heavy or prolonged bleeding in a young girl, especially if it leads to tiredness or paleness, should be assessed. Possible causes include hormonal immaturity of the cycle and, sometimes, bleeding disorders. A gentle, respectful consultation, with a parent present if she prefers, helps adolescents feel at ease.
-              </p>
-            </div>
-
-            {/* Section 10 — Menopause */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Heavy Bleeding Near Menopause
-              </h2>
-
-              <p className="text-gray-700">
-                During perimenopause, periods can become heavier and unpredictable. Many cases are hormonal, but evaluation is important to rule out polyps, fibroids and, occasionally, more serious conditions. Any bleeding after menopause should always be checked promptly.
-              </p>
-            </div>
-
-            {/* Section 11 — Everyday Tips */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Everyday Tips While You Seek Treatment
-              </h2>
-
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>Track your periods, noting dates, number of pads used and clots</li>
-                <li>Eat iron-rich foods such as leafy greens, pulses, dates, jaggery and, if you eat them, eggs and meat, along with vitamin C sources to help absorption</li>
-                <li>Stay well hydrated and rest when needed</li>
-                <li>Avoid taking aspirin-type pain relievers unless your doctor advises, as some can increase bleeding</li>
-                <li>Bring your diary and previous reports to the appointment</li>
+              <ul className="list-disc space-y-2 pl-6 leading-7 text-gray-700">
+                <li>
+                  Note the dates and heaviness of your periods in a diary or
+                  phone app
+                </li>
+                <li>Count pads or tampons used per day and note clots</li>
+                <li>
+                  Eat iron-rich foods such as leafy greens, pulses, jaggery,
+                  dates and nuts, along with vitamin C sources
+                </li>
+                <li>Stay hydrated and rest when you feel weak</li>
+                <li>
+                  Do not take painkillers or hormonal pills on your own without
+                  advice, as some medicines can worsen bleeding
+                </li>
+                <li>
+                  Carry previous reports and scans to your appointment
+                </li>
               </ul>
 
-              <p className="text-gray-700 mt-4">
-                These steps support you but do not replace medical evaluation.
+              <p className="mt-4 leading-8 text-gray-700">
+                Your menstrual diary helps the doctor understand your pattern
+                quickly and accurately.
               </p>
-            </div>
+            </section>
 
-            {/* Section 12 — Why Women Trust */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Why Women Trust Dr. Priyanka Gynaec
+            {/* Breaking Silence */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Breaking the Silence: Why Women Delay Treatment
               </h2>
 
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>A listening-first, judgement-free consultation</li>
-                <li>Detailed assessment with 3D/4D ultrasound and hysteroscopy</li>
-                <li>Uterus-preserving options wherever appropriate</li>
-                <li>Advanced 3D laparoscopic surgery when needed</li>
-                <li>Honest advice, with surgery recommended only when necessary</li>
-                <li>Continuity of care from diagnosis to follow-up</li>
-              </ul>
-            </div>
+              <p className="leading-8 text-gray-700">
+                Many women hesitate to speak about heavy periods because of
+                embarrassment, cultural silence, a busy household or the
+                belief that it is part of being a woman. Some fear that
+                treatment will mean surgery. Dr. Priyanka understands these
+                concerns. Your questions are welcome, your privacy is protected
+                and treatment is planned step by step, always with your
+                consent. You do not have to suffer in silence.
+              </p>
+            </section>
 
-            {/* Section 13 — Contact Information */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Clinic Address and Appointments
+            {/* Serving Area */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Caring for Women from Katghar and Across Moradabad
               </h2>
 
-              <div className="bg-[#F8F4EA] text-black rounded-2xl p-8">
-                <h3 className="text-xl font-semibold mb-4">
-                  Contact Information
-                </h3>
+              <p className="leading-8 text-gray-700">
+                Women from Katghar, Moradabad city and surrounding localities
+                visit the clinic for menstrual problems, PCOS, fibroids,
+                pregnancy care and routine womens health. Whether you are a
+                student, a working professional, a homemaker or a mother, you
+                will find expert, respectful care that fits your needs.
+              </p>
+            </section>
 
-                <div className="space-y-4 mb-6">
-                  {/* Clinic Address */}
-                  <div className="flex items-start gap-3">
-                    <MapPin size={20} className="text-black mt-1 shrink-0" />
-                    <div>
-                      <p className="font-semibold">Dr. Priyanka Gynaec Clinic</p>
-                      <p className="text-black">
-                        A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh – 244001
-                      </p>
-                    </div>
-                  </div>
+            {/* Booking */}
+            <section>
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Book Your Appointment with a Heavy Bleeding Doctor near
+                Katghar, Moradabad
+              </h2>
 
-                  <div className="flex items-start gap-3">
-                    <Phone size={20} className="text-black mt-1 shrink-0" />
-                    <div>
-                      <p className="font-semibold">Contact Us</p>
+              <p className="leading-8 text-gray-700">
+                Do not let heavy periods control your life. A timely
+                consultation can identify the cause, protect you from anaemia
+                and bring you relief.
+              </p>
+            </section>
 
-                      <div className="flex items-center gap-3 text-black">
-                        <a href="tel:+919079765578" className="hover:underline">
-                          +91 90797 65578
-                        </a>
+            {/* Appointment CTA */}
+            <section className="rounded-2xl bg-[#F8F4EA] p-6 sm:p-8">
+              <h2 className="mb-4 text-2xl font-bold text-[#74122E]">
+                Book Your Appointment Today
+              </h2>
 
-                        <span className="text-gray-400">|</span>
+              <p className="mb-6 leading-8 text-gray-700">
+                Your health deserves attention, respect and expert care. If you
+                are looking for the best gynaecologist in Civil Lines,
+                Moradabad, take the first step today. A single conversation can
+                bring clarity and relief.
+              </p>
 
-                        <a href="https://wa.me/918979670705" className="hover:underline">
-                          +91 89796 70705 (WhatsApp)
-                        </a>
-                      </div>
+              <div className="flex flex-wrap gap-3">
+                <a
+                  href="tel:+919079765578"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#8F1738] px-6 py-3 font-semibold text-white transition hover:bg-[#74122E]"
+                >
+                  <Phone size={18} />
+                  Call Now
+                </a>
 
-                      <div className="mt-2">
-                        <Mail size={18} className="inline mr-2 text-black" />
-                        <a
-                          href="mailto:drpriyankagynaec@gmail.com"
-                          className="hover:underline"
-                        >
-                          drpriyankagynaec@gmail.com
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="flex items-start gap-3">
-                    <Globe size={20} className="text-black mt-1 shrink-0" />
-                    <div>
-                      <p className="font-semibold">Website</p>
-                      <a
-                        href="https://www.gynaecologistmoradabad.com/"
-                        className="hover:underline text-black"
-                      >
-                        www.gynaecologistmoradabad.com
-                      </a>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="flex gap-4 flex-wrap">
-                  <Link href="/contact">
-                    <button className="bg-white text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition">
-                      <Phone className="inline mr-2" size={18} />
-                      Contact Us
-                    </button>
-                  </Link>
-
-                  <Link href="/services">
-                    <button className="border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-[#e181b5] transition">
-                      Explore Services
-                    </button>
-                  </Link>
-                </div>
+                <a
+                  href="https://wa.me/918979670705"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg border border-[#8F1738] px-6 py-3 font-semibold text-[#8F1738] transition hover:bg-white"
+                >
+                  WhatsApp Us
+                </a>
               </div>
-            </div>
+            </section>
 
-            {/* Section 14 — FAQs */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-6 text-gray-900">
-                Frequently Asked Questions (FAQs)
+            {/* Contact Card */}
+            <section className="rounded-2xl bg-[#F8F4EA] p-6 sm:p-8">
+              <h2 className="mb-6 text-2xl font-bold text-[#74122E]">
+                Contact Dr. Priyanka Gynaec
               </h2>
 
               <div className="space-y-5">
+                <div className="flex items-start gap-3">
+                  <Award className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Doctor</h3>
+                    <p className="text-gray-700">Dr. Priyanka Pachauri</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <Phone className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Phone</h3>
+                    <a
+                      href="tel:+919079765578"
+                      className="text-gray-700 hover:text-[#8F1738]"
+                    >
+                      +91 90797 65578
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <Phone className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">WhatsApp</h3>
+                    <a
+                      href="https://wa.me/918979670705"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-gray-700 hover:text-[#8F1738]"
+                    >
+                      +91 89796 70705
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <Mail className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Email</h3>
+                    <a
+                      href="mailto:drpriyankagynaec@gmail.com"
+                      className="break-all text-gray-700 hover:text-[#8F1738]"
+                    >
+                      drpriyankagynaec@gmail.com
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <MapPin className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Address</h3>
+                    <p className="text-gray-700">
+                      A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar
+                      Pradesh – 244001
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <Globe className="mt-1 shrink-0 text-[#8F1738]" size={21} />
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Website</h3>
+                    <a
+                      href="https://www.gynaecologistmoradabad.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="break-all text-gray-700 hover:text-[#8F1738]"
+                    >
+                      www.gynaecologistmoradabad.com
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Link
+                  href="/contact"
+                  className="rounded-lg bg-[#8F1738] px-6 py-3 font-semibold text-white transition hover:bg-[#74122E]"
+                >
+                  Book Appointment
+                </Link>
+
+                <Link
+                  href="/services"
+                  className="rounded-lg border border-[#8F1738] px-6 py-3 font-semibold text-[#8F1738] transition hover:bg-white"
+                >
+                  Our Services
+                </Link>
+              </div>
+            </section>
+
+            {/* FAQs */}
+            <section>
+              <h2 className="mb-6 text-2xl font-bold text-[#74122E]">
+                Frequently Asked Questions (FAQs)
+              </h2>
+
+              <div className="space-y-4">
                 {faqs.map((faq) => (
-                  <div
+                  <article
                     key={faq.q}
-                    className="border border-gray-200 rounded-lg p-5"
+                    className="rounded-xl border border-gray-200 p-5"
                   >
-                    <h3 className="font-semibold text-gray-900 mb-2">
+                    <h3 className="mb-2 text-lg font-semibold text-[#74122E]">
                       {faq.q}
                     </h3>
-
-                    <p className="text-gray-700">{faq.a}</p>
-                  </div>
+                    <p className="leading-7 text-gray-700">{faq.a}</p>
+                  </article>
                 ))}
               </div>
-            </div>
+            </section>
           </div>
 
-          {/* Sidebar */}
-          <div className="w-full lg:w-[380px] xl:w-[420px] order-2">
-            <div className="lg:sticky lg:top-28 space-y-6">
+          {/* Sidebar Enquiry Form */}
+          <aside className="order-2 w-full lg:w-[380px] xl:w-[420px]">
+            <div className="space-y-6 lg:sticky lg:top-28">
               <LandingEnquiryForm />
             </div>
-          </div>
+          </aside>
         </div>
       </section>
     </main>
