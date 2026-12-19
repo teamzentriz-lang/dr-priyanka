@@ -4,26 +4,26 @@ import { motion } from "framer-motion";
 
 const trustPoints = [
   {
-    title: "Expertise with Heart",
-    body: "Gold medal credentials, international fellowships, and recognition as leaders in laparoscopy, fertility treatment, and expert endometriosis care across India.",
+    title: "Healing with Heart",
+    body: "Gold medal achievements, international fellowship training, and specialized expertise in laparoscopic surgery, fertility care, and advanced endometriosis treatment, dedicated to delivering compassionate women's healthcare.",
     icon:
       "https://res.cloudinary.com/dv9tivfvq/image/upload/v1786383398/doctor-assuarence-1_fkbvtx.svg",
   },
   {
-    title: "Continuity You Can Count On",
-    body: "From first visit through every follow-up, an integrated team that knows your history, remembers your concerns, and ensures seamless care at every stage.",
+    title: "Consistent Care, Lasting Trust.",
+    body: "Our dedicated team provides consistent, personalized care from your first consultation through every follow-up, building lasting trust through compassionate support, clear guidance, and attention to your health at every stage.",
     icon:
       "https://res.cloudinary.com/dv9tivfvq/image/upload/v1786383398/lotus-flower-1_da12vz.svg",
   },
   {
-    title: "The Outcomes You Hope For",
-    body: "Successful pregnancies after years of trying. Pain-free living after endometriosis. Minimally invasive surgeries that protect fertility. Healthy, thriving children under expert care.",
+    title: "Better Care, Brighter Outcomes.",
+    body: "Supporting fertility journeys, managing endometriosis with expert care, offering minimally invasive surgical options, and nurturing healthier pregnancies through personalized, compassionate women's healthcare.",
     icon:
       "https://res.cloudinary.com/dv9tivfvq/image/upload/v1786383397/desktop-moniter-showing-baby-image-1_zcofsl.svg",
   },
   {
-    title: "Her Trust, Earned Daily",
-    body: "Our reputation isn’t built on marketing—it’s built on mothers telling daughters, friends referring friends, and families returning because they’ve experienced care that truly puts them first.",
+    title: "Her Trust, Our Commitment",
+    body: "Our trust is built through genuine patient experiences, heartfelt recommendations, and lasting relationships. Families choose us for compassionate care, personal attention, and a commitment that always puts women's health first.",
     icon:
       "https://res.cloudinary.com/dv9tivfvq/image/upload/v1786383397/ayurveda-symbol-1_ylxp2i.svg",
   },
@@ -43,10 +43,10 @@ export default function WhyTrust() {
           className="max-w-3xl mx-auto mb-10 text-center"
         >
           <h2 className="font-display text-3xl md:text-5xl lg:text-6xl text-[#004B28] leading-[1.15]">
-            Why women across India{" "}
+            Why every woman deserves {" "}
             <span className="block">
-              <em className="font-display italic">trust</em> Dr. Priyanka{" "}
-              <em className="font-display italic">Gynaec</em>
+              <em className="font-display italic"> Care</em> Dr. Priyanka{" "}
+              <em className="font-display italic">Gynaecologist Moradabad</em>
             </span>
           </h2>
         </motion.div>

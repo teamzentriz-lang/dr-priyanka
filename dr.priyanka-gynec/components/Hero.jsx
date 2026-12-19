@@ -61,7 +61,7 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
           className="mt-5 text-3xl leading-[0.98] font-display italic tracking-tight text-[#004b28] md:text-3xl lg:text-6xl"
         >
-          Her Health First
+          Her Care, Our Priority
         </motion.h1>
 
         <motion.p
@@ -69,9 +69,7 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.34 }}
           className="mt-7 max-w-6xl text-sm leading-relaxed font-display italic text-[#14271d]/80 md:text-[15px]"
         >
-          Her journey. Her choices. Always. At Dr. Priyanka Gynaec, we combine genuine
-          warmth with world-class expertise and cutting-edge technology,
-          supporting every stage of your journey.
+          At Dr. Priyanka Gynaecologist Moradabad, we provide compassionate, personalized women's healthcare with expert guidance and advanced medical care. From pregnancy and fertility to comprehensive gynaecological treatments, your health, comfort, and well-being always come first..
         </motion.p>
 
         <motion.div

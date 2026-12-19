@@ -3,10 +3,10 @@
 import { useEffect, useRef, useState } from "react";
 
 const techs = [
-  { title: "High-Definition 3D", sub: "Laparoscopic Surgery" },
-  { title: "Volusun E22BT2024, with 3d", sub: "& 4D ultrasound machine" },
-  { title: "GERI time-lapse imaging", sub: "incubator" },
-  { title: "AI-powered semen analysis", sub: "and DNA integrity testing" },
+  { title: "Advanced 3D laparoscopic", sub: "surgical care" },
+  { title: "Modern 3D & 4D", sub: "diagnostic ultrasound technology" },
+  { title: "Advanced GERI time-lapse", sub: "embryo monitoring" },
+  { title: "Modern semen analysis", sub: "and DNA fragmentation testing" },
 ];
 
 function FadeUpHeading() {
@@ -39,8 +39,7 @@ function FadeUpHeading() {
         transition: "opacity 0.8s ease-out, transform 0.8s ease-out",
       }}
     >
-      Empowering <span className="font-display italic">Women and Families</span> through
-      advanced medical technology
+      Empowering <span className="font-display italic"> Every Woman </span> with expert care and modern technology
     </h2>
   );
 }

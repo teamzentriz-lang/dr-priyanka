@@ -50,9 +50,9 @@ export default function CTASection() {
               transition={{ duration: 0.8 }}
               className="font-display text-5xl md:text-6xl lg:text-7xl leading-[1.05] mb-8 text-green-800"
             >
-              Care, that puts
+              Your health
               <br />
-              <span className="italic">You First</span>
+              <span className="italic">Our heartfelt priority </span>
             </motion.h2>
 
             {/* Description */}
@@ -63,9 +63,7 @@ export default function CTASection() {
               transition={{ delay: 0.15, duration: 0.8 }}
               className="text-green-900/90 text-lg md:text-xl leading-relaxed mb-6 max-w-xl"
             >
-              Ready to meet a team that truly listens? Schedule your
-              consultation and discover healthcare designed around your
-              life, your choices, and your story.
+              Ready to take the next step towards better women's health? Book your consultation with Dr. Priyanka Gynaecologist Moradabad and experience compassionate care, expert guidance, and personalized treatment designed around your health, comfort, and individual needs.
             </motion.p>
 
             <motion.p
@@ -75,8 +73,7 @@ export default function CTASection() {
               transition={{ delay: 0.25, duration: 0.8 }}
               className="text-green-900/90 text-lg md:text-xl leading-relaxed mb-10 max-w-xl"
             >
-              Call us or send a message for appointment queries,
-              directions, or quick questions.
+              Contact Dr. Priyanka Gynaecologist Moradabad by phone or message for appointment bookings, clinic directions, and any questions about your women's healthcare needs.
             </motion.p>
 
             {/* Phone Numbers */}

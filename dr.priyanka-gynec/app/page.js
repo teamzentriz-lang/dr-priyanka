@@ -70,22 +70,15 @@ export default function HomePage() {
             {/* Left */}
             <div>
               <h2 className="font-display italic text-[#005c3c] text-[48px] md:text-[60px] lg:text-[65px] leading-[0.9] tracking-[-0.07em]">
-                Her Story, Always
+               Her Journey, Our Care
               </h2>
             </div>
 
             {/* Right */}
             <div className="max-w-[640px]">
               <p className="text-[#24333B] text-[16px] md:text-[18px] leading-[1.2] font-light">
-                At Dr. Priyanka gynaec, Her Health First isn't just a promise—
-                it's a philosophy. We place your comfort, your choices, and your
-                story at the center of everything we do. Whether you're
-                navigating fertility, preparing for birth, or managing complex
-                conditions—we listen first, then bring world-class expertise and
-                cutting-edge technology to support you. 3D laparoscopy.
-                AI-based imaging. Time-lapse embryo monitoring. We have it all,
-                but we use it with empathy, patience, and genuine care for your
-                unique path. This is healthcare we've designed around your life.
+    
+                At Dr. Priyanka Gynaecologist Moradabad, we believe every woman deserves compassionate care, personalized attention, and the confidence to make informed decisions about her health. From menstrual health and fertility concerns to pregnancy care, motherhood, and advanced gynaecological treatments, we stand beside you at every stage of life. By combining medical expertise, modern technology, and a warm, patient-first approach, we make your healthcare journey more comfortable, informed, and reassuring. Because your health is personal, and your care should be too..
               </p>
             </div>
 

@@ -67,13 +67,13 @@ export default function SpecialityScroll({ services: propServices }) {
                 tracking-[-0.03em]
               "
             >
-              Care that grows
+              Every stage of
               <br />
-              with Her—
+             her life-
               <span className="italic block">
-                at every
+                every step of
                 <br />
-                life stage
+                our care
               </span>
             </h2>
           </div>
@@ -188,13 +188,13 @@ export default function SpecialityScroll({ services: propServices }) {
                 leading-[0.95]
               "
             >
-              Care that grows
+              Every Stage of
               <br />
-              with Her—
+              Her Life,
               <span className="italic block">
-                at every
+               Every Step of
                 <br />
-                life stage
+                Our Care
               </span>
             </h2>
           </div>

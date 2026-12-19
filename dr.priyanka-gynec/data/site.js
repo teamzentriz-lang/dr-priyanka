@@ -1151,37 +1151,37 @@ export const services = [
 export const testimonials = [
   {
     quote:
-      "We came to know about Dr. Priyanka Gynaec through Instagram and decided to consult her. From our first visit, we felt comfortable and understood. The doctor explained everything clearly and guided us at every step. We are truly grateful for the care and support we received and highly recommend Dr. Priyanka Gynaec.",
-    name: "Rudri J",
+      "We discovered Dr. Priyanka Gynaecologist Moradabad through Instagram and had a truly positive experience. Her compassionate approach, clear explanations, and personalized care made us feel comfortable and well-guided throughout our visit.",
+    name: " Rudri J",
   },
 
   {
     quote:
-      "I have been following Dr. Priyanka Gynaec on Instagram for a long time. Her positive approach and the way she explains things gave me a lot of confidence. The doctor and her entire team were extremely supportive, caring, and friendly throughout. Thank you for making our journey so much easier.",
+      "I have followed Dr. Priyanka Gynaecologist Moradabad on Instagram for a long time, and her positive approach inspired my confidence. She and her entire team were incredibly supportive, caring, and friendly throughout our journey",
     name: "Sneha Singh",
   },
 
   {
     quote:
-      "Dr. Priyanka Gynaec is a wonderful place for women's healthcare. The doctor is knowledgeable, caring, and very supportive. She listens patiently and explains every treatment and procedure clearly. The entire team is professional and compassionate. Highly recommended for anyone looking for trusted and personalized women's care.",
+      "Dr. Priyanka Gynaecologist Moradabad is a trusted choice for women's healthcare. Her compassionate approach, clear guidance, and personalized attention, along with her supportive team, made the experience truly reassuring. Highly recommended!",
     name: "Helna Mary Nelson",
   },
 
   {
     quote:
-      "Dr. Priyanka Gynaec provided us with excellent care and made us feel comfortable from the very beginning. The doctor's expertise, patience, and genuine concern for patients made a huge difference. The staff was also very kind, cooperative, and always ready to help. We are truly thankful for the wonderful experience.",
+      "Dr. Priyanka Gynaecologist Moradabad made us feel comfortable and cared for from the very beginning. Her expertise, patience, and compassionate approach, along with her supportive team, made our experience truly reassuring",
     name: "Shaista Maniyar",
   },
 
   {
     quote:
-      "We are very thankful to Dr. Priyanka for her guidance and support. We had visited different places before, but after consulting her, we finally felt confident and hopeful. She patiently understood our concerns and guided us with the right treatment. We are extremely grateful for the care we received.",
+      "We are truly grateful to Dr. Priyanka Gynaecologist Moradabad for her compassionate care and guidance. Her patience, understanding, and personalized treatment gave us renewed confidence and hope throughout our journey.",
     name: "Mohan K C",
   },
 
   {
     quote:
-      "Dr. Priyanka is extremely caring, approachable, and dedicated towards her patients. She made me feel comfortable and confident throughout my pregnancy journey. The staff is also very kind and helpful. I am truly grateful for the care and attention I received and would highly recommend Dr. Priyanka Gynaec.",
+      "Dr. Priyanka Gynaecologist Moradabad made my pregnancy journey comfortable with her compassionate care and constant guidance. Her dedication and supportive staff made the entire experience reassuring. Highly recommended!",
     name: "Poojitha N",
   },
 ];

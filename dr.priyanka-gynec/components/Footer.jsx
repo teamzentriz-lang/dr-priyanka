@@ -17,7 +17,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-8">
           <div className="md:col-span-4">
             <div className="flex items-center gap-1.5 mb-5">
-              <span className="font-display italic text-2xl text-[#004b28]">Dr. Priyanka</span>
+              <span className="font-display italic text-2xl text-[#004b28]">Dr.Priyanka </span>
               <svg
                 width="22"
                 height="22"
@@ -41,16 +41,13 @@ export default function Footer() {
                   opacity="0.7"
                 />
               </svg>
-              <span className="font-display text-2xl text-[#004b28]">Gynaec</span>
+              <span className="font-display text-2xl text-[#004b28]">Gynaecologist</span>
             </div>
             <p className="font-display italic text-[#004b28] text-lg mb-4">
-              Fertility • Maternity • 3D Laparoscopy
+              Gynaecology • Fertility • Advanced Surgical Care
             </p>
             <p className="text-sm leading-relaxed text-[#14271d]/75 max-w-sm">
-              Dr. Priyanka Gynaec is a leading women&apos;s health and fertility center in
-              Moradabad, offering advanced Gynaecology, laparoscopy, IVF, and pregnancy
-              care with expert doctors and compassionate support at every stage of a
-              woman&apos;s life.
+              Dr. Priyanka Gynaecologist Moradabad is dedicated to comprehensive women's healthcare, offering expert gynaecological consultations, fertility care, advanced laparoscopic treatments, IVF services, and personalized pregnancy support.
             </p>
             <div className="flex gap-3 mt-6">
               {siteInfo.socials.map((s) => {

@@ -8,7 +8,7 @@ export default function MomentsSection() {
       <div className="mx-auto max-w-6xl px-6 md:px-10">
         <Reveal className="text-center max-w-2xl mx-auto mb-14">
           <h2 className="font-display text-4xl md:text-5xl text-green-800">
-            Moments that <span className="italic-accent !text-green-800">Move Us</span>
+            Stories that <span className="italic-accent !text-green-800"> Inspire Us.</span>
           </h2>
         </Reveal>
 

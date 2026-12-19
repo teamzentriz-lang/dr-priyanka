@@ -43,9 +43,9 @@ export default function Testimonials() {
               </p>
 
               <h2 className="font-display text-[52px] md:text-[72px] lg:text-[54px] leading-[1.05] text-green-800 italic">
-                Real people
+                Her journey
                 <br />
-                Real results
+                Our Care
               </h2>
             </div>
           </Reveal>
