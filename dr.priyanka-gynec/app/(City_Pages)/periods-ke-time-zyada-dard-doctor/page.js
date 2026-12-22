@@ -25,13 +25,13 @@ export const metadata = {
   ],
   alternates: {
     canonical:
-      "https://www.gynaecologistmoradabad.com/periods-mein-zyada-dard-doctor-moradabad",
+      "https://www.gynaecologistmoradabad.com/periods-ke-time-zyada-dard-doctor",
   },
   openGraph: {
     title: "Periods Mein Zyada Dard? Moradabad Ke Doctor – Dr. Priyanka",
     description:
       "Periods ke time bahut zyada dard hota hai? Dr. Priyanka, Moradabad ki trusted gynaecologist, batayengi iske causes, red flags aur sahi treatment.",
-    url: "https://www.gynaecologistmoradabad.com/periods-mein-zyada-dard-doctor-moradabad",
+    url: "https://www.gynaecologistmoradabad.com/periods-ke-time-zyada-dard-doctor",
     siteName: "Dr. Priyanka Gynaec",
     locale: "en_IN",
     type: "website",

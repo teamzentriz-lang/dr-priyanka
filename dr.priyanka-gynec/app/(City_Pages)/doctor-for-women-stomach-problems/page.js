@@ -27,7 +27,7 @@ export const metadata = {
 
 
   alternates: {
-    canonical: "https://www.gynaecologistmoradabad.com/doctor-for-women-stomach-problems",
+    canonical: "https://www.gynaecologistmoradabad.com/doctor-for-womens-stomach-problems",
   },
 
 
@@ -35,7 +35,7 @@ export const metadata = {
     title: "Best Lady Doctor for Stomach Problems in Moradabad | Dr. Priyanka Pachauri",
     description:
       "Find a lady doctor in Moradabad for stomach pain, abdominal pain, acidity, lower stomach pain, and women's health concerns.",
-    url: "https://www.gynaecologistmoradabad.com/doctor-for-women-stomach-problems",
+    url: "https://www.gynaecologistmoradabad.com/doctor-for-womens-stomach-problems",
     siteName: "Dr. Priyanka Gynaec",
     locale: "en_IN",
     type: "website",

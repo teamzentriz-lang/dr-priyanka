@@ -20,14 +20,14 @@ export const metadata = {
   ],
 
   alternates: {
-    canonical: "https://www.gynaecologistmoradabad.com/laparoscopic-hysterectomy-in-moradabad",
+    canonical: "https://www.gynaecologistmoradabad.com/laparoscopic-hysterectomy-moradabad",
   },
 
   openGraph: {
     title: "Laparoscopic Hysterectomy in Moradabad | Dr. Priyanka Gynaec",
     description:
       "Safe, minimally invasive laparoscopic hysterectomy in Moradabad with fast recovery & advanced 3D technology. Expert care by Dr. Priyanka Gynaec. Book today.",
-    url: "https://www.gynaecologistmoradabad.com/laparoscopic-hysterectomy-in-moradabad",
+    url: "https://www.gynaecologistmoradabad.com/laparoscopic-hysterectomy-moradabad",
     siteName: "Dr. Priyanka Gynaec",
     locale: "en_IN",
     type: "website",

@@ -26,14 +26,14 @@ export const metadata = {
   ],
   alternates: {
     canonical:
-      "https://www.gynaecologistmoradabad.com/water-birth-and-normal-delivery-moradabad",
+      "https://www.gynaecologistmoradabad.com/water-birth-normal-delivery-moradabad",
   },
   openGraph: {
     title:
       "Water Birth and Normal Delivery in Moradabad | Dr. Priyanka Pachauri",
     description:
       "Curious about water birth and natural delivery options in Moradabad? Learn how it works and what to consider. Dr. Priyanka Pachauri supports normal delivery wherever safely possible. Book by call, WhatsApp, or online.",
-    url: "https://www.gynaecologistmoradabad.com/water-birth-and-normal-delivery-moradabad",
+    url: "https://www.gynaecologistmoradabad.com/water-birth-normal-delivery-moradabad",
     siteName: "Dr. Priyanka Gynaec",
     locale: "en_IN",
     type: "website",

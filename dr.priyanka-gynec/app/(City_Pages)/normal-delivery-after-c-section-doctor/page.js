@@ -27,14 +27,14 @@ export const metadata = {
   ],
   alternates: {
     canonical:
-      "https://www.gynaecologistmoradabad.com/normal-delivery-after-c-section-doctor-moradabad",
+      "https://www.gynaecologistmoradabad.com/normal-delivery-after-c-section-doctor",
   },
   openGraph: {
     title:
       "Normal Delivery After C-Section Doctor in Moradabad | Dr. Priyanka Pachauri",
     description:
       "Want a normal delivery after a previous C-section in Moradabad? Dr. Priyanka Pachauri offers careful evaluation and support to help you achieve a safe vaginal birth. Book by call, WhatsApp, or online.",
-    url: "https://www.gynaecologistmoradabad.com/normal-delivery-after-c-section-doctor-moradabad",
+    url: "https://www.gynaecologistmoradabad.com/normal-delivery-after-c-section-doctor",
     siteName: "Dr. Priyanka Gynaec",
     locale: "en_IN",
     type: "website",

@@ -26,14 +26,14 @@ export const metadata = {
   ],
   alternates: {
     canonical:
-      "https://www.gynaecologistmoradabad.com/shadi-ke-baad-pregnancy-problem-doctor-moradabad",
+      "https://www.gynaecologistmoradabad.com/shadi-ke-baad-pregnancy-problem-doctor",
   },
   openGraph: {
     title:
       "Shadi Ke Baad Pregnancy Problem Doctor Moradabad | Dr. Priyanka Pachauri",
     description:
       "Shadi ke baad pregnancy nahi ho rahi Moradabad mein? Dr. Priyanka Pachauri expert fertility evaluation aur treatment dete hain. Call, WhatsApp ya website se appointment book karein.",
-    url: "https://www.gynaecologistmoradabad.com/shadi-ke-baad-pregnancy-problem-doctor-moradabad",
+    url: "https://www.gynaecologistmoradabad.com/shadi-ke-baad-pregnancy-problem-doctor",
     siteName: "Dr. Priyanka Gynaec",
     locale: "en_IN",
     type: "website",

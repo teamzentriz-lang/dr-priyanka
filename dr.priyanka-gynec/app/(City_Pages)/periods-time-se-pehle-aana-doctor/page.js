@@ -27,13 +27,13 @@ export const metadata = {
   ],
   alternates: {
     canonical:
-      "https://www.gynaecologistmoradabad.com/periods-time-se-pehle-aana-doctor-moradabad",
+      "https://www.gynaecologistmoradabad.com/periods-time-se-pehle-aana-doctor",
   },
   openGraph: {
     title: "Periods Time Se Pehle Aana Doctor Moradabad | Dr. Priyanka",
     description:
       "Periods time se pehle aa rahe hain? Jaaniye karan, lakshan aur ilaj. Moradabad mein Dr. Priyanka Pachauri se consult karein. Call +91 90797 65578.",
-    url: "https://www.gynaecologistmoradabad.com/periods-time-se-pehle-aana-doctor-moradabad",
+    url: "https://www.gynaecologistmoradabad.com/periods-time-se-pehle-aana-doctor",
     siteName: "Dr. Priyanka Gynaec",
     locale: "en_IN",
     type: "website",
