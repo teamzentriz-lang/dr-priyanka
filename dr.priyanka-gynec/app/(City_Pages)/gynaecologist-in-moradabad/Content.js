@@ -1,61 +1,43 @@
+// components/GynaecologistInMoradabad.js
+
 import Link from "next/link";
-import {
-  Phone,
-  CheckCircle2,
-  MapPin,
-  Shield,
-  Mail,
-  Clock,
-  Activity,
-  Heart,
-  Star,
-  Award,
-  Globe,
-} from "lucide-react";
+import { Award, Globe, Mail, MapPin, Phone } from "lucide-react";
 import LandingEnquiryForm from "@/components/LandingEnquiryForm";
 import Banner from "./Banner";
 
 export default function GynaecologistInMoradabad() {
   const faqs = [
     {
-      q: "Who is a gynaecologist in Moradabad for women's health concerns?",
-      a: "Dr. Priyanka Pachauri is a Consultant Obstetrician, Gynaecologist and Infertility Specialist in Moradabad. She provides consultation for menstrual problems, pregnancy, infertility, PCOS, fibroids, ovarian cysts, endometriosis and other women's health concerns.",
+      q: "Who is a gynaecologist?",
+      a: "A doctor who diagnoses and treats conditions of the female reproductive system.",
     },
     {
-      q: "What conditions does Dr. Priyanka Pachauri treat?",
-      a: "Her areas of care include menstrual disorders, PCOS, fibroids, ovarian cysts, endometriosis, infertility, pregnancy-related concerns and selected gynaecological conditions requiring laparoscopic treatment.",
+      q: "Can I visit during my period?",
+      a: "Yes. Do not delay care for heavy bleeding or severe pain.",
     },
     {
-      q: "Does Dr. Priyanka provide pregnancy and antenatal care?",
-      a: "Yes. Antenatal and obstetric care is provided for pregnancy monitoring and management according to the individual patient's requirements.",
+      q: "Are irregular periods always due to PCOS?",
+      a: "No. Thyroid problems, pregnancy, stress and other factors can also cause them.",
     },
     {
-      q: "Does she provide infertility and IVF treatment?",
-      a: "Dr. Priyanka provides fertility consultation and treatment planning, including options such as ovulation induction, IUI, IVF and ICSI where clinically appropriate.",
+      q: "When should pregnancy check-ups begin?",
+      a: "Book as soon as you get a positive pregnancy test.",
     },
     {
-      q: "Does Dr. Priyanka perform laparoscopic surgery?",
-      a: "Her surgical expertise includes minimally invasive laparoscopic gynaecological procedures. The suitability of laparoscopic surgery depends on the patient's diagnosis and individual clinical circumstances.",
+      q: "Is normal delivery possible after a caesarean?",
+      a: "Sometimes. Your doctor must assess your individual suitability.",
     },
     {
-      q: "Can I consult her for PCOS and irregular periods?",
-      a: "Yes. Women with irregular periods, PCOS-related concerns and other menstrual problems can consult Dr. Priyanka for evaluation and treatment planning.",
+      q: "Is IVF the first treatment for infertility?",
+      a: "Not always. It depends on your age, diagnosis and history.",
     },
     {
-      q: "Can fibroids and ovarian cysts be treated laparoscopically?",
-      a: "Selected fibroids and ovarian cysts may be treated using laparoscopic procedures. Whether laparoscopic surgery is appropriate depends on the size, location, symptoms and other characteristics of the condition.",
+      q: "Do all fibroids need surgery?",
+      a: "No. Treatment depends on symptoms, size, location and pregnancy plans.",
     },
     {
-      q: "Where is Dr. Priyanka Pachauri located in Moradabad?",
-      a: "The clinic address is A2, Near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh – 244001.",
-    },
-    {
-      q: "Can patients from Rampur, Amroha and Sambhal consult Dr. Priyanka?",
-      a: "Yes. Patients from Moradabad and nearby districts can contact the clinic regarding consultation and treatment availability.",
-    },
-    {
-      q: "How can I book an appointment?",
-      a: "You can contact the clinic using the listed phone or WhatsApp number to confirm appointment availability and consultation timings.",
+      q: "Will laparoscopy leave scars?",
+      a: "It usually leaves small scars that tend to fade with time.",
     },
   ];
 
@@ -63,669 +45,531 @@ export default function GynaecologistInMoradabad() {
     <main className="bg-white">
       <Banner />
 
-      <section className="py-16 px-6">
-        <div className="max-w-7xl mx-auto flex flex-col lg:flex-row gap-10">
-          {/* Main Content */}
-          <div className="flex-1 order-1">
-            {/* Section 1 — Introduction */}
-            <div className="mb-12">
-              <h1 className="text-3xl font-serif mb-4 text-gray-900">
-                Gynaecologist in Moradabad – Dr. Priyanka Pachauri
+      <section className="px-6 py-16">
+        <div className="mx-auto flex max-w-7xl flex-col gap-10 lg:flex-row">
+          <div className="order-1 flex-1">
+            <section className="mb-12">
+              <h1 className="mb-4 font-serif text-3xl text-gray-900">
+                Gynaecologist in Moradabad: Complete Women’s Healthcare by Dr. Priyanka Pachauri
               </h1>
 
-              <p className="text-gray-700 mb-4">
-                Finding the right gynaecologist in Moradabad is important for women dealing with menstrual problems, PCOS, pregnancy, infertility, pelvic pain, fibroids, ovarian cysts or other reproductive health concerns. Good gynaecological care starts with understanding the patient's symptoms and medical history and then selecting appropriate investigations and treatment.
-              </p>
-
-              <p className="text-gray-700">
-                Dr. Priyanka Pachauri is a Consultant Obstetrician, Gynaecologist and Infertility Specialist in Moradabad. Her areas of care include general gynaecology, pregnancy and antenatal care, infertility and fertility treatment, and minimally invasive laparoscopic gynaecological procedures.
-              </p>
-            </div>
-
-            {/* Section 2 — Dr. Priyanka Pachauri */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Dr. Priyanka Pachauri – Gynaecologist in Moradabad
+              <h2 className="mb-4 text-xl font-semibold text-gray-900">
+                Trusted Care for Every Stage of a Woman’s Life
               </h2>
 
-              <p className="text-gray-700 mb-4">
-                Dr. Priyanka Pachauri provides women's healthcare across different stages of reproductive life. Her clinical areas include menstrual health, pregnancy care, fertility concerns and gynaecological conditions that may require medical or surgical treatment.
+              <p className="mb-4 text-gray-700">
+                Finding the right gynaecologist in Moradabad is an important decision, because you need a doctor who listens patiently, explains clearly and helps you feel comfortable discussing even the most personal health concerns.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Dr. Priyanka Gynaec brings together gynaecology, pregnancy care, fertility treatment and laparoscopic surgery, so women can receive guidance for many different health needs from one dedicated team.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Whether you are a teenager with painful periods, a couple planning a family, an expectant mother or a woman approaching menopause, your care should match your age, symptoms, medical history and personal goals.
               </p>
 
               <p className="text-gray-700">
-                A consultation generally begins with a discussion of symptoms, previous medical history, menstrual or pregnancy history and any existing reports. Depending on the concern, clinical examination, ultrasound, blood tests or other investigations may be recommended. Treatment is then planned according to the patient's diagnosis, symptoms, age, reproductive goals and overall health.
+                Our approach is simple: understand your concern first, recommend only the investigations that are needed, discuss the available choices and help you make an informed decision without pressure.
               </p>
-            </div>
+            </section>
 
-            {/* Section 3 — Qualifications & Professional Expertise */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Qualifications & Professional Expertise
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Meet Dr. Priyanka Pachauri
               </h2>
 
-              <p className="text-gray-700 mb-4">
-                Dr. Priyanka Pachauri's professional background includes:
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Qualifications and Training
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Dr. Priyanka Pachauri is a Consultant Obstetrician, Gynaecologist and Infertility Specialist who completed her MBBS from Gajra Raja Medical College, Gwalior, in 2012.
               </p>
 
-              <ul className="text-gray-700 space-y-2 list-disc pl-5 mb-4">
-                <li>MBBS from Gajra Raja Medical College (GRMC), Gwalior</li>
-                <li>MS in Obstetrics & Gynaecology from Sardar Patel Medical College (SPMC), Bikaner</li>
-                <li>Fellowship in Minimal Access Surgery (FMAS)</li>
-                <li>Fellowship in Laparoscopic Surgery</li>
-                <li>Fellowship in Advanced Infertility</li>
-                <li>Consultant, Gynaecology at Ujala Cygnus BrightStar Hospital, Moradabad</li>
-                <li>Clinical association with Shree Advanced Urogynae Clinic</li>
-              </ul>
+              <p className="mb-4 text-gray-700">
+                She earned her MS in Obstetrics and Gynaecology from Sardar Patel Medical College, Bikaner, in 2016, building a strong foundation in both pregnancy care and women’s reproductive health.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Her additional training includes a Fellowship in Minimal Access Surgery, a Fellowship in Laparoscopic Surgery and an Advanced Fellowship in Infertility.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Where She Practises
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Dr. Pachauri is Co-Founder and Consultant at Shree Advanced Urogynae Clinic in Moradabad, where she focuses on personalised care for women with a wide range of concerns.
+              </p>
 
               <p className="text-gray-700">
-                Her combination of obstetric, gynaecological, fertility and minimally invasive surgical training allows patients to discuss different women's health concerns with a specialist who can evaluate the condition and guide them toward appropriate treatment.
+                She also serves as a Consultant Gynaecologist at Ujala Cygnus BrightStar Hospital, New Moradabad.
               </p>
-            </div>
+            </section>
 
-            {/* Section 4 — Gynaecology Services in Moradabad */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Gynaecology Services in Moradabad
-              </h2>
-
-              <p className="text-gray-700 mb-4">
-                Gynaecological problems can range from simple menstrual irregularities to conditions requiring long-term management or surgery.
-              </p>
-
-              <p className="text-gray-700 mb-4">
-                Dr. Priyanka provides consultation and treatment planning for concerns including:
-              </p>
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5 mb-4">
-                <li>Irregular periods</li>
-                <li>Heavy menstrual bleeding</li>
-                <li>Painful periods</li>
-                <li>PCOS and hormonal concerns</li>
-                <li>Fibroids</li>
-                <li>Ovarian cysts</li>
-                <li>Endometriosis</li>
-                <li>Uterine polyps</li>
-                <li>Pelvic pain</li>
-                <li>Infertility</li>
-                <li>Recurrent pregnancy loss</li>
-                <li>Pelvic organ prolapse</li>
-                <li>Abnormal uterine bleeding</li>
-                <li>Other reproductive health concerns</li>
-              </ul>
-
-              <p className="text-gray-700">
-                The appropriate treatment depends on the underlying cause rather than only the symptoms.
-              </p>
-            </div>
-
-            {/* Section 5 — Pregnancy & Antenatal Care */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Pregnancy & Antenatal Care
-              </h2>
-
-              <p className="text-gray-700 mb-4">
-                Pregnancy requires regular medical supervision to monitor the health of both mother and baby.
-              </p>
-
-              <p className="text-gray-700 mb-4">
-                Dr. Priyanka provides pregnancy and antenatal care in Moradabad, including routine pregnancy consultations and monitoring according to the stage and requirements of each pregnancy.
-              </p>
-
-              <p className="text-gray-700 mb-4">
-                Antenatal care may include:
-              </p>
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5 mb-4">
-                <li>Pregnancy confirmation and initial assessment</li>
-                <li>Regular antenatal check-ups</li>
-                <li>Maternal health monitoring</li>
-                <li>Fetal growth and wellbeing assessment</li>
-                <li>Pregnancy screening</li>
-                <li>Blood pressure and blood sugar monitoring</li>
-                <li>Guidance regarding nutrition and lifestyle</li>
-                <li>Birth planning</li>
-                <li>Identification of pregnancy-related complications</li>
-                <li>Postnatal follow-up</li>
-              </ul>
-
-              <p className="text-gray-700">
-                Women planning pregnancy can also seek preconception consultation to discuss medical history, previous pregnancy outcomes, medications and factors that may affect pregnancy.
-              </p>
-            </div>
-
-            {/* Section 6 — High-Risk Pregnancy Care */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                High-Risk Pregnancy Care
-              </h2>
-
-              <p className="text-gray-700 mb-4">
-                Some pregnancies require more frequent monitoring because of maternal health conditions, previous pregnancy complications or problems that develop during pregnancy.
-              </p>
-
-              <p className="text-gray-700 mb-4">
-                Specialist obstetric care may be required for conditions such as:
-              </p>
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5 mb-4">
-                <li>High blood pressure during pregnancy</li>
-                <li>Preeclampsia</li>
-                <li>Gestational diabetes</li>
-                <li>Fetal growth restriction</li>
-                <li>Previous pregnancy complications</li>
-                <li>Recurrent pregnancy loss</li>
-                <li>Other pregnancy conditions requiring closer supervision</li>
-              </ul>
-
-              <p className="text-gray-700">
-                The purpose of high-risk pregnancy care is to identify potential complications early and determine appropriate monitoring, investigations and treatment.
-              </p>
-            </div>
-
-            {/* Section 7 — Infertility Treatment & IVF */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Infertility Treatment & IVF in Moradabad
-              </h2>
-
-              <p className="text-gray-700 mb-4">
-                Infertility can have female, male or combined factors. For this reason, fertility evaluation should consider both partners when clinically appropriate.
-              </p>
-
-              <p className="text-gray-700 mb-4">
-                Dr. Priyanka provides fertility consultation and treatment planning for couples experiencing difficulty conceiving.
-              </p>
-
-              <p className="text-gray-700 mb-4">
-                Depending on the diagnosis, treatment may include:
-              </p>
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5 mb-4">
-                <li>Fertility evaluation</li>
-                <li>Ovulation assessment</li>
-                <li>Ovulation induction</li>
-                <li>IUI</li>
-                <li>IVF</li>
-                <li>ICSI</li>
-                <li>Evaluation of female reproductive factors</li>
-                <li>Assessment of male fertility factors</li>
-                <li>Fertility counselling</li>
-                <li>Treatment planning after previous unsuccessful attempts</li>
-              </ul>
-
-              <p className="text-gray-700">
-                The appropriate fertility treatment depends on factors such as age, ovarian reserve, ovulation, sperm parameters, medical history, previous treatment and other investigation results. Patients from Moradabad and nearby districts can consult for fertility evaluation and discuss which treatment options may be appropriate for their situation.
-              </p>
-            </div>
-
-            {/* Section 8 — PCOS & Hormonal Problems */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                PCOS & Hormonal Problems
-              </h2>
-
-              <p className="text-gray-700">
-                Polycystic ovary syndrome (PCOS) can affect menstrual cycles, ovulation and fertility. Some women may also experience acne, increased hair growth or changes in weight. Women may consult a gynaecologist for irregular periods, delayed periods, absent periods, PCOS-related fertility problems, hormonal concerns, difficulty with ovulation, and abnormal menstrual patterns. Management depends on the patient's symptoms, reproductive plans and underlying health factors.
-              </p>
-            </div>
-
-            {/* Section 9 — Heavy, Painful & Irregular Periods */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Heavy, Painful & Irregular Periods
-              </h2>
-
-              <p className="text-gray-700 mb-4">
-                Changes in menstrual bleeding should not always be ignored, especially when they are persistent or significantly affect daily life.
-              </p>
-
-              <p className="text-gray-700 mb-4">
-                A gynaecological evaluation may be appropriate for:
-              </p>
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5 mb-4">
-                <li>Very heavy periods</li>
-                <li>Periods lasting longer than usual</li>
-                <li>Severe menstrual pain</li>
-                <li>Irregular menstrual cycles</li>
-                <li>Bleeding between periods</li>
-                <li>Bleeding after intercourse</li>
-                <li>Periods that have stopped unexpectedly</li>
-              </ul>
-
-              <p className="text-gray-700">
-                Possible causes can include hormonal changes, PCOS, fibroids, polyps, endometriosis and other gynaecological conditions. Investigations are selected according to the patient's symptoms and medical history.
-              </p>
-            </div>
-
-            {/* Section 10 — Fibroid Treatment in Moradabad */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Fibroid Treatment in Moradabad
-              </h2>
-
-              <p className="text-gray-700 mb-4">
-                Uterine fibroids are non-cancerous growths that can occur in or around the uterus. Some women have no symptoms, while others may experience heavy periods, pelvic pressure, pain or fertility problems.
-              </p>
-
-              <p className="text-gray-700 mb-4">
-                Treatment depends on factors such as:
-              </p>
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5 mb-4">
-                <li>Number and size of fibroids</li>
-                <li>Location of fibroids</li>
-                <li>Symptoms</li>
-                <li>Age</li>
-                <li>Fertility plans</li>
-                <li>Previous treatment</li>
-                <li>Overall health</li>
-              </ul>
-
-              <p className="text-gray-700">
-                Depending on the clinical situation, treatment may involve monitoring, medication or surgery. For selected patients requiring surgery, laparoscopic myomectomy may be considered as a minimally invasive approach to removing fibroids while retaining the uterus.
-              </p>
-            </div>
-
-            {/* Section 11 — Ovarian Cyst Evaluation & Treatment */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Ovarian Cyst Evaluation & Treatment
-              </h2>
-
-              <p className="text-gray-700 mb-4">
-                Ovarian cysts are commonly identified during ultrasound examinations. Many cysts are benign and may resolve without treatment, while some require monitoring or further evaluation.
-              </p>
-
-              <p className="text-gray-700 mb-4">
-                Dr. Priyanka provides consultation for women with:
-              </p>
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5 mb-4">
-                <li>Simple ovarian cysts</li>
-                <li>Complex ovarian cysts</li>
-                <li>Recurrent cysts</li>
-                <li>Cyst-related pelvic pain</li>
-                <li>Cysts associated with fertility concerns</li>
-              </ul>
-
-              <p className="text-gray-700">
-                The need for treatment depends on the ultrasound findings, symptoms, cyst characteristics and other clinical factors. When surgery is required and laparoscopic treatment is appropriate, laparoscopic cystectomy may be considered.
-              </p>
-            </div>
-
-            {/* Section 12 — Endometriosis & Pelvic Pain */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Endometriosis & Pelvic Pain
-              </h2>
-
-              <p className="text-gray-700 mb-4">
-                Endometriosis can cause significant menstrual and pelvic symptoms and may also be associated with infertility.
-              </p>
-
-              <p className="text-gray-700 mb-4">
-                Common symptoms include:
-              </p>
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5 mb-4">
-                <li>Severe period pain</li>
-                <li>Chronic pelvic pain</li>
-                <li>Pain during intercourse</li>
-                <li>Pain associated with bowel movements or urination during periods</li>
-                <li>Difficulty conceiving</li>
-                <li>Endometriotic ovarian cysts</li>
-              </ul>
-
-              <p className="text-gray-700">
-                Proper evaluation is important because pelvic pain can have several possible causes. Where surgery is indicated, laparoscopic treatment may be considered depending on the extent of disease and the patient's individual circumstances.
-              </p>
-            </div>
-
-            {/* Section 13 — Laparoscopic Gynaecological Surgery */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Laparoscopic Gynaecological Surgery
-              </h2>
-
-              <p className="text-gray-700 mb-4">
-                Laparoscopic surgery is a minimally invasive surgical approach that uses small incisions and a camera to visualize the operating area.
-              </p>
-
-              <p className="text-gray-700 mb-4">
-                Dr. Priyanka's surgical expertise includes minimally invasive gynaecological procedures for selected patients.
-              </p>
-
-              <p className="text-gray-700 mb-4">
-                Procedures may include:
-              </p>
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5 mb-4">
-                <li>Laparoscopic myomectomy</li>
-                <li>Laparoscopic ovarian cystectomy</li>
-                <li>Laparoscopic surgery for endometriosis</li>
-                <li>Laparoscopic hysterectomy</li>
-                <li>Other appropriate minimally invasive gynaecological procedures</li>
-              </ul>
-
-              <p className="text-gray-700">
-                Potential benefits of minimally invasive surgery can include smaller incisions and recovery that may be faster than conventional open surgery in appropriately selected cases. However, the expected outcome depends on the procedure and individual patient factors.
-              </p>
-            </div>
-
-            {/* Section 14 — Hysteroscopy & Uterine Polyps */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Hysteroscopy & Uterine Polyps
-              </h2>
-
-              <p className="text-gray-700">
-                Hysteroscopy allows a doctor to examine the inside of the uterus using a small camera. It can be useful when evaluating certain causes of abnormal uterine bleeding, uterine polyps, some fertility problems, and abnormalities of the uterine cavity. When a polyp or other abnormality is identified, hysteroscopic treatment may be recommended when clinically appropriate.
-              </p>
-            </div>
-
-            {/* Section 15 — When Should You Visit a Gynaecologist */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
                 When Should You Visit a Gynaecologist?
               </h2>
 
-              <p className="text-gray-700 mb-4">
-                You should consider consulting a gynaecologist if you experience persistent or unusual reproductive health symptoms.
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Symptoms You Should Not Ignore
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Periods that are very heavy, last longer than usual, arrive irregularly or stop unexpectedly deserve medical evaluation, especially when they cause weakness, dizziness or disruption to your daily routine.
               </p>
 
-              <p className="text-gray-700 mb-4">
-                Common reasons for consultation include:
+              <p className="mb-4 text-gray-700">
+                Severe menstrual cramps, ongoing pelvic pain or pain during intercourse should not be accepted as normal, as these symptoms may be linked to endometriosis, fibroids, infection or other conditions.
               </p>
 
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Irregular or missed periods</li>
-                <li>Very heavy periods</li>
-                <li>Severe period pain</li>
-                <li>Persistent pelvic pain</li>
-                <li>Abnormal vaginal bleeding</li>
-                <li>PCOS symptoms</li>
-                <li>Difficulty conceiving</li>
-                <li>Repeated pregnancy loss</li>
-                <li>Fibroids or ovarian cysts</li>
-                <li>Suspected endometriosis</li>
-                <li>Pregnancy-related concerns</li>
-                <li>Menopause-related concerns</li>
-                <li>Routine reproductive health consultation</li>
-              </ul>
-
-              <p className="text-gray-700 mt-4">
-                You do not necessarily need to wait until symptoms become severe before seeking medical advice.
-              </p>
-            </div>
-
-            {/* Section 16 — What Happens During a Consultation */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                What Happens During a Gynaecology Consultation?
-              </h2>
-
-              <p className="text-gray-700 mb-4">
-                Your first consultation is focused on understanding your health concern and determining whether further evaluation is needed.
+              <p className="mb-4 text-gray-700">
+                Unusual vaginal discharge, itching, a strong odour or burning while passing urine can have several causes, so proper assessment is safer than repeatedly using medicines without advice.
               </p>
 
-              <div className="space-y-4">
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    1. Medical History
-                  </h3>
-                  <p className="text-gray-700">
-                    The doctor discusses your symptoms, menstrual history, previous pregnancies, medical conditions, surgeries and medications where relevant.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    2. Clinical Evaluation
-                  </h3>
-                  <p className="text-gray-700">
-                    A physical examination may be recommended depending on the symptoms and reason for consultation.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    3. Diagnostic Investigations
-                  </h3>
-                  <p className="text-gray-700">
-                    Depending on the situation, investigations may include ultrasound, blood tests or other appropriate diagnostic procedures.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    4. Explanation of Findings
-                  </h3>
-                  <p className="text-gray-700">
-                    The findings are discussed with you, including possible causes and available treatment options.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    5. Personalized Treatment Plan
-                  </h3>
-                  <p className="text-gray-700">
-                    Treatment is recommended according to your diagnosis, symptoms, reproductive goals and overall health.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    6. Follow-Up
-                  </h3>
-                  <p className="text-gray-700">
-                    Follow-up may be recommended to monitor treatment response, review investigations or plan further care.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            {/* Section 17 — Why Choose Dr. Priyanka Pachauri */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Why Choose Dr. Priyanka Pachauri?
-              </h2>
-
-              <p className="text-gray-700 mb-4">
-                When selecting a gynaecologist in Moradabad, it is important to consider qualifications, relevant experience, areas of specialization and the type of treatment you may require.
+              <p className="mb-6 text-gray-700">
+                Bleeding after intercourse, between periods or after menopause should be checked promptly, even if it happens only once and you otherwise feel completely well.
               </p>
 
-              <p className="text-gray-700 mb-4">
-                Dr. Priyanka Pachauri offers:
-              </p>
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Preventive Health Visits
+              </h3>
 
-              <ul className="text-gray-700 space-y-2 list-disc pl-5 mb-4">
-                <li>Specialist obstetric and gynaecological care</li>
-                <li>Infertility and fertility treatment expertise</li>
-                <li>Minimal access and laparoscopic surgical expertise</li>
-                <li>Pregnancy and antenatal care</li>
-                <li>Evaluation of menstrual and hormonal problems</li>
-                <li>Management of fibroids and ovarian cysts</li>
-                <li>Endometriosis evaluation and surgical management</li>
-                <li>Individualized treatment planning</li>
-                <li>Consultation for patients from Moradabad and nearby districts</li>
-              </ul>
+              <p className="mb-4 text-gray-700">
+                A routine consultation gives you the opportunity to discuss menstrual health, contraception, family planning, breast changes and lifestyle concerns before they become more difficult to manage.
+              </p>
 
               <p className="text-gray-700">
-                Her approach is centered on understanding the patient's condition before recommending an appropriate treatment pathway.
+                Ask your doctor when you should begin cervical cancer screening, how often it should be repeated and whether HPV vaccination is suitable for you or your daughter.
               </p>
-            </div>
+            </section>
 
-            {/* Section 18 — Choosing a Female Gynaecologist */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Choosing a Female Gynaecologist in Moradabad
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Menstrual Problems and PCOS Care
               </h2>
 
-              <p className="text-gray-700 mb-4">
-                Many women prefer consulting a female gynaecologist for personal and reproductive health concerns because they may feel more comfortable discussing sensitive symptoms.
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Understanding Irregular Periods
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Irregular cycles may be associated with polycystic ovary syndrome, thyroid disorders, significant weight changes, stress, certain medicines, pregnancy or the natural transition towards menopause.
               </p>
 
-              <p className="text-gray-700 mb-4">
-                When choosing a female gynaecologist in Moradabad, consider:
+              <p className="mb-6 text-gray-700">
+                Keeping a record of your period dates, duration, flow and pain can help your gynaecologist understand the pattern and choose suitable blood tests or an ultrasound scan.
               </p>
 
-              <ul className="text-gray-700 space-y-2 list-disc pl-5 mb-4">
-                <li>Medical qualifications</li>
-                <li>Relevant clinical training</li>
-                <li>Experience in your specific condition</li>
-                <li>Pregnancy and fertility expertise if required</li>
-                <li>Surgical expertise when surgery may be necessary</li>
-                <li>Availability of appropriate diagnostic support</li>
-                <li>Clear communication</li>
-                <li>Follow-up and continuity of care</li>
-              </ul>
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Managing PCOS
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                PCOS can cause irregular periods, acne, unwanted facial hair, weight gain and difficulty conceiving, although every woman does not experience the same combination of symptoms.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Treatment is planned around your main concern and may include nutrition guidance, regular physical activity, cycle-regulating medicines, metabolic health checks or ovulation support when pregnancy is desired.
+              </p>
 
               <p className="text-gray-700">
-                The most suitable doctor is one whose expertise matches your specific medical needs.
+                Long-term follow-up matters because PCOS can also affect blood sugar, cholesterol and the health of the uterine lining.
               </p>
-            </div>
+            </section>
 
-            {/* Section 19 — Patients From Moradabad & Nearby Districts */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Patients From Moradabad & Nearby Districts
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Pregnancy and Birthing Care in Moradabad
               </h2>
 
-              <p className="text-gray-700 mb-4">
-                Dr. Priyanka's practice is based in Moradabad, making specialist women's healthcare accessible to patients from the city and surrounding areas.
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Antenatal Check-ups and Scans
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Pregnancy care ideally begins before conception, when you can review existing illnesses, current medicines, vaccinations and the need for folic acid supplements.
               </p>
 
-              <p className="text-gray-700 mb-4">
-                Patients may travel from:
+              <p className="mb-4 text-gray-700">
+                After a positive pregnancy test, an early consultation helps confirm the location and progress of the pregnancy, estimate the due date and plan your antenatal visits.
               </p>
 
-              <ul className="text-gray-700 space-y-2 list-disc pl-5 mb-4">
-                <li>Moradabad</li>
-                <li>Rampur</li>
-                <li>Amroha</li>
-                <li>Sambhal</li>
-                <li>Nearby towns and districts</li>
-              </ul>
+              <p className="mb-4 text-gray-700">
+                Regular check-ups include monitoring blood pressure, weight, laboratory results and baby’s growth, along with guidance on nutrition, activity, warning signs and emotional well-being.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Important assessments may include the nuchal translucency scan, anomaly scan, growth scans and Doppler studies, supported by advanced 3D and 4D ultrasound technology.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                High-Risk Pregnancy Management
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Women with high blood pressure, diabetes, thyroid disease, twin pregnancy, previous premature birth or recurrent pregnancy loss may need closer observation and a more detailed care plan.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Conditions such as preeclampsia, gestational diabetes and restricted fetal growth require timely monitoring so that treatment and delivery decisions can protect both mother and baby.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Seek emergency hospital care for vaginal bleeding, fluid leakage, severe abdominal pain, fits, severe headache, blurred vision, breathing difficulty, fever or reduced baby movements.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Normal Delivery, Caesarean and Postnatal Care
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                A personalised birth plan allows you to discuss normal vaginal delivery, pain relief including epidural analgesia, and circumstances in which a caesarean section may become necessary.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Some women can attempt vaginal birth after a previous caesarean, but suitability depends on the earlier surgery, present pregnancy and availability of emergency support.
+              </p>
 
               <p className="text-gray-700">
-                Patients coming from outside Moradabad can bring previous ultrasound reports, laboratory investigations, prescriptions and treatment records to help provide a complete medical history.
+                After delivery, follow-up care supports physical recovery, breastfeeding, contraception choices and maternal mental health, which deserves as much attention as the baby’s well-being.
               </p>
-            </div>
+            </section>
 
-            {/* Section 20 — Clinic Location & Contact */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Clinic Location
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Fertility, IUI and IVF Treatment
               </h2>
 
-              <div className="bg-[#F8F4EA] text-black rounded-2xl p-8">
-                <h3 className="text-xl font-semibold mb-4">
-                  Contact Information
-                </h3>
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                When to Seek Fertility Advice
+              </h3>
 
-                <div className="space-y-4 mb-6">
-                  {/* Clinic Address */}
+              <p className="mb-4 text-gray-700">
+                Couples are generally advised to seek evaluation after 12 months of regular unprotected intercourse without pregnancy, or after six months when the woman is over 35.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Earlier consultation is sensible if you have very irregular periods, known endometriosis, blocked tubes, repeated miscarriages or a previously identified sperm-related problem.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Evaluation of Both Partners
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Female assessment may include hormonal tests, AMH, antral follicle count, ultrasound and tubal evaluation to understand ovulation, ovarian reserve and reproductive anatomy.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Male fertility is equally important, and semen analysis, DNA fragmentation testing or further assessment may help identify factors that affect the chances of conception.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Personalised Treatment Options
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Depending on the diagnosis, treatment may involve timed intercourse, ovulation induction, follicular monitoring or intrauterine insemination before more advanced options are considered.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                IVF and ICSI may be recommended for tubal disease, significant male factor infertility, unsuccessful earlier treatment or other specific reproductive challenges.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Fertility services also include blastocyst culture, embryo freezing and GERI time-lapse monitoring, which lets embryologists observe development without repeatedly removing embryos from the incubator.
+              </p>
+
+              <p className="text-gray-700">
+                No clinic can guarantee pregnancy, because outcomes depend on age, egg and sperm quality, medical conditions and many other individual factors.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Advanced 3D Laparoscopic Gynaecological Surgery
+              </h2>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                What Is Laparoscopy?
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Laparoscopy is a keyhole technique in which a camera and fine instruments are introduced through small incisions, usually measuring around 5 to 10 millimetres.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                A 3D camera system provides depth perception during surgery, which can help the surgeon work carefully around delicate pelvic structures.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Compared with open surgery, laparoscopy often means less pain, smaller scars, a shorter hospital stay and quicker recovery, although it is not suitable for every patient.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Conditions and Procedures
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Laparoscopic myomectomy removes selected uterine fibroids while preserving the uterus, making it an option to discuss for women who wish to retain fertility.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Ovarian cystectomy removes a cyst while aiming to conserve healthy ovarian tissue, whereas endometriosis surgery treats disease that may cause pain or affect conception.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Total laparoscopic hysterectomy removes the uterus when appropriate, after careful discussion of symptoms, alternative treatments, future fertility and the expected effects of surgery.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Sacrocolpopexy supports the vaginal vault or uterus in selected women with pelvic organ prolapse, while laparoscopic sterilisation offers permanent contraception for those certain about their choice.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Recovery After Surgery
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Many patients resume light daily activities within a week after minor keyhole procedures, but recovery after hysterectomy, myomectomy or prolapse repair usually takes several weeks.
+              </p>
+
+              <p className="text-gray-700">
+                Follow your surgeon’s advice about lifting, exercise, driving, intercourse and wound care, and report fever, increasing pain, heavy bleeding or discharge without delay.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Diagnostic Hysteroscopy and Polyp Removal
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Diagnostic hysteroscopy uses a slender telescope passed through the cervix to examine the inside of the uterus without making an abdominal incision.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                It may be advised for abnormal bleeding, suspected polyps, certain fertility concerns or unclear findings on an ultrasound examination.
+              </p>
+
+              <p className="text-gray-700">
+                Hysteroscopic polypectomy removes polyps under direct vision, and the removed tissue may be sent for laboratory examination to confirm its nature.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Adolescent, Menopause and Family Care
+              </h2>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Teenagers and Young Women
+              </h3>
+
+              <p className="mb-6 text-gray-700">
+                Adolescents may need support for painful or irregular periods, acne, heavy bleeding or menstrual hygiene, ideally in a private, respectful and reassuring environment.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Menopause Support
+              </h3>
+
+              <p className="mb-6 text-gray-700">
+                Hot flushes, disturbed sleep, mood changes and vaginal dryness can affect quality of life, and suitable lifestyle measures or medical treatment can be discussed individually.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Paediatric Services
+              </h3>
+
+              <p className="text-gray-700">
+                Paediatric consultations, childhood vaccinations and newborn care are also available, giving families convenient support after the journey of pregnancy and birth.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                What to Expect at Your First Consultation
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Bring previous prescriptions, test results, scan reports and discharge summaries, along with a list of medicines, allergies and the dates of your recent periods.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Write down your questions beforehand, so that concerns about pain, fertility, treatment choices, costs or recovery are not forgotten during the appointment.
+              </p>
+
+              <p className="text-gray-700">
+                You may ask why a test or procedure is being recommended, what alternatives exist, what risks are involved and what happens if you choose to wait.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                About Dr. Priyanka Pachauri — Gynaecologist in Moradabad
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                If you are searching for a trusted gynaecologist in Moradabad, Dr. Priyanka Pachauri offers consultation for menstrual problems, PCOS, pregnancy care, infertility, fibroids, ovarian cysts, endometriosis and laparoscopic gynaecological surgery.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Her clinic brings together pregnancy care, fertility treatment and minimally invasive surgery, allowing women to discuss different health concerns with one dedicated team.
+              </p>
+
+              <p className="text-gray-700">
+                The clinic focuses on clear communication, appropriate investigations and personalised treatment planning according to each patient’s symptoms, medical history and reproductive goals.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Contact Details of Dr. Priyanka Gynaec, Moradabad
+              </h2>
+
+              <div className="rounded-2xl bg-[#F8F4EA] p-8 text-black">
+                <div className="mb-6 space-y-4">
                   <div className="flex items-start gap-3">
-                    <MapPin size={20} className="text-black mt-1 shrink-0" />
+                    <Award className="mt-1 shrink-0" size={20} />
                     <div>
-                      <p className="font-semibold">Dr. Priyanka Pachauri</p>
-                      <p className="text-black">
-                        A2, Near Old Roadways, Gandhi Nagar,
-                        Moradabad, Uttar Pradesh – 244001
+                      <p className="font-semibold">Doctor</p>
+                      <p>Dr. Priyanka Pachauri</p>
+                      <p className="text-sm text-gray-600">
+                        Consultant Obstetrician, Gynaecologist and Infertility Specialist
                       </p>
                     </div>
                   </div>
 
                   <div className="flex items-start gap-3">
-                    <Phone size={20} className="text-black mt-1 shrink-0" />
+                    <Phone className="mt-1 shrink-0" size={20} />
                     <div>
-                      <p className="font-semibold">Contact Us</p>
+                      <p className="font-semibold">Call</p>
+                      <a
+                        href="tel:+919079765578"
+                        className="hover:underline"
+                      >
+                        +91 90797 65578
+                      </a>
+                    </div>
+                  </div>
 
-                      <div className="flex items-center gap-3 text-black">
-                        <a href="tel:9079765578" className="hover:underline">
-                          +91 90797 65578
-                        </a>
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">WhatsApp</p>
+                      <a
+                        href="https://wa.me/918979670705"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:underline"
+                      >
+                        +91 89796 70705
+                      </a>
+                    </div>
+                  </div>
 
-                        <span className="text-gray-400">|</span>
+                  <div className="flex items-start gap-3">
+                    <Mail className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Email</p>
+                      <a
+                        href="mailto:drpriyankagynaec@gmail.com"
+                        className="break-all hover:underline"
+                      >
+                        drpriyankagynaec@gmail.com
+                      </a>
+                    </div>
+                  </div>
 
-                        <a href="tel:8979670705" className="hover:underline">
-                          +91 8979670705 (WhatsApp)
-                        </a>
-                      </div>
+                  <div className="flex items-start gap-3">
+                    <MapPin className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Clinic Address</p>
+                      <p>
+                        A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh – 244001
+                      </p>
+                    </div>
+                  </div>
 
-                      <div className="mt-2">
-                        <Mail size={18} className="inline mr-2 text-black" />
-                        <a
-                          href="mailto:drpriyankagynaec@gmail.com"
-                          className="hover:underline"
-                        >
-                          drpriyankagynaec@gmail.com
-                        </a>
-                      </div>
+                  <div className="flex items-start gap-3">
+                    <Globe className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Website</p>
+                      <a
+                        href="https://www.gynaecologistmoradabad.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="break-all hover:underline"
+                      >
+                        www.gynaecologistmoradabad.com
+                      </a>
                     </div>
                   </div>
                 </div>
 
-                <div className="flex gap-4 flex-wrap">
-                  <Link href="/contact">
-                    <button className="bg-white text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition">
-                      <Phone className="inline mr-2" size={18} />
-                      Contact Us
-                    </button>
+                <div className="flex flex-wrap gap-4">
+                  <Link
+                    href="/contact"
+                    className="rounded-lg bg-white px-6 py-3 font-semibold text-blue-900 transition hover:bg-blue-50"
+                  >
+                    <Phone className="mr-2 inline" size={18} />
+                    Contact Us
                   </Link>
 
-                  <Link href="/services">
-                    <button className="border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-[#e181b5] transition">
-                      Explore Services
-                    </button>
+                  <Link
+                    href="/services"
+                    className="rounded-lg border-2 border-white px-6 py-3 font-semibold transition hover:bg-[#e181b5]"
+                  >
+                    Explore Services
                   </Link>
                 </div>
               </div>
-            </div>
+            </section>
 
-            {/* Section 21 — Book an Appointment */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Book an Appointment With Dr. Priyanka Pachauri
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Book Your Gynaecology Appointment in Moradabad
               </h2>
 
-              <p className="text-gray-700">
-                If you are searching for a gynaecologist in Moradabad for menstrual problems, PCOS, pregnancy care, infertility, IVF, fibroids, ovarian cysts, endometriosis or other women's health concerns, you can contact Dr. Priyanka Pachauri for a consultation. Bring any previous medical records, reports, ultrasound scans and prescriptions that may be relevant to your condition.
+              <p className="mb-4 text-gray-700">
+                Visit Dr. Priyanka Gynaec at A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001.
               </p>
-            </div>
 
-            {/* Section 22 — FAQs */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-6 text-gray-900">
+              <p className="text-gray-700">
+                Call +91 90797 65578 or send a WhatsApp message to +91 89796 70705 to request an appointment or ask for directions.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-6 font-serif text-3xl text-gray-900">
                 Frequently Asked Questions
               </h2>
 
               <div className="space-y-5">
                 {faqs.map((faq) => (
-                  <div
+                  <article
                     key={faq.q}
-                    className="border border-gray-200 rounded-lg p-5"
+                    className="rounded-lg border border-gray-200 p-5"
                   >
-                    <h3 className="font-semibold text-gray-900 mb-2">
+                    <h3 className="mb-2 font-semibold text-gray-900">
                       {faq.q}
                     </h3>
-
                     <p className="text-gray-700">{faq.a}</p>
-                  </div>
+                  </article>
                 ))}
               </div>
-            </div>
+            </section>
           </div>
 
-          {/* Sidebar */}
-          <div className="w-full lg:w-[380px] xl:w-[420px] order-2">
-            <div className="lg:sticky lg:top-28 space-y-6">
+          <aside className="order-2 w-full lg:w-[380px] xl:w-[420px]">
+            <div className="space-y-6 lg:sticky lg:top-28">
               <LandingEnquiryForm />
             </div>
-          </div>
+          </aside>
         </div>
       </section>
     </main>

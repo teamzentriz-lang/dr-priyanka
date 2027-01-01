@@ -1,71 +1,64 @@
 import React from "react";
 import Content from "./Content";
 
-
-// SEO METADATA – FERTILITY SPECIALIST IN MORADABAD
 export const metadata = {
-  title: "Best Fertility Specialist in Moradabad | Expert Infertility Consultation",
-
+  title: "Fertility Specialist in Moradabad | Dr. Priyanka",
 
   description:
-    "Consult an experienced fertility specialist in Moradabad for infertility evaluation, PCOS, IUI, IVF and personalised treatment plans backed by hospital level care.",
-
+    "Consult Dr. Priyanka Pachauri, fertility specialist in Moradabad, for couple evaluation, PCOS, male infertility, IUI and IVF. Book your visit.",
 
   keywords: [
     "fertility specialist in Moradabad",
-    "infertility doctor Moradabad",
-    "best fertility doctor Moradabad",
-    "reproductive specialist Moradabad",
-    "PCOS fertility doctor Moradabad",
-    "male infertility specialist Moradabad",
+    "fertility doctor in Moradabad",
+    "infertility specialist in Moradabad",
+    "infertility doctor in Moradabad",
+    "lady fertility specialist in Moradabad",
+    "best fertility specialist in Moradabad",
+    "fertility clinic near me",
     "fertility consultation Moradabad",
-    "gynaecologist for infertility Moradabad",
-    "IVF specialist near me",
-    "infertility evaluation doctor",
+    "pregnancy problem doctor in Moradabad",
+    "unable to conceive treatment Moradabad",
+    "PCOS fertility doctor Moradabad",
+    "ovulation treatment in Moradabad",
+    "follicular study in Moradabad",
+    "IUI specialist in Moradabad",
+    "IVF specialist in Moradabad",
+    "male infertility specialist Moradabad",
+    "semen analysis in Moradabad",
+    "AMH test Moradabad",
+    "tubal blockage treatment Moradabad",
+    "recurrent miscarriage doctor Moradabad",
+    "endometriosis fertility treatment Moradabad",
+    "Dr. Priyanka Pachauri",
   ],
 
-
   alternates: {
-    canonical: "https://www.gynaecologistmoradabad.com/fertility-specialist-in-moradabad",
+    canonical:
+      "https://www.gynaecologistmoradabad.com/fertility-specialist-in-moradabad",
   },
-
 
   openGraph: {
-    title: "Best Fertility Specialist in Moradabad | Expert Infertility Consultation",
+    title: "Fertility Specialist in Moradabad | Dr. Priyanka",
     description:
-      "Consult an experienced fertility specialist in Moradabad for infertility evaluation, PCOS, IUI, IVF and personalised treatment plans backed by hospital level care.",
+      "Consult Dr. Priyanka Pachauri, fertility specialist in Moradabad, for couple evaluation, PCOS, male infertility, IUI and IVF. Book your visit.",
     url: "https://www.gynaecologistmoradabad.com/fertility-specialist-in-moradabad",
-    siteName: "Dr. Priyanka Pachauri",
+    siteName: "Dr. Priyanka Gynaec",
     locale: "en_IN",
     type: "website",
-    images: [
-      {
-        url: "https://res.cloudinary.com/yu4j3qdc/image/upload/v1788252804/dr.priyanka.log-10kb.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Best Fertility Specialist in Moradabad | Expert Infertility Consultation",
-      },
-    ],
   },
-
 
   twitter: {
     card: "summary_large_image",
     site: "@DrPriyankaGynaec",
-    title: "Best Fertility Specialist in Moradabad | Expert Infertility Consultation",
+    title: "Fertility Specialist in Moradabad | Dr. Priyanka",
     description:
-      "Consult an experienced fertility specialist in Moradabad for infertility evaluation, PCOS, IUI, IVF and personalised treatment plans backed by hospital level care.",
-    images: [
-      "https://res.cloudinary.com/yu4j3qdc/image/upload/v1788252804/dr.priyanka.log-10kb.jpg",
-    ],
+      "Consult Dr. Priyanka Pachauri, fertility specialist in Moradabad, for couple evaluation, PCOS, male infertility, IUI and IVF. Book your visit.",
   },
-
 
   icons: {
     icon: "/favicon.ico",
   },
 };
-
 
 const Page = () => {
   return (
@@ -74,6 +67,5 @@ const Page = () => {
     </div>
   );
 };
-
 
 export default Page;

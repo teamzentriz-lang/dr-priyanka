@@ -1,73 +1,66 @@
 import React from "react";
 import Content from "./Content";
 
-
-// SEO METADATA – GYNAECOLOGIST IN MORADABAD
 export const metadata = {
-  title: "Gynaecologist In Moradabad | Dr. Priyanka Pachauri - Complete Women's Health Care",
-
+  title: "Gynaecologist in Moradabad | Dr. Priyanka Pachauri",
 
   description:
-    "Find the best gynaecologist in Moradabad for complete women's health care. Advanced laparoscopic surgery, fertility & IVF, pregnancy care by Dr. Priyanka Pachauri.",
-
+    "Consult Dr. Priyanka Pachauri, gynaecologist in Moradabad, for pregnancy care, fertility, IVF, PCOS and laparoscopic surgery. Book your visit today.",
 
   keywords: [
     "gynaecologist in Moradabad",
-    "best gynaecologist Moradabad",
-    "women's health care Moradabad",
-    "gynaecologist near me",
-    "fertility specialist Moradabad",
-    "IVF doctor Moradabad",
-    "pregnancy care Moradabad",
-    "laparoscopic surgery Moradabad",
-    "endometriosis treatment Moradabad",
-    "fibroid treatment Moradabad",
+    "gynecologist in Moradabad",
+    "lady gynaecologist in Moradabad",
+    "best gynaecologist in Moradabad",
+    "female gynaecologist near me",
     "Dr. Priyanka Pachauri",
-    "gynaecologist Gandhi Nagar Moradabad",
+    "obstetrician in Moradabad",
+    "pregnancy doctor in Moradabad",
+    "high-risk pregnancy care Moradabad",
+    "normal delivery doctor in Moradabad",
+    "painless delivery in Moradabad",
+    "antenatal care Moradabad",
+    "IVF centre in Moradabad",
+    "IVF specialist in Moradabad",
+    "infertility treatment in Moradabad",
+    "IUI treatment in Moradabad",
+    "PCOS treatment in Moradabad",
+    "irregular periods treatment Moradabad",
+    "laparoscopic surgeon in Moradabad",
+    "fibroid surgery in Moradabad",
+    "ovarian cyst surgery Moradabad",
+    "endometriosis treatment Moradabad",
+    "hysterectomy surgery Moradabad",
+    "hysteroscopy in Moradabad",
   ],
 
-
   alternates: {
-    canonical: "https://www.gynaecologistmoradabad.com/gynaecologist-in-moradabad",
+    canonical:
+      "https://www.gynaecologistmoradabad.com/gynaecologist-in-moradabad",
   },
-
 
   openGraph: {
-    title: "Gynaecologist In Moradabad | Dr. Priyanka Pachauri - Complete Women's Health Care",
+    title: "Gynaecologist in Moradabad | Dr. Priyanka Pachauri",
     description:
-      "Find the best gynaecologist in Moradabad for complete women's health care. Advanced laparoscopic surgery, fertility & IVF, pregnancy care by Dr. Priyanka Pachauri.",
+      "Consult Dr. Priyanka Pachauri, gynaecologist in Moradabad, for pregnancy care, fertility, IVF, PCOS and laparoscopic surgery. Book your visit today.",
     url: "https://www.gynaecologistmoradabad.com/gynaecologist-in-moradabad",
-    siteName: "Dr. Priyanka Pachauri",
+    siteName: "Dr. Priyanka Gynaec",
     locale: "en_IN",
     type: "website",
-    images: [
-      {
-        url: "https://res.cloudinary.com/yu4j3qdc/image/upload/v1788252804/dr.priyanka.log-10kb.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Gynaecologist In Moradabad | Dr. Priyanka Pachauri",
-      },
-    ],
   },
-
 
   twitter: {
     card: "summary_large_image",
     site: "@DrPriyankaGynaec",
-    title: "Gynaecologist In Moradabad | Dr. Priyanka Pachauri - Complete Women's Health Care",
+    title: "Gynaecologist in Moradabad | Dr. Priyanka Pachauri",
     description:
-      "Find the best gynaecologist in Moradabad for complete women's health care. Advanced laparoscopic surgery, fertility & IVF, pregnancy care by Dr. Priyanka Pachauri.",
-    images: [
-      "https://res.cloudinary.com/yu4j3qdc/image/upload/v1788252804/dr.priyanka.log-10kb.jpg",
-    ],
+      "Consult Dr. Priyanka Pachauri, gynaecologist in Moradabad, for pregnancy care, fertility, IVF, PCOS and laparoscopic surgery. Book your visit today.",
   },
-
 
   icons: {
     icon: "/favicon.ico",
   },
 };
-
 
 const Page = () => {
   return (
@@ -76,6 +69,5 @@ const Page = () => {
     </div>
   );
 };
-
 
 export default Page;

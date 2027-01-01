@@ -1,71 +1,67 @@
 import React from "react";
 import Content from "./Content";
 
-
-// SEO METADATA – LADY DOCTOR IN MORADABAD
 export const metadata = {
-  title: "Lady Doctor In Moradabad | Dr. Priyanka Pachauri",
-
+  title: "Lady Doctor in Moradabad | Dr. Priyanka Pachauri",
 
   description:
-    "Looking for a trusted lady doctor in Moradabad? Dr. Priyanka Pachauri offers compassionate care in pregnancy, fertility, and women's health.",
-
+    "Find the best lady doctor in Moradabad for pregnancy care, women's health, fertility treatment, IVF and advanced gynaecological surgery. Consult Dr. Priyanka Pachauri.",
 
   keywords: [
     "lady doctor in Moradabad",
-    "female gynaecologist Moradabad",
-    "women doctor Moradabad",
-    "lady gynaecologist near me",
-    "best lady doctor Moradabad",
-    "female fertility specialist Moradabad",
-    "women's health doctor Moradabad",
-    "lady doctor for pregnancy Moradabad",
+    "best lady doctor in Moradabad",
+    "female doctor in Moradabad",
+    "women's doctor in Moradabad",
+    "lady gynaecologist in Moradabad",
+    "female gynecologist in Moradabad",
     "Dr Priyanka Pachauri",
-    "female doctor for women Moradabad",
+    "pregnancy doctor in Moradabad",
+    "maternity doctor in Moradabad",
+    "pregnancy care in Moradabad",
+    "infertility doctor in Moradabad",
+    "IVF specialist in Moradabad",
+    "IVF treatment in Moradabad",
+    "fertility clinic in Moradabad",
+    "women's health clinic Moradabad",
+    "high risk pregnancy doctor Moradabad",
+    "normal delivery doctor Moradabad",
+    "antenatal care in Moradabad",
+    "menstrual problem doctor Moradabad",
+    "PCOS treatment in Moradabad",
+    "ovarian cyst treatment Moradabad",
+    "fibroid treatment Moradabad",
+    "laparoscopic surgery in Moradabad",
+    "endometriosis treatment Moradabad",
+    "Shree Advanced Urogynae Clinic",
   ],
 
-
   alternates: {
-    canonical: "https://www.gynaecologistmoradabad.com/lady-doctor-in-moradabad",
+    canonical:
+      "https://www.gynaecologistmoradabad.com/lady-doctor-in-moradabad",
   },
-
 
   openGraph: {
-    title: "Lady Doctor In Moradabad | Dr. Priyanka Pachauri",
+    title: "Lady Doctor in Moradabad | Dr. Priyanka Pachauri",
     description:
-      "Looking for a trusted lady doctor in Moradabad? Dr. Priyanka Pachauri offers compassionate care in pregnancy, fertility, and women's health.",
+      "Find the best lady doctor in Moradabad for pregnancy care, women's health, fertility treatment, IVF and advanced gynaecological surgery. Consult Dr. Priyanka Pachauri.",
     url: "https://www.gynaecologistmoradabad.com/lady-doctor-in-moradabad",
-    siteName: "Dr. Priyanka Pachauri",
+    siteName: "Dr. Priyanka Gynaec",
     locale: "en_IN",
     type: "website",
-    images: [
-      {
-        url: "https://res.cloudinary.com/yu4j3qdc/image/upload/v1788252804/dr.priyanka.log-10kb.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Lady Doctor In Moradabad | Dr. Priyanka Pachauri",
-      },
-    ],
   },
-
 
   twitter: {
     card: "summary_large_image",
     site: "@DrPriyankaGynaec",
-    title: "Lady Doctor In Moradabad | Dr. Priyanka Pachauri",
+    title: "Lady Doctor in Moradabad | Dr. Priyanka Pachauri",
     description:
-      "Looking for a trusted lady doctor in Moradabad? Dr. Priyanka Pachauri offers compassionate care in pregnancy, fertility, and women's health.",
-    images: [
-      "https://res.cloudinary.com/yu4j3qdc/image/upload/v1788252804/dr.priyanka.log-10kb.jpg",
-    ],
+      "Find the best lady doctor in Moradabad for pregnancy care, women's health, fertility treatment, IVF and advanced gynaecological surgery. Consult Dr. Priyanka Pachauri.",
   },
-
 
   icons: {
     icon: "/favicon.ico",
   },
 };
-
 
 const Page = () => {
   return (
@@ -74,6 +70,5 @@ const Page = () => {
     </div>
   );
 };
-
 
 export default Page;

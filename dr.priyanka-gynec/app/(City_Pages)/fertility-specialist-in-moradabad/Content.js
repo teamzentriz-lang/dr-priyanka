@@ -1,596 +1,606 @@
+// components/FertilitySpecialistInMoradabad.js
+
 import Link from "next/link";
-import {
-  Phone,
-  MapPin,
-  Mail,
-} from "lucide-react";
+import { Award, Globe, Mail, MapPin, Phone } from "lucide-react";
 import LandingEnquiryForm from "@/components/LandingEnquiryForm";
 import Banner from "./Banner";
 
-
-export default function FertilitySpecialistMoradabad() {
+export default function FertilitySpecialistInMoradabad() {
   const faqs = [
     {
-      q: "When should I consult a fertility specialist instead of a general gynaecologist?",
-      a: "When you have been trying to conceive for over a year, have irregular periods, PCOS, or a known fertility issue in either partner.",
+      q: "Should both partners attend?",
+      a: "Ideally, yes. Fertility assessment concerns both partners.",
     },
     {
-      q: "Does a fertility specialist evaluate both partners?",
-      a: "Yes, both partners are evaluated together since infertility can originate from either or both sides.",
+      q: "Can regular periods still be linked with infertility?",
+      a: "Yes. Tubes, sperm, age or other factors may be involved.",
     },
     {
-      q: "Can PCOS related infertility be treated without IVF?",
-      a: "Yes, many PCOS cases respond well to ovulation induction, medication, and lifestyle changes before IVF is even considered.",
+      q: "Is AMH a test of egg quality?",
+      a: "No. It mainly helps estimate ovarian reserve.",
     },
     {
-      q: "Is male infertility evaluation included in a fertility consultation?",
-      a: "Yes, semen analysis and treatment planning for male factor infertility are a core part of the evaluation.",
+      q: "Can stress alone explain infertility?",
+      a: "Do not assume so. A proper evaluation is important.",
     },
     {
-      q: "How soon can treatment start after the first consultation?",
-      a: "Once diagnostic tests are completed, treatment can typically begin within the same or next menstrual cycle, depending on the plan.",
+      q: "Is one semen test enough?",
+      a: "Not always. Abnormal results may need repeating.",
     },
     {
-      q: "What if IUI does not work?",
-      a: "The specialist reviews the response and may recommend adjusting the protocol or moving forward to IVF if appropriate.",
+      q: "Can fibroids affect pregnancy?",
+      a: "Some can, depending on location and size.",
     },
     {
-      q: "Does age affect which treatment is recommended?",
-      a: "Yes, age influences ovarian reserve and egg quality, which the specialist factors into the treatment plan.",
+      q: "Does every patient need laparoscopy?",
+      a: "No. It is advised for specific reasons.",
     },
     {
-      q: "How is Dr. Priyanka Pachauri connected to Ujala Cygnus BrightStar Hospital?",
-      a: "Dr. Priyanka Pachauri is associated with Ujala Cygnus BrightStar Hospital in Moradabad, providing fertility and infertility care through the hospital's infrastructure.",
-    },
-    {
-      q: "How can I book a consultation with the fertility specialist?",
-      a: "You can call the hospital directly or message on WhatsApp at 8979670705 to schedule an appointment.",
-    },
-    {
-      q: "Is fertility preservation like egg freezing discussed during consultation?",
-      a: "Yes, options such as egg freezing are discussed for women who wish to preserve fertility for medical or personal reasons.",
+      q: "Can a specialist guarantee pregnancy?",
+      a: "No. Outcomes vary between couples.",
     },
   ];
-
 
   return (
     <main className="bg-white">
       <Banner />
 
-
-      <section className="py-16 px-6">
-        <div className="max-w-7xl mx-auto flex flex-col lg:flex-row gap-10">
-
-
-          {/* Main Content */}
-          <div className="flex-1 order-1">
-
-
-            {/* Section 1 — Introduction */}
-            <div className="mb-12">
-              <h1 className="text-3xl font-serif mb-4 text-gray-900">
-                Fertility Specialist in Moradabad: Who They Are and Why the Right Choice Matters
+      <section className="px-6 py-16">
+        <div className="mx-auto flex max-w-7xl flex-col gap-10 lg:flex-row">
+          <div className="order-1 flex-1">
+            <section className="mb-12">
+              <h1 className="mb-4 font-serif text-3xl text-gray-900">
+                Fertility Specialist in Moradabad: Finding Answers Before Choosing Treatment
               </h1>
 
+              <h2 className="mb-4 text-xl font-semibold text-gray-900">
+                When Pregnancy Takes Longer Than Expected
+              </h2>
 
-              <p className="text-gray-700 mb-4">
-                When a couple struggles to conceive, the first instinct is often
-                to search for a clinic or a treatment name. But the outcome of
-                fertility treatment depends far less on the name of a procedure
-                and far more on the judgement of the specialist guiding it.
-                Choosing the right fertility specialist in Moradabad is often
-                the single most important decision in the entire journey toward
-                parenthood.
+              <p className="mb-4 text-gray-700">
+                Seeing one pregnancy test after another come back negative can leave you wondering whether something is wrong, yet the answer cannot be found by guessing or comparing yourself with other couples.
               </p>
 
+              <p className="mb-4 text-gray-700">
+                A fertility specialist in Moradabad can help you understand possible barriers to conception, choose relevant investigations and plan the next step according to your age, history and hopes.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Seeing a specialist does not mean you must start IVF, because lifestyle guidance, treatment of a medical condition or simpler fertility methods may be suitable for some couples.
+              </p>
 
               <p className="text-gray-700">
-                This guide explains exactly what a fertility specialist does,
-                how their role is different from a general gynaecologist, what
-                qualifications and experience actually matter, and how to choose
-                the right specialist for your situation.
+                The process works best when both partners take part, share information honestly and support each other without assigning blame.
               </p>
-            </div>
+            </section>
 
-
-            {/* Section 2 — Specialist vs General Gynaecologist */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                What Is a Fertility Specialist and How Are They Different From a General Gynaecologist
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Meet Your Fertility Specialist
               </h2>
 
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Dr. Priyanka Pachauri
+              </h3>
 
-              <p className="text-gray-700 mb-4">
-                A general gynaecologist manages a wide range of women&apos;s
-                health concerns including routine checkups, pregnancy care,
-                delivery, and general gynaecological conditions. A fertility
-                specialist, also called a reproductive medicine specialist,
-                focuses specifically on diagnosing and treating the underlying
-                causes of infertility in both men and women.
+              <p className="mb-4 text-gray-700">
+                Dr. Priyanka Pachauri is a Consultant Obstetrician, Gynaecologist and Infertility Specialist who offers fertility care alongside gynaecological surgery and pregnancy services.
               </p>
 
-
-              <p className="text-gray-700 mb-4">
-                While many gynaecologists can guide basic fertility advice, a
-                dedicated fertility specialist typically has additional training
-                in reproductive endocrinology, hormonal disorders, assisted
-                reproductive techniques such as IUI and IVF, and male
-                infertility evaluation. This specialised focus allows them to
-                interpret complex hormonal patterns, plan advanced treatment
-                protocols, and manage cases that do not respond to first line
-                treatment.
+              <p className="mb-4 text-gray-700">
+                She completed her MBBS at GRMC Gwalior, her MS in Obstetrics and Gynaecology at SPMC Bikaner and an Advanced Fellowship in Infertility.
               </p>
 
+              <p className="mb-4 text-gray-700">
+                Her fellowships in Minimal Access and Laparoscopic Surgery are relevant when conditions affecting the pelvis need surgical assessment or treatment.
+              </p>
 
               <p className="text-gray-700">
-                For couples facing straightforward pregnancy planning, a
-                gynaecologist is often sufficient. But for anyone who has been
-                trying to conceive for over a year without success, or who has
-                an existing condition like PCOS, endometriosis, or a known
-                fertility issue in either partner, consulting a specialised
-                fertility expert leads to faster, more accurate answers.
+                She is Co-Founder and Consultant at Shree Advanced Urogynae Clinic and consults at Ujala Cygnus BrightStar Hospital in Moradabad.
               </p>
-            </div>
+            </section>
 
-
-            {/* Section 3 — What Specialist Does */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-6 text-gray-900">
-                What Does a Fertility Specialist Actually Do
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                How a Fertility Specialist Can Help
               </h2>
 
+              <p className="mb-4 text-gray-700">
+                A specialist reviews how long you have been trying, earlier pregnancies, menstrual cycles, previous treatment and any illness that might affect conception.
+              </p>
 
-              <div className="space-y-6">
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Detailed Diagnostic Evaluation
-                  </h3>
-                  <p className="text-gray-700">
-                    A fertility specialist begins by investigating the actual
-                    cause of infertility rather than assuming a diagnosis. This
-                    typically includes hormonal blood tests, ultrasound
-                    evaluation of the ovaries and uterus, tubal patency testing,
-                    and semen analysis for the male partner. Both partners are
-                    evaluated together, since infertility can originate from
-                    either side or a combination of factors.
-                  </p>
-                </div>
+              <p className="mb-4 text-gray-700">
+                Investigations are selected to answer practical questions about egg release, sperm health, the fallopian tubes and the environment inside the uterus.
+              </p>
 
+              <p className="mb-4 text-gray-700">
+                Results should be explained together, since one borderline report may not describe your true chances or justify an expensive treatment by itself.
+              </p>
 
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Personalised Treatment Planning
-                  </h3>
-                  <p className="text-gray-700">
-                    Once the cause is identified, the specialist designs a
-                    treatment plan suited to the couple&apos;s specific situation
-                    rather than following a generic protocol. This could range
-                    from simple lifestyle and ovulation guidance to hormonal
-                    treatment, IUI, or IVF, depending on what the evaluation
-                    reveals.
-                  </p>
-                </div>
+              <p className="text-gray-700">
+                Your care plan can set sensible review points, so you are not repeating the same medicines for many months without reassessing progress.
+              </p>
+            </section>
 
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Managing PCOS and Hormonal Disorders
-                  </h3>
-                  <p className="text-gray-700">
-                    PCOS is one of the most common causes of ovulatory
-                    infertility, and a fertility specialist manages it through
-                    a combination of medication, ovulation induction, and
-                    lifestyle guidance, adjusting the approach based on how the
-                    body responds over time.
-                  </p>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Male Infertility Evaluation
-                  </h3>
-                  <p className="text-gray-700">
-                    A significant proportion of infertility cases involve male
-                    factors such as low sperm count, poor motility, or abnormal
-                    sperm shape. A good fertility specialist evaluates the male
-                    partner thoroughly rather than focusing only on the woman,
-                    and coordinates treatment such as ICSI when required.
-                  </p>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Guiding Couples Through IUI and IVF
-                  </h3>
-                  <p className="text-gray-700">
-                    When simpler treatments are not sufficient, a fertility
-                    specialist recommends and oversees more advanced options
-                    like Intrauterine Insemination or In Vitro Fertilisation,
-                    adjusting protocols based on ovarian response, egg quality,
-                    and previous treatment history.
-                  </p>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Fertility Preservation Counselling
-                  </h3>
-                  <p className="text-gray-700">
-                    For women who wish to delay pregnancy for medical or
-                    personal reasons, a fertility specialist also advises on
-                    options such as egg freezing, helping preserve fertility
-                    potential for the future.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-
-            {/* Section 4 — Signs */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Signs You Should Consult a Fertility Specialist
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                When Should You Book a Consultation?
               </h2>
 
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Based on Age and Time
+              </h3>
 
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>
-                  Trying to conceive for over a year without success, or over
-                  six months if the woman is above thirty five
-                </li>
-                <li>
-                  Irregular or absent periods suggesting an ovulation disorder
-                </li>
-                <li>
-                  A known diagnosis of PCOS, endometriosis, or fibroids affecting fertility
-                </li>
-                <li>Recurrent miscarriages</li>
-                <li>
-                  A known low sperm count or previous male fertility issue
-                </li>
-                <li>
-                  Failed attempts with basic ovulation tracking or timed intercourse
-                </li>
-                <li>
-                  A prior fertility treatment that did not succeed and needs re evaluation
-                </li>
+              <p className="mb-4 text-gray-700">
+                Women under 35 are generally advised to seek assessment after one year of regular unprotected intercourse without pregnancy.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                For women aged 35 or older, evaluation after six months is sensible, while those above 40 should arrange advice without unnecessary delay.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                You can also book a preconception visit before reaching these periods if you have concerns or want to plan ahead.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Reasons to Seek Advice Earlier
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Very irregular or absent periods, severe period pain, known fibroids or previous pelvic infection deserve earlier attention.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Repeated pregnancy loss, ectopic pregnancy, ovarian surgery or treatment for cancer may also affect the timing and type of evaluation.
+              </p>
+
+              <p className="text-gray-700">
+                A man with a poor semen report, testicular surgery, erection difficulty or ejaculation problems should not postpone assessment.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Your First Fertility Appointment
+              </h2>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Information to Bring
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Carry previous scans, blood reports, semen analyses, operation notes and details of medicines or fertility treatment used before.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Record your recent period dates and note whether ovulation tests, temperature tracking or follicular scans have been used.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Include pregnancy losses and earlier births, even if they happened years ago or with a different partner, and request privacy when needed.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Questions About Daily Life
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Your doctor may ask about weight changes, sleep, tobacco, alcohol, work exposures and medicines, including hormones or bodybuilding products.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Testosterone injections or gels can suppress sperm production, so men should mention them and speak to a specialist before making changes.
+              </p>
+
+              <p className="text-gray-700">
+                Honest discussion of intercourse frequency or sexual pain helps identify practical barriers that laboratory reports may not reveal.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Understanding Female Fertility Tests
+              </h2>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Ovulation and Hormones
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                A menstrual history, correctly timed blood tests and follicular scans can help show whether and when ovulation is taking place.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Thyroid or prolactin problems may disturb cycles, so these tests may be advised when your history suggests them.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Ovarian Reserve
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                AMH and antral follicle count provide information about remaining egg supply and likely response to fertility medicines.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                A low result does not mean pregnancy is impossible, and a high result does not guarantee good egg quality or conception.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Age remains an important factor and should be considered together with test findings when deciding how quickly to proceed.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Uterus and Fallopian Tubes
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Ultrasound can identify some fibroids, ovarian cysts and uterine concerns, although it cannot routinely confirm that the tubes are open.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Specific tubal tests may be suggested before ovulation treatment or IUI, after pregnancy and relevant infection have been excluded.
+              </p>
+
+              <p className="text-gray-700">
+                Hysteroscopy may be considered when a polyp, adhesion or another abnormality inside the uterus is suspected.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Why Male Fertility Testing Matters
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Semen analysis is usually one of the simplest early tests and measures volume, sperm concentration, movement and shape.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Follow the laboratory’s abstinence and collection instructions, and mention fever or recent illness because these can affect results.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                An unexpected result may need repeating, while very low or absent sperm calls for focused specialist evaluation.
+              </p>
+
+              <p className="text-gray-700">
+                DNA fragmentation testing or AI-assisted semen analysis may be discussed when the added information could influence care.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Common Causes and Possible Treatment
+              </h2>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                PCOS and Irregular Ovulation
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                PCOS can make ovulation unpredictable, but it does not mean that a woman can never become pregnant.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Care may include healthy weight and activity goals, correction of metabolic concerns and ovulation medicines under monitoring.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Do not take fertility tablets repeatedly without medical advice, as response and the risk of multiple pregnancy need attention.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Endometriosis
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Endometriosis may affect pelvic anatomy, ovarian reserve and fertility, particularly when disease involves the ovaries or tubes.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Planning should balance pain relief with pregnancy goals, because some hormonal medicines used for symptoms prevent conception.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Surgery may help selected women, but repeated ovarian operations can reduce egg reserve and require careful discussion.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Fibroids and Uterine Polyps
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Not every fibroid affects fertility, so its position, size and effect on the uterine cavity matter.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Myomectomy or hysteroscopic removal may be considered when findings suggest that treatment could be beneficial.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Blocked Fallopian Tubes
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Blocked tubes can prevent sperm from reaching the egg or an embryo from travelling normally to the uterus.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Treatment depends on the location and extent of damage, the woman’s age and other fertility findings, with IVF often discussed.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Unexplained Infertility
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Sometimes standard tests do not identify a clear cause, which can feel frustrating but does not mean your experience is imagined.
+              </p>
+
+              <p className="text-gray-700">
+                Expectant management, ovulation stimulation with IUI or IVF may be options according to age and duration of infertility.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Choosing the Right Treatment Pathway
+              </h2>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Timed Intercourse and Ovulation Induction
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                Some couples benefit from correctly timing intercourse, with medicine used when ovulation is irregular and the other findings are suitable.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                Follicular monitoring tracks response and helps identify when treatment should be adjusted or a cycle should be cancelled.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Intrauterine Insemination
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                IUI places prepared sperm inside the uterus near ovulation and may involve partner sperm or legally screened donor sperm.
+              </p>
+
+              <p className="mb-6 text-gray-700">
+                It is usually considered when at least one fallopian tube is open and sperm findings support a reasonable chance.
+              </p>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                IVF and ICSI
+              </h3>
+
+              <p className="mb-4 text-gray-700">
+                IVF involves collecting eggs, fertilising them in a laboratory and transferring a suitable embryo into the uterus.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                ICSI places a single sperm into a mature egg and is particularly useful for certain male-factor or fertilisation problems.
+              </p>
+
+              <p className="text-gray-700">
+                Embryo freezing and GERI time-lapse monitoring are among the advanced options described by the practice.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Fertility Preservation and Repeated Loss
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Egg or embryo freezing can be discussed by eligible patients who wish to preserve fertility, including before treatment that may damage reproductive cells.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Stored eggs or embryos cannot guarantee a future baby, so ask about age-related outcomes, renewal of consent and storage charges.
+              </p>
+
+              <p className="text-gray-700">
+                After repeated miscarriage, evaluation may include the uterus, hormones, blood conditions and genetics, although a cause is not always found.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Questions to Ask Before Starting Treatment
+              </h2>
+
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>What problem have the tests identified, and why is the proposed treatment more appropriate than the available alternatives?</li>
+                <li>What is my realistic chance of a live birth, and how do age and diagnosis influence that estimate?</li>
+                <li>Which medicines and scans will be needed, what side effects should I watch for and when will we review the plan?</li>
+                <li>Where will each procedure take place, is the clinic registered for that service and what will the written estimate include?</li>
               </ul>
+            </section>
 
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Caring for Your Health and Emotions
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                A balanced diet, suitable activity, adequate sleep and avoiding tobacco support general reproductive health but cannot correct every cause.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Women trying to conceive should ask about folic acid, immunity and the safety of existing prescriptions before stopping or starting medicines.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Anxiety, guilt and relationship strain are common experiences, and counselling can provide a private space to talk through them.
+              </p>
 
               <p className="text-gray-700">
-                Recognising these signs early and seeking specialist
-                consultation sooner rather than later often improves the
-                overall chances of successful treatment, since many fertility
-                related conditions respond better when addressed without long
-                delays.
+                Protect yourselves from pressure by deciding together how much information to share with relatives and friends.
               </p>
-            </div>
+            </section>
 
-
-            {/* Section 5 — Qualities */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Qualities to Look for in a Fertility Specialist in Moradabad
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Book an Appointment in Moradabad
               </h2>
 
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>
-                  Recognised qualifications and specific training in reproductive medicine
-                </li>
-                <li>
-                  A track record of handling both simple and complex infertility cases
-                </li>
-                <li>
-                  Willingness to explain the diagnosis and treatment options clearly, without medical jargon
-                </li>
-                <li>
-                  Honest discussion of realistic success rates rather than exaggerated promises
-                </li>
-                <li>
-                  Access to proper laboratory and hospital infrastructure for advanced treatment
-                </li>
-                <li>
-                  A collaborative approach that involves both partners in the diagnostic process
-                </li>
-                <li>
-                  Emotional sensitivity, given how stressful fertility treatment can be for couples
-                </li>
-              </ul>
-            </div>
-
-
-            {/* Section 6 — Hospital Advantage */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Why Hospital Backed Fertility Specialists Offer an Advantage
-              </h2>
-
-
-              <p className="text-gray-700 mb-4">
-                A fertility specialist working within a full hospital setup,
-                rather than an isolated consultation room, offers meaningful
-                advantages for patients.
+              <p className="mb-4 text-gray-700">
+                Visit Dr. Priyanka Gynaec at A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001.
               </p>
-
-
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>Same day access to hormonal blood testing and ultrasound scans</li>
-                <li>
-                  Coordination with an embryology laboratory for IUI and IVF procedures
-                </li>
-                <li>
-                  Immediate access to an operation theatre if a minor procedure such as egg retrieval is needed
-                </li>
-                <li>
-                  Anaesthesia and emergency support available within the same facility
-                </li>
-                <li>
-                  Seamless continuity of care if the treatment leads to a confirmed pregnancy
-                </li>
-                <li>
-                  Ability to manage complications quickly, without referring patients elsewhere
-                </li>
-              </ul>
-
 
               <p className="text-gray-700">
-                This kind of integrated setup reduces delays at every stage,
-                which matters significantly in fertility treatment where timing
-                often affects outcomes.
+                Call +91 90797 65578 or message +91 89796 70705 on WhatsApp to arrange a fertility consultation.
               </p>
-            </div>
+            </section>
 
-
-            {/* Section 7 — Expertise */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                A Dedicated Word on Expertise Behind the Care
-              </h2>
-
-
-              <p className="text-gray-700">
-                The value of consulting a fertility specialist ultimately comes
-                down to clinical judgement, the ability to read hormonal
-                patterns correctly, choose the right protocol, and adjust
-                treatment based on how a patient responds. Dr. Priyanka
-                Pachauri, associated with Ujala Cygnus BrightStar Hospital in
-                Moradabad, brings this expertise to fertility evaluation and
-                infertility treatment in the city. Being connected to a full
-                scale hospital rather than a stand alone consultation setup
-                means patients benefit from coordinated diagnostic testing,
-                laboratory support, and treatment planning, all guided by close,
-                personalised attention throughout the fertility journey.
-              </p>
-            </div>
-
-
-            {/* Section 8 — Myths */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Common Myths About Fertility Specialists
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-3 list-disc pl-5">
-                <li>
-                  Myth: Infertility is almost always the woman&apos;s issue. In
-                  reality, male factors contribute to a significant share of
-                  cases and require equal evaluation.
-                </li>
-                <li>
-                  Myth: IVF is the only real solution offered by a fertility
-                  specialist. In reality, many cases are resolved with simpler
-                  treatments like ovulation induction or IUI.
-                </li>
-                <li>
-                  Myth: Fertility treatment guarantees pregnancy. In reality,
-                  success depends on multiple individual factors, and a
-                  responsible specialist always sets realistic expectations.
-                </li>
-                <li>
-                  Myth: Younger couples do not need to consult a specialist even
-                  after a year of trying. In reality, age alone does not rule
-                  out an underlying issue that needs proper diagnosis.
-                </li>
-                <li>
-                  Myth: A fertility specialist is only needed after multiple
-                  failed attempts. In reality, early consultation often leads to
-                  simpler, faster solutions.
-                </li>
-              </ul>
-            </div>
-
-
-            {/* Section 9 — First Visit */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                What to Expect During Your First Visit to a Fertility Specialist
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>
-                  A detailed conversation about medical history for both partners
-                </li>
-                <li>
-                  Review of any previous fertility related tests or treatments
-                </li>
-                <li>
-                  Basic hormonal blood tests and an ultrasound scan for the woman
-                </li>
-                <li>
-                  A recommendation for semen analysis for the male partner
-                </li>
-                <li>
-                  A clear explanation of possible causes based on initial findings
-                </li>
-                <li>
-                  A personalised next step, whether further testing or a treatment plan
-                </li>
-              </ul>
-            </div>
-
-
-            {/* Section 10 — Closing */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Choosing the Right Fertility Specialist in Moradabad
-              </h2>
-
-
-              <p className="text-gray-700">
-                The path to parenthood looks different for every couple, and the
-                right fertility specialist plays a central role in making that
-                path clearer, faster, and less stressful. From accurate
-                diagnosis and personalised treatment planning to managing
-                conditions like PCOS and coordinating advanced procedures such
-                as IUI and IVF, an experienced specialist backed by proper
-                hospital infrastructure offers the kind of coordinated,
-                attentive care that fertility treatment truly demands. For
-                couples in Moradabad, having access to this level of specialised
-                expertise locally means fewer delays, more accurate answers, and
-                a stronger sense of support throughout the journey.
-              </p>
-            </div>
-
-
-            {/* Section 11 — CTA */}
-            <div className="mb-12 bg-[#F8F4EA] text-black rounded-2xl p-8">
-              <h2 className="text-3xl font-serif mb-4">
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
                 Contact Details
               </h2>
 
-
-              <p className="text-black mb-6">
-                For appointments or queries related to fertility consultation
-                in Moradabad, you can reach Dr. Priyanka Pachauri through the
-                following details.
-              </p>
-
-
-              <div className="space-y-4 mb-6">
-                <div className="flex items-start gap-3">
-                  <MapPin
-                    size={20}
-                    className="text-black mt-1 shrink-0"
-                  />
-
-
-                  <div>
-                    <p className="font-semibold">Address</p>
-                    <p className="text-black">
-                      A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh, 244001
-                    </p>
+              <div className="rounded-2xl bg-[#F8F4EA] p-8 text-black">
+                <div className="mb-6 space-y-4">
+                  <div className="flex items-start gap-3">
+                    <Award className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Doctor</p>
+                      <p>Dr. Priyanka Pachauri</p>
+                      <p className="text-sm text-gray-600">
+                        Consultant Obstetrician, Gynaecologist and Infertility Specialist
+                      </p>
+                    </div>
                   </div>
-                </div>
 
-
-                <div className="flex items-start gap-3">
-                  <Phone
-                    size={20}
-                    className="text-black mt-1 shrink-0"
-                  />
-
-
-                  <div>
-                    <p className="font-semibold">Contact Us</p>
-
-
-                    <div className="flex items-center gap-3 text-black">
-                      <a href="tel:9079765578" className="hover:underline">
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Phone</p>
+                      <a
+                        href="tel:+919079765578"
+                        className="hover:underline"
+                      >
                         +91 90797 65578
                       </a>
+                    </div>
+                  </div>
 
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">WhatsApp</p>
+                      <a
+                        href="https://wa.me/918979670705"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:underline"
+                      >
+                        +91 89796 70705
+                      </a>
+                    </div>
+                  </div>
 
-                      <span className="text-gray-400">|</span>
+                  <div className="flex items-start gap-3">
+                    <Mail className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Email</p>
+                      <a
+                        href="mailto:drpriyankagynaec@gmail.com"
+                        className="break-all hover:underline"
+                      >
+                        drpriyankagynaec@gmail.com
+                      </a>
+                    </div>
+                  </div>
 
+                  <div className="flex items-start gap-3">
+                    <MapPin className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Clinic Address</p>
+                      <p>
+                        A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001
+                      </p>
+                    </div>
+                  </div>
 
-                      <a href="tel:8979670705" className="hover:underline">
-                        +91 8979670705 (WhatsApp)
+                  <div className="flex items-start gap-3">
+                    <Globe className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Website</p>
+                      <a
+                        href="https://www.gynaecologistmoradabad.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="break-all hover:underline"
+                      >
+                        www.gynaecologistmoradabad.com
                       </a>
                     </div>
                   </div>
                 </div>
 
+                <div className="flex flex-wrap gap-4">
+                  <Link
+                    href="/contact"
+                    className="rounded-lg bg-white px-6 py-3 font-semibold text-blue-900 transition hover:bg-blue-50"
+                  >
+                    <Phone className="mr-2 inline" size={18} />
+                    Contact Us
+                  </Link>
 
-                <div className="flex items-start gap-3">
-                  <Mail
-                    size={20}
-                    className="text-black mt-1 shrink-0"
-                  />
-
-
-                  <div>
-                    <p className="font-semibold">Email</p>
-
-
-                    <a
-                      href="mailto:drpriyankagynaec@gmail.com"
-                      className="hover:underline"
-                    >
-                      drpriyankagynaec@gmail.com
-                    </a>
-                  </div>
+                  <Link
+                    href="/services"
+                    className="rounded-lg border-2 border-white px-6 py-3 font-semibold transition hover:bg-[#e181b5]"
+                  >
+                    Explore Services
+                  </Link>
                 </div>
               </div>
+            </section>
 
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Book Your Consultation
+              </h2>
 
-              <div className="flex gap-4 flex-wrap">
-                <Link href="/contact">
-                  <button className="bg-white text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition">
-                    <Phone className="inline mr-2" size={18} />
-                    Contact Us
-                  </button>
-                </Link>
+              <p className="mb-4 text-gray-700">
+                Call +91 90797 65578 or send a WhatsApp message to +91 89796 70705 to request a fertility consultation.
+              </p>
 
+              <p className="text-gray-700">
+                Visit us at A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001.
+              </p>
+            </section>
 
-                <Link href="/services">
-                  <button className="border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-[#e181b5] transition">
-                    Explore Services
-                  </button>
-                </Link>
-              </div>
-            </div>
-
-
-            {/* Section 12 — FAQs */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-6 text-gray-900">
+            <section className="mb-12">
+              <h2 className="mb-6 font-serif text-3xl text-gray-900">
                 Frequently Asked Questions
               </h2>
 
-
               <div className="space-y-5">
                 {faqs.map((faq) => (
-                  <div
+                  <article
                     key={faq.q}
-                    className="border border-gray-200 rounded-lg p-5"
+                    className="rounded-lg border border-gray-200 p-5"
                   >
-                    <h3 className="font-semibold text-gray-900 mb-2">
+                    <h3 className="mb-2 font-semibold text-gray-900">
                       {faq.q}
                     </h3>
-
-
-                    <p className="text-gray-700">
-                      {faq.a}
-                    </p>
-                  </div>
+                    <p className="text-gray-700">{faq.a}</p>
+                  </article>
                 ))}
               </div>
-            </div>
+            </section>
           </div>
 
-
-          {/* Sidebar */}
-          <div className="w-full lg:w-[380px] xl:w-[420px] order-2">
-            <div className="lg:sticky lg:top-28 space-y-6">
+          <aside className="order-2 w-full lg:w-[380px] xl:w-[420px]">
+            <div className="space-y-6 lg:sticky lg:top-28">
               <LandingEnquiryForm />
             </div>
-          </div>
+          </aside>
         </div>
       </section>
     </main>

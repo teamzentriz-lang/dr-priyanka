@@ -1,361 +1,513 @@
+// components/FertilityDoctorNearMoradabad.js
+
 import Link from "next/link";
-import {
-  Phone,
-  MapPin,
-  Mail,
-} from "lucide-react";
+import { Award, Globe, Mail, MapPin, Phone } from "lucide-react";
 import LandingEnquiryForm from "@/components/LandingEnquiryForm";
 import Banner from "./Banner";
-
 
 export default function FertilityDoctorNearMoradabad() {
   const faqs = [
     {
-      q: "Is it necessary to travel to a big city for good fertility treatment?",
-      a: "No, a hospital backed fertility doctor near Moradabad can offer the same level of diagnostic and treatment quality locally.",
+      q: "Where can I find a fertility doctor near Moradabad?",
+      a: "Yes. Dr. Priyanka Pachauri is a woman fertility specialist practising in Moradabad.",
     },
     {
-      q: "What conditions can a local fertility doctor near Moradabad treat?",
-      a: "PCOS, tubal blockage, endometriosis, male infertility, unexplained infertility, and recurrent pregnancy loss are all commonly managed locally.",
+      q: "When should we start fertility treatment?",
+      a: "After 12 months of trying, or after 6 months if the woman is 35 or older.",
     },
     {
-      q: "Will I need frequent visits during treatment?",
-      a: "Yes, especially during ovarian stimulation, which is why choosing a nearby doctor makes monitoring far more manageable.",
+      q: "Can PCOS patients conceive?",
+      a: "Yes. Many conceive with lifestyle changes and ovulation induction.",
     },
     {
-      q: "Does the local doctor have access to a proper laboratory?",
-      a: "Yes, when backed by hospital infrastructure, on site laboratory and ultrasound facilities are available without outsourcing.",
+      q: "Are tests needed for the husband too?",
+      a: "Yes. A semen analysis is a simple, important first test.",
     },
     {
-      q: "Can procedures like egg retrieval be done locally?",
-      a: "Yes, if the doctor is connected to a hospital with an operation theatre and anaesthesia support, as is the case here.",
+      q: "Is IUI painful?",
+      a: "Most women feel only mild discomfort, similar to a routine pelvic test.",
     },
     {
-      q: "What if my case is complex and needs a second opinion?",
-      a: "A good local fertility doctor will support this and share your reports for an outside opinion if needed.",
+      q: "Do you advise IVF for everyone?",
+      a: "No. IVF is advised only when it is likely to help you.",
     },
     {
-      q: "Is male infertility evaluated by a local fertility doctor as well?",
-      a: "Yes, semen analysis and male fertility treatment are part of the standard evaluation process.",
+      q: "Can fibroids or polyps be treated before trying again?",
+      a: "Yes. Hysteroscopy or laparoscopy can remove them when needed.",
     },
     {
-      q: "How is Dr. Priyanka Pachauri connected to Ujala Cygnus BrightStar Hospital?",
-      a: "Dr. Priyanka Pachauri is associated with Ujala Cygnus BrightStar Hospital in Moradabad, providing fertility care through the hospital's infrastructure.",
-    },
-    {
-      q: "How can I book a consultation nearby?",
-      a: "You can call the hospital directly or message on WhatsApp at 8979670705 to schedule an appointment.",
-    },
-    {
-      q: "Is emergency support available if a complication arises during treatment?",
-      a: "Yes, hospital backed emergency support is available, unlike a stand alone consultation only clinic.",
+      q: "How do I book an appointment?",
+      a: "Call +91 90797 65578 or WhatsApp +91 89796 70705.",
     },
   ];
-
 
   return (
     <main className="bg-white">
       <Banner />
 
-      <section className="py-16 px-6">
-        <div className="max-w-7xl mx-auto flex flex-col lg:flex-row gap-10">
-          <div className="flex-1 order-1">
-            {/* Section 1 — Introduction */}
-            <div className="mb-12">
-              <h1 className="text-3xl font-serif mb-4 text-gray-900">
-                Fertility Doctor Near Moradabad: Why Local Access Makes a Real Difference
+      <section className="px-6 py-16">
+        <div className="mx-auto flex max-w-7xl flex-col gap-10 lg:flex-row">
+          <div className="order-1 flex-1">
+            <section className="mb-12">
+              <h1 className="mb-4 font-serif text-3xl text-gray-900">
+                Fertility Doctor Near Moradabad – Compassionate Care by Dr. Priyanka Pachauri
               </h1>
 
-              <p className="text-gray-700 mb-4">
-                When couples begin searching online for help with conceiving, one of the most common searches is not just for a fertility doctor, but specifically for a fertility doctor nearby. This is not a small detail. Fertility treatment is rarely a one time visit. It involves repeated consultations, monitoring appointments, tests, and follow ups that can stretch across weeks or months.
+              <h2 className="mb-4 text-xl font-semibold text-gray-900">
+                Start Your Family with Expert, Woman-Led Fertility Care
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Every couple dreams of the day they hear the words, “We are expecting.” When that day keeps getting delayed, the wait can bring worry, silence and unwanted advice from everyone around you.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                If you are looking for a fertility doctor near Moradabad who will listen patiently and give honest answers, Dr. Priyanka Pachauri is here to help you understand your body and your options.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                As a woman specialist, Dr. Priyanka understands how personal and sensitive these conversations are. Many patients tell us they feel comfortable speaking openly with her.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Her training combines obstetrics and gynaecology, an Advanced Fellowship in Infertility and laparoscopic surgery, so evaluation, medical treatment and surgical correction can be planned together.
               </p>
 
               <p className="text-gray-700">
-                Choosing a fertility doctor near Moradabad, rather than travelling long distances to a bigger city, can genuinely change how consistent, comfortable, and stress free the entire treatment journey feels. This guide explains why local access matters so much in fertility care, what to look for in a nearby fertility doctor, and how to make the right choice without compromising on quality.
+                Our promise is simple: clear explanations, no unnecessary tests and a plan made for you and your partner.
               </p>
-            </div>
+            </section>
 
-            {/* Section 2 — Why Nearby */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Why Couples Search for a Fertility Doctor Nearby
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                About Dr. Priyanka Pachauri
               </h2>
 
-              <p className="text-gray-700 mb-4">
-                Fertility treatment is not like a single specialist consultation for an isolated problem. It typically involves:
-              </p>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Degrees: MBBS from Gajra Raja Medical College, Gwalior, and MS (Obstetrics & Gynaecology) from Sardar Patel Medical College, Bikaner.</li>
+                <li>Fellowships: Minimal Access Surgery (FMAS), Laparoscopic Surgery and Infertility.</li>
+                <li>Experience: More than 14 years of clinical practice in obstetrics, gynaecology and fertility care.</li>
+                <li>Where she practises: Co-Founder and Consultant at Shree Advanced Urogynae Clinic, Moradabad, and Consultant Gynaecologist at Ujala Cygnus BrightStar Hospital, New Moradabad.</li>
+                <li>Her approach: Her Health First. She believes every woman deserves time, respect and understanding, along with the best of modern medicine.</li>
+                <li>Why it helps you: Because she also manages pregnancy and delivery, couples who succeed can continue with the same trusted doctor until their baby arrives.</li>
+              </ul>
+            </section>
 
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>Multiple diagnostic visits before a diagnosis is confirmed</li>
-                <li>Repeated ultrasound scans and blood tests during ovulation tracking or ovarian stimulation</li>
-                <li>Frequent monitoring appointments, sometimes every alternate day during an IVF cycle</li>
-                <li>A minor procedure for egg retrieval that requires same day availability</li>
-                <li>Post treatment follow up visits over several weeks</li>
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Understanding Fertility: What Really Affects Your Chances
+              </h2>
+
+              <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
+                <li>
+                  <strong>Age:</strong> A woman’s egg quantity and quality gradually decline with age, especially after 35, which is why timely evaluation matters.
+                </li>
+                <li>
+                  <strong>Ovulation:</strong> Regular release of a healthy egg is essential. Conditions such as PCOS and thyroid imbalance can disturb it.
+                </li>
+                <li>
+                  <strong>Fallopian tubes and uterus:</strong> The tubes must be open and the uterine cavity healthy for sperm to meet the egg and for an embryo to implant.
+                </li>
+                <li>
+                  <strong>Sperm health:</strong> Count, movement, shape and DNA quality all matter, and the male partner contributes to fertility as much as the woman.
+                </li>
+                <li>
+                  <strong>Lifestyle:</strong> Weight, sleep, smoking, alcohol, stress and long-term illnesses can influence both partners’ fertility.
+                </li>
+                <li>
+                  <strong>Timing:</strong> Intercourse in the fertile window, the few days before and on the day of ovulation, gives the best natural chance each month.
+                </li>
               </ul>
 
               <p className="text-gray-700">
-                If every one of these steps requires travelling outside the city, the physical, financial, and emotional burden on the couple increases significantly. This is exactly why proximity is not a minor convenience in fertility care, it is a practical necessity that directly affects how consistently a couple can follow through with treatment.
+                Knowing which of these factors applies to you is the first step towards the right treatment.
               </p>
-            </div>
+            </section>
 
-            {/* Section 3 — Travel Cost */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                The Real Cost of Travelling Far for Fertility Treatment
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Our Fertility Services
               </h2>
 
-              <p className="text-gray-700 mb-4">
-                Many couples still assume that travelling to a larger city automatically means better treatment. In reality, distance introduces several hidden challenges that can affect outcomes just as much as the treatment itself.
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Complete fertility evaluation for the woman and the man together.</li>
+                <li>PCOS and ovulation disorder treatment with lifestyle guidance and medicines.</li>
+                <li>Ovulation tracking and induction with ultrasound monitoring.</li>
+                <li>Intrauterine Insemination (IUI) for suitable couples.</li>
+                <li>IVF and ICSI when advanced treatment is recommended.</li>
+                <li>Male infertility evaluation, including semen analysis and sperm DNA fragmentation testing.</li>
+                <li>Hysteroscopy and laparoscopy to diagnose and treat uterine and pelvic causes of infertility.</li>
+                <li>Recurrent miscarriage evaluation to look for treatable causes.</li>
+                <li>Early pregnancy care and continued antenatal support once you conceive.</li>
+              </ul>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                PCOS and Fertility: Good News for Many Women
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                PCOS is one of the most common reasons for irregular ovulation, but it is also one of the more treatable.
               </p>
 
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>Missed or delayed monitoring appointments due to travel logistics</li>
-                <li>Increased stress and fatigue from repeated long distance trips</li>
-                <li>Higher overall cost once travel, accommodation, and time off work are included</li>
-                <li>Difficulty reaching the clinic quickly in case of an urgent situation during stimulation or after a procedure</li>
-                <li>Reduced continuity, since travelling patients may end up seeing different doctors on different visits</li>
+              <p className="mb-4 text-gray-700">
+                Typical signs include irregular or missed periods, acne, excess facial or body hair and weight gain, though some women have only delayed conception.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Treatment is built around your needs: gentle weight management, balanced nutrition, regular activity and, when required, ovulation-inducing medicines with careful ultrasound monitoring.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Many women with PCOS conceive with simple treatment. IUI or IVF is considered only if earlier steps do not work or other factors are present.
+              </p>
+
+              <p className="text-gray-700">
+                Early treatment also protects long-term health, including blood sugar and menstrual regularity.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Endometriosis, Fibroids and Polyps: Hidden Barriers to Conception
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Endometriosis can cause painful periods, pelvic pain and adhesions that affect the ovaries and tubes. 3D laparoscopic excision may relieve pain and support fertility.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Fibroids that distort the uterine cavity can interfere with implantation. Laparoscopic myomectomy removes them while preserving the uterus.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Uterine polyps are small growths that may be removed through hysteroscopy, often as a day-care procedure, without any cuts.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Ovarian cysts may need monitoring or removal, and laparoscopic cystectomy aims to protect healthy ovarian tissue.
+              </p>
+
+              <p className="text-gray-700">
+                Treating these problems first can sometimes allow natural conception or improve the outcome of later treatment.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Fertility After 35: Why Time Matters
+              </h2>
+
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Women aged 35 and above should seek help after 6 months of trying, rather than waiting a full year.</li>
+                <li>Egg reserve can be assessed through blood tests and ultrasound, which helps decide how quickly to proceed.</li>
+                <li>Starting evaluation early does not mean you must start IVF. It simply gives you the information to choose wisely.</li>
+                <li>Men’s fertility also changes with age, so semen testing should not be postponed.</li>
+                <li>Our team gives realistic, respectful guidance and never makes age a source of blame.</li>
+              </ul>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Recurrent Miscarriage: Care with Compassion
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Losing a pregnancy is heartbreaking, and losing more than one can feel unbearable.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                After two or more losses, a careful evaluation can look for hormonal, uterine, immune, genetic or lifestyle factors that may be treatable.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Many couples go on to have a healthy pregnancy with proper evaluation, early monitoring and close support.
+              </p>
+
+              <p className="text-gray-700">
+                We provide counselling alongside medical care, because emotional healing matters as much as test results.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                What to Expect in Your First Three Months
+              </h2>
+
+              <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
+                <li>
+                  <strong>Week 1, first consultation:</strong> Detailed history, examination if needed and a list of required tests. Please come together with your partner.
+                </li>
+                <li>
+                  <strong>Weeks 1 to 2, basic investigations:</strong> Hormone tests, pelvic ultrasound and the male partner’s semen analysis.
+                </li>
+                <li>
+                  <strong>Weeks 2 to 3, review and diagnosis:</strong> You receive a clear explanation of the likely cause and the plan you can choose from.
+                </li>
+                <li>
+                  <strong>Month 1 to 2, treatment begins:</strong> Lifestyle correction, medicines for ovulation or treatment of the underlying condition.
+                </li>
+                <li>
+                  <strong>Month 2 to 3, monitoring:</strong> Scans to track follicles and ovulation, with timed intercourse or IUI where suitable.
+                </li>
+                <li>
+                  <strong>Month 3, reassessment:</strong> We review progress together. If needed, we discuss the next step, including IVF or surgery.
+                </li>
               </ul>
 
               <p className="text-gray-700">
-                A fertility doctor near Moradabad removes these barriers, allowing couples to stay consistent with monitoring schedules and reach the clinic quickly whenever needed, without the added pressure of long travel.
+                Timelines vary for every couple, but you will always know what comes next.
               </p>
-            </div>
+            </section>
 
-            {/* Section 4 — What Local Doctor Should Offer */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                What a Fertility Doctor Near Moradabad Should Offer
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Prepare for Your Visit: A Simple Checklist
               </h2>
 
-              <p className="text-gray-700 mb-4">
-                Choosing a nearby doctor should never mean compromising on the quality of care. The right local fertility doctor should offer the same depth of expertise and infrastructure that a couple would expect from any specialised centre.
-              </p>
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Thorough evaluation of both partners rather than assuming the issue lies with one side</li>
-                <li>Access to proper hormonal testing and ultrasound facilities without outsourcing to distant labs</li>
-                <li>Experience managing PCOS, endometriosis, tubal factor, and male infertility cases</li>
-                <li>Ability to offer ovulation induction, IUI, and IVF depending on what the case requires</li>
-                <li>Hospital backed infrastructure for procedures like egg retrieval and embryo transfer</li>
-                <li>Transparent communication about diagnosis, treatment plan, and realistic expectations</li>
-                <li>Emergency availability in case of complications during treatment</li>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Note the first day of your last period and your usual cycle length.</li>
+                <li>Bring previous prescriptions, blood reports, ultrasound scans and any semen report.</li>
+                <li>Write down medicines, supplements and previous surgeries.</li>
+                <li>Prepare questions for the doctor. No question is too small.</li>
+                <li>Try to attend with your partner, since fertility is a shared journey.</li>
+                <li>Wear comfortable clothes and arrive a little early so you can settle in.</li>
               </ul>
-            </div>
+            </section>
 
-            {/* Section 5 — Local vs Distant */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Comparing a Local Fertility Doctor With a Distant Specialist
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Healthy Habits That Support Fertility
               </h2>
 
-              <p className="text-gray-700 mb-4">
-                It helps to look at this decision practically rather than assuming bigger cities always mean better outcomes.
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>
+                  <strong>Eat well:</strong> Include vegetables, fruit, whole grains, pulses and enough protein, and limit sugary and highly processed food.
+                </li>
+                <li>
+                  <strong>Stay active:</strong> Aim for regular moderate activity, such as brisk walking, yoga or cycling, instead of extreme exercise.
+                </li>
+                <li>
+                  <strong>Aim for a healthy weight:</strong> Being significantly underweight or overweight can disturb ovulation and sperm quality.
+                </li>
+                <li>
+                  <strong>Avoid tobacco and limit alcohol:</strong> Both reduce fertility in women and men.
+                </li>
+                <li>
+                  <strong>Sleep and manage stress:</strong> Seven to eight hours of sleep and relaxation habits help hormonal balance.
+                </li>
+                <li>
+                  <strong>Take supplements only as advised:</strong> Folic acid is commonly recommended before conception, but follow your doctor’s advice.
+                </li>
+                <li>
+                  <strong>Manage health conditions:</strong> Keep thyroid, diabetes and blood pressure under control.
+                </li>
+              </ul>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Emotional Support on the Fertility Journey
+              </h2>
+
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>It is normal to feel anxious, sad or frustrated while you wait for results or after a cycle that does not work.</li>
+                <li>Talk openly with your partner and share how you feel, instead of carrying the pain alone.</li>
+                <li>Limit comparisons and unsolicited advice from others, and protect your peace.</li>
+                <li>We make time to answer your questions and discuss each step, so you do not have to guess what is happening.</li>
+                <li>Reach out to a trusted friend or counsellor if the stress feels overwhelming.</li>
+              </ul>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Serving Moradabad and Nearby Areas
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Our clinic is at A2, near Old Roadways, Gandhi Nagar, Moradabad, and is convenient for couples from across the city.
               </p>
 
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>A local doctor allows for consistent, timely monitoring throughout the treatment cycle</li>
-                <li>Emergency situations can be addressed immediately without travel delay</li>
-                <li>Follow up visits are easier to manage around work and family responsibilities</li>
-                <li>Building a long term relationship with the same doctor improves continuity of care across multiple cycles if needed</li>
-                <li>A distant specialist may offer a second opinion in complex cases, but ongoing treatment often works better closer to home</li>
-              </ul>
+              <p className="mb-4 text-gray-700">
+                We also welcome couples travelling from nearby towns and districts for specialist fertility consultation.
+              </p>
 
               <p className="text-gray-700">
-                For most couples, the ideal approach is choosing a well qualified fertility doctor near Moradabad for regular evaluation and treatment, while reserving distant consultations only for particularly complex cases that genuinely require a second specialist opinion.
+                Please call or WhatsApp before your visit, so we can confirm your appointment and suggest the right reports to bring.
               </p>
-            </div>
+            </section>
 
-            {/* Section 6 — Conditions */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Conditions Commonly Treated by a Fertility Doctor Near Moradabad
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Book Your Fertility Consultation Today
               </h2>
 
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Irregular ovulation and PCOS related infertility</li>
-                <li>Blocked or damaged fallopian tubes</li>
-                <li>Endometriosis affecting the uterus or ovaries</li>
-                <li>Low sperm count, poor motility, or abnormal sperm shape</li>
-                <li>Unexplained infertility despite normal test results</li>
-                <li>Recurrent pregnancy loss requiring further evaluation</li>
-                <li>Age related decline in ovarian reserve</li>
-              </ul>
-            </div>
-
-            {/* Section 7 — Choosing Doctor */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                How to Choose the Right Fertility Doctor Near You
-              </h2>
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Check the doctor&apos;s qualifications and specific experience in reproductive medicine</li>
-                <li>Ask whether both diagnostic testing and treatment procedures are available at the same facility</li>
-                <li>Confirm whether the clinic is backed by hospital infrastructure for procedures like egg retrieval</li>
-                <li>Look for clear, honest communication rather than pressure toward expensive treatment</li>
-                <li>Ask about monitoring schedules and how appointments are managed during an active cycle</li>
-                <li>Consider ease of access, including distance from home or workplace and appointment flexibility</li>
-                <li>Look for reviews or referrals from other patients in the local community</li>
-              </ul>
-            </div>
-
-            {/* Section 8 — Hospital Care */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Why Hospital Backed Local Care Offers the Best of Both Worlds
-              </h2>
-
-              <p className="text-gray-700 mb-4">
-                A fertility doctor near Moradabad who is also connected to a full hospital setup offers a genuine advantage over both distant specialists and stand alone local clinics.
+              <p className="mb-4 text-gray-700">
+                Do not let another month pass in uncertainty. Speak with a caring specialist and get a clear plan for your family.
               </p>
 
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Same day access to blood tests and ultrasound scans without outsourcing</li>
-                <li>Coordination between the fertility specialist and an in house embryology laboratory</li>
-                <li>Operation theatre access for procedures like egg retrieval without referral elsewhere</li>
-                <li>Anaesthesia and emergency support available within the same building</li>
-                <li>Seamless continuity into antenatal and delivery care if pregnancy is achieved</li>
-              </ul>
-
-              <p className="text-gray-700 mt-4">
-                This combination means couples do not have to choose between convenience and quality, since both are available together within the same local facility.
+              <p className="mb-4 text-gray-700">
+                Phone: +91 90797 65578
               </p>
-            </div>
 
-            {/* Section 9 — Expertise */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                A Dedicated Word on Expertise Behind the Care
-              </h2>
+              <p className="mb-4 text-gray-700">
+                WhatsApp: +91 89796 70705
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Email: drpriyankagynaec@gmail.com
+              </p>
 
               <p className="text-gray-700">
-                Proximity only matters when it is paired with genuine medical expertise. Dr. Priyanka Pachauri, associated with Ujala Cygnus BrightStar Hospital in Moradabad, brings this expertise close to home for couples in and around the city. Being backed by a full scale hospital rather than a small stand alone clinic means patients get coordinated diagnostic testing, laboratory support, and treatment planning locally, without needing to travel to another city for quality fertility care.
+                Address: A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001
               </p>
-            </div>
+            </section>
 
-            {/* Section 10 — Questions */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Common Questions Couples Ask Before Choosing a Local Fertility Doctor
-              </h2>
-
-              <ul className="text-gray-700 space-y-3 list-disc pl-5">
-                <li>Will treatment quality be as good as a bigger city clinic? In most well equipped, hospital backed local centres, the answer is yes, since the same diagnostic tools and treatment protocols are used.</li>
-                <li>Will I need to travel elsewhere for advanced procedures? Not if the local doctor is connected to proper hospital infrastructure including a laboratory and operation theatre.</li>
-                <li>How do I know if the local doctor has enough experience? Ask directly about their case volume, specialisation, and how they manage complex cases such as male infertility or repeated failed cycles.</li>
-                <li>What if my case needs a second opinion? A good local doctor will openly support this and share reports rather than discouraging it.</li>
-              </ul>
-            </div>
-
-            {/* Section 11 — First Visit */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                What to Expect During Your First Visit
-              </h2>
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>A detailed discussion of medical history for both partners</li>
-                <li>Basic hormonal blood tests and an ultrasound scan for the woman</li>
-                <li>A recommendation for semen analysis for the male partner</li>
-                <li>A clear explanation of likely causes based on initial findings</li>
-                <li>A personalised treatment plan and monitoring schedule going forward</li>
-              </ul>
-            </div>
-
-            {/* Section 12 — Closing */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Quality Fertility Care Close to Home
-              </h2>
-
-              <p className="text-gray-700">
-                Choosing a fertility doctor near Moradabad is not just about convenience, it is a practical decision that can meaningfully improve consistency, reduce stress, and support better outcomes throughout the treatment journey. When paired with proper hospital backed infrastructure, local access offers the same depth of expertise and technology available in larger cities, without the added burden of travel. For couples in and around Moradabad, this means quality fertility care is genuinely within reach, close to home.
-              </p>
-            </div>
-
-            {/* Section 13 — CTA */}
-            <div className="mb-12 bg-[#F8F4EA] text-black rounded-2xl p-8">
-              <h2 className="text-3xl font-serif mb-4">
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
                 Contact Details
               </h2>
 
-              <div className="space-y-4 mb-6">
-                <div className="flex items-start gap-3">
-                  <MapPin size={20} className="text-black mt-1 shrink-0" />
-                  <div>
-                    <p className="font-semibold">Address</p>
-                    <p className="text-black">
-                      A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh, 244001
-                    </p>
+              <div className="rounded-2xl bg-[#F8F4EA] p-8 text-black">
+                <div className="mb-6 space-y-4">
+                  <div className="flex items-start gap-3">
+                    <Award className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Doctor</p>
+                      <p>Dr. Priyanka Pachauri</p>
+                      <p className="text-sm text-gray-600">
+                        Consultant Obstetrician, Gynaecologist and Infertility Specialist
+                      </p>
+                    </div>
                   </div>
-                </div>
 
-                <div className="flex items-start gap-3">
-                  <Phone size={20} className="text-black mt-1 shrink-0" />
-                  <div>
-                    <p className="font-semibold">Contact Us</p>
-                    <div className="flex items-center gap-3 text-black">
-                      <a href="tel:9079765578" className="hover:underline">
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Phone</p>
+                      <a
+                        href="tel:+919079765578"
+                        className="hover:underline"
+                      >
                         +91 90797 65578
                       </a>
-                      <span className="text-gray-400">|</span>
-                      <a href="tel:8979670705" className="hover:underline">
-                        +91 8979670705 (WhatsApp)
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">WhatsApp</p>
+                      <a
+                        href="https://wa.me/918979670705"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:underline"
+                      >
+                        +91 89796 70705
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Mail className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Email</p>
+                      <a
+                        href="mailto:drpriyankagynaec@gmail.com"
+                        className="break-all hover:underline"
+                      >
+                        drpriyankagynaec@gmail.com
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <MapPin className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Clinic Address</p>
+                      <p>
+                        A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Globe className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Website</p>
+                      <a
+                        href="https://www.gynaecologistmoradabad.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="break-all hover:underline"
+                      >
+                        www.gynaecologistmoradabad.com
                       </a>
                     </div>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3">
-                  <Mail size={20} className="text-black mt-1 shrink-0" />
-                  <div>
-                    <p className="font-semibold">Email</p>
-                    <a href="mailto:drpriyankagynaec@gmail.com" className="hover:underline">
-                      drpriyankagynaec@gmail.com
-                    </a>
-                  </div>
+                <div className="flex flex-wrap gap-4">
+                  <Link
+                    href="/contact"
+                    className="rounded-lg bg-white px-6 py-3 font-semibold text-blue-900 transition hover:bg-blue-50"
+                  >
+                    <Phone className="mr-2 inline" size={18} />
+                    Contact Us
+                  </Link>
+
+                  <Link
+                    href="/services"
+                    className="rounded-lg border-2 border-white px-6 py-3 font-semibold transition hover:bg-[#e181b5]"
+                  >
+                    Explore Services
+                  </Link>
                 </div>
               </div>
+            </section>
 
-              <div className="flex gap-4 flex-wrap">
-                <Link href="/contact">
-                  <button className="bg-white text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition">
-                    <Phone className="inline mr-2" size={18} />
-                    Contact Us
-                  </button>
-                </Link>
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Book Your Consultation
+              </h2>
 
-                <Link href="/services">
-                  <button className="border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-[#e181b5] transition">
-                    Explore Services
-                  </button>
-                </Link>
-              </div>
-            </div>
+              <p className="mb-4 text-gray-700">
+                Call +91 90797 65578 or send a WhatsApp message to +91 89796 70705 to request a fertility consultation.
+              </p>
 
-            {/* Section 14 — FAQs */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-6 text-gray-900">
+              <p className="text-gray-700">
+                Visit us at A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-6 font-serif text-3xl text-gray-900">
                 Frequently Asked Questions
               </h2>
 
               <div className="space-y-5">
                 {faqs.map((faq) => (
-                  <div key={faq.q} className="border border-gray-200 rounded-lg p-5">
-                    <h3 className="font-semibold text-gray-900 mb-2">{faq.q}</h3>
+                  <article
+                    key={faq.q}
+                    className="rounded-lg border border-gray-200 p-5"
+                  >
+                    <h3 className="mb-2 font-semibold text-gray-900">
+                      {faq.q}
+                    </h3>
                     <p className="text-gray-700">{faq.a}</p>
-                  </div>
+                  </article>
                 ))}
               </div>
-            </div>
+            </section>
           </div>
 
-          {/* Sidebar */}
-          <div className="w-full lg:w-[380px] xl:w-[420px] order-2">
-            <div className="lg:sticky lg:top-28 space-y-6">
+          <aside className="order-2 w-full lg:w-[380px] xl:w-[420px]">
+            <div className="space-y-6 lg:sticky lg:top-28">
               <LandingEnquiryForm />
             </div>
-          </div>
+          </aside>
         </div>
       </section>
     </main>
