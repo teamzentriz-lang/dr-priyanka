@@ -1,84 +1,55 @@
-import React from "react";
 import Content from "./Content";
 
-
-// SEO METADATA – LAPAROSCOPY SPECIALIST MORADABAD
 export const metadata = {
-  title: "Laparoscopy Specialist Moradabad | Dr. Priyanka Gynaec Expert",
-
-
+  title: "Laparoscopy Specialist Moradabad | Dr. Priyanka Pachauri",
   description:
-    "Laparoscopy specialist Moradabad - Dr. Priyanka Gynaec is expert in 3D laparoscopic surgery, cystectomy, myomectomy, hysterectomy and fertility-preserving treatment. Safe, minimal scar and fast recovery. Call or WhatsApp now.",
-
-
+    "Looking for a laparoscopy specialist in Moradabad? Get expert diagnosis and 3D keyhole treatment for pelvic pain, fibroids, cysts and endometriosis. Book today.",
   keywords: [
     "laparoscopy specialist Moradabad",
-    "best laparoscopic surgeon Moradabad",
-    "Dr. Priyanka Gynaec Moradabad",
-    "gynaec laparoscopy Moradabad",
-    "laparoscopic surgery hospital Moradabad",
+    "laparoscopy specialist in Moradabad",
+    "best laparoscopy doctor Moradabad",
+    "laparoscopy doctor in Moradabad",
+    "gynaecological laparoscopy Moradabad",
+    "lady laparoscopy specialist Moradabad",
+    "diagnostic laparoscopy Moradabad",
+    "operative laparoscopy",
     "3D laparoscopy Moradabad",
-    "laparoscopic cystectomy Moradabad",
-    "laparoscopic myomectomy Moradabad",
+    "keyhole surgery specialist Moradabad",
+    "minimal access surgery Moradabad",
+    "chronic pelvic pain treatment Moradabad",
+    "endometriosis laparoscopy Moradabad",
+    "fibroid laparoscopic surgery Moradabad",
+    "ovarian cyst laparoscopy Moradabad",
+    "laparoscopy for infertility Moradabad",
     "laparoscopic hysterectomy Moradabad",
-    "endometriosis surgery Moradabad",
-    "lady laparoscopic surgeon Moradabad",
-    "gynaec surgeon Moradabad",
-    "minimal scar surgery Moradabad",
-    "fibroid surgery Moradabad",
-    "ovarian cyst surgery Moradabad",
+    "laparoscopic sterilization Moradabad",
+    "hysteroscopy and laparoscopy",
+    "day care laparoscopy",
+    "laparoscopy recovery time",
+    "laparoscopy second opinion",
+    "laparoscopy cost in Moradabad",
+    "prolapse laparoscopic repair",
+    "women’s laparoscopy specialist",
+    "Dr. Priyanka Pachauri",
+    "gynaecologist in Moradabad",
+    "women’s health clinic Moradabad",
   ],
-
-
   alternates: {
-    canonical: "https://www.gynaecologistmoradabad.com/laparoscopy-specialist-moradabad",
+    canonical:
+      "https://www.gynaecologistmoradabad.com/laparoscopy-specialist-in-moradabad",
   },
-
-
   openGraph: {
-    title: "Laparoscopy Specialist Moradabad | Dr. Priyanka Gynaec Expert",
+    title: "Laparoscopy Specialist Moradabad | Dr. Priyanka Pachauri",
     description:
-      "Laparoscopy specialist Moradabad - Dr. Priyanka Gynaec is expert in 3D laparoscopic surgery, cystectomy, myomectomy, hysterectomy and fertility-preserving treatment. Safe, minimal scar and fast recovery. Call or WhatsApp now.",
-    url: "https://www.gynaecologistmoradabad.com/laparoscopy-specialist-moradabad",
+      "Looking for a laparoscopy specialist in Moradabad? Get expert diagnosis and 3D keyhole treatment for pelvic pain, fibroids, cysts and endometriosis. Book today.",
+    url: "https://www.gynaecologistmoradabad.com/laparoscopy-specialist-in-moradabad",
     siteName: "Dr. Priyanka Gynaec",
     locale: "en_IN",
     type: "website",
-    images: [
-      {
-        url: "https://res.cloudinary.com/yu4j3qdc/image/upload/v1788252804/dr.priyanka.log-10kb.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Laparoscopy Specialist Moradabad | Dr. Priyanka Gynaec Expert",
-      },
-    ],
   },
-
-
-  twitter: {
-    card: "summary_large_image",
-    site: "@DrPriyankaGynaec",
-    title: "Laparoscopy Specialist Moradabad | Dr. Priyanka Gynaec Expert",
-    description:
-      "Laparoscopy specialist Moradabad - Dr. Priyanka Gynaec is expert in 3D laparoscopic surgery, cystectomy, myomectomy, hysterectomy and fertility-preserving treatment. Safe, minimal scar and fast recovery. Call or WhatsApp now.",
-    images: [
-      "https://res.cloudinary.com/yu4j3qdc/image/upload/v1788252804/dr.priyanka.log-10kb.jpg",
-    ],
-  },
-
-
-  icons: {
-    icon: "/favicon.ico",
-  },
+  icons: { icon: "/favicon.ico" },
 };
 
-
-const Page = () => {
-  return (
-    <div>
-      <Content />
-    </div>
-  );
-};
-
-
-export default Page;
+export default function Page() {
+  return <Content />;
+}

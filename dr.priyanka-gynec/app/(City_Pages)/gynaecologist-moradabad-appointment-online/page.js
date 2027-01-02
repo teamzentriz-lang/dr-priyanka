@@ -1,78 +1,57 @@
-import React from "react";
 import Content from "./Content";
 
-
-// SEO METADATA – GYNAECOLOGIST MORADABAD APPOINTMENT ONLINE
 export const metadata = {
-  title: "Gynaecologist Moradabad Appointment Online | Dr. Priyanka Pachauri",
-
-
+  title: "Gynaecologist Moradabad Appointment Online | Dr. Priyanka",
   description:
-    "Want to book a gynaecologist Moradabad appointment online? Reach Dr. Priyanka Pachauri by call or WhatsApp for pregnancy, PCOS, IVF, and laparoscopy consultations.",
-
-
+    "Book your gynaecologist appointment online in Moradabad with Dr. Priyanka Pachauri. Easy booking by website, WhatsApp or phone for pregnancy, PCOS and fertility.",
   keywords: [
     "gynaecologist Moradabad appointment online",
-    "online gynaecologist appointment Moradabad",
-    "book gynaecologist appointment Moradabad",
+    "book gynaecologist appointment online Moradabad",
+    "online appointment gynaecologist Moradabad",
+    "book lady doctor appointment Moradabad",
+    "gynecologist appointment Moradabad",
+    "Dr. Priyanka Pachauri appointment",
+    "gynaecologist appointment on WhatsApp Moradabad",
+    "gynaecologist appointment near me",
+    "lady doctor appointment online",
+    "pregnancy checkup appointment Moradabad",
+    "antenatal appointment Moradabad",
+    "PCOS doctor appointment Moradabad",
+    "fertility consultation appointment Moradabad",
+    "IVF consultation booking Moradabad",
+    "laparoscopy consultation booking Moradabad",
+    "irregular periods doctor appointment",
+    "women’s health checkup booking Moradabad",
+    "Pap smear appointment Moradabad",
+    "second opinion gynaecologist Moradabad",
+    "book gynaecologist Gandhi Nagar Moradabad",
+    "consult gynaecologist Moradabad",
+    "women’s doctor appointment Moradabad",
+    "best gynaecologist in Moradabad",
+    "lady gynaecologist Moradabad",
+    "female gynaecologist Moradabad",
+    "gynae doctor near me Moradabad",
+    "same day gynaecologist appointment Moradabad",
+    "gynaecologist appointment for couples",
+    "women’s health clinic Moradabad",
     "gynaecologist in Moradabad",
-    "best gynaecologist Moradabad",
-    "lady doctor appointment Moradabad",
-    "IVF appointment Moradabad",
-    "pregnancy doctor appointment Moradabad",
-    "Dr. Priyanka Pachauri",
   ],
-
-
   alternates: {
-    canonical: "https://www.gynaecologistmoradabad.com/gynaecologist-moradabad-appointment-online",
+    canonical:
+      "https://www.gynaecologistmoradabad.com/gynaecologist-moradabad-appointment-online",
   },
-
-
   openGraph: {
-    title: "Gynaecologist Moradabad Appointment Online | Dr. Priyanka Pachauri",
+    title: "Gynaecologist Moradabad Appointment Online | Dr. Priyanka",
     description:
-      "Want to book a gynaecologist Moradabad appointment online? Reach Dr. Priyanka Pachauri by call or WhatsApp for pregnancy, PCOS, IVF, and laparoscopy consultations.",
+      "Book your gynaecologist appointment online in Moradabad with Dr. Priyanka Pachauri. Easy booking by website, WhatsApp or phone for pregnancy, PCOS and fertility.",
     url: "https://www.gynaecologistmoradabad.com/gynaecologist-moradabad-appointment-online",
-    siteName: "Dr. Priyanka Pachauri",
+    siteName: "Dr. Priyanka Gynaec",
     locale: "en_IN",
     type: "website",
-    images: [
-      {
-        url: "https://res.cloudinary.com/yu4j3qdc/image/upload/v1788252804/dr.priyanka.log-10kb.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Gynaecologist Moradabad Appointment Online | Dr. Priyanka Pachauri",
-      },
-    ],
   },
-
-
-  twitter: {
-    card: "summary_large_image",
-    site: "@DrPriyankaGynaec",
-    title: "Gynaecologist Moradabad Appointment Online | Dr. Priyanka Pachauri",
-    description:
-      "Want to book a gynaecologist Moradabad appointment online? Reach Dr. Priyanka Pachauri by call or WhatsApp for pregnancy, PCOS, IVF, and laparoscopy consultations.",
-    images: [
-      "https://res.cloudinary.com/yu4j3qdc/image/upload/v1788252804/dr.priyanka.log-10kb.jpg",
-    ],
-  },
-
-
-  icons: {
-    icon: "/favicon.ico",
-  },
+  icons: { icon: "/favicon.ico" },
 };
 
-
-const Page = () => {
-  return (
-    <div>
-      <Content />
-    </div>
-  );
-};
-
-
-export default Page;
+export default function Page() {
+  return <Content />;
+}

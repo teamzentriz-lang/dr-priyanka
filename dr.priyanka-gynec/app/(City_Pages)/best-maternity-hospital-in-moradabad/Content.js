@@ -1,764 +1,468 @@
+// components/BestMaternityHospitalInMoradabad.js
+
 import Link from "next/link";
-import {
-  Phone,
-  MapPin,
-  Mail,
-} from "lucide-react";
+import { Award, Globe, Mail, MapPin, Phone } from "lucide-react";
 import LandingEnquiryForm from "@/components/LandingEnquiryForm";
 import Banner from "./Banner";
 
-
-export default function BestMaternityHospitalMoradabad() {
+export default function BestMaternityHospitalInMoradabad() {
   const faqs = [
     {
-      q: "How do I choose the best maternity hospital in Moradabad?",
-      a: "Check the doctor's experience, hospital technology, emergency readiness, and patient reviews before deciding.",
+      q: "How do I choose a maternity hospital?",
+      a: "Check the obstetrician’s experience, safety practices, communication and postnatal support.",
     },
     {
-      q: "Are good normal delivery options available in Moradabad?",
-      a: "Yes, several centres prioritize normal delivery and opt for a C-section only when medically necessary.",
+      q: "Do you support normal delivery?",
+      a: "Yes, wherever it is medically safe.",
     },
     {
-      q: "When should the first checkup happen at a maternity hospital?",
-      a: "Ideally within 6 to 8 weeks of confirming the pregnancy.",
+      q: "Is painless labour available?",
+      a: "Yes. Epidural labour assistance can be discussed in advance.",
     },
     {
-      q: "Can high-risk pregnancies be managed in Moradabad?",
-      a: "Yes, experienced gynaecologists safely manage high-risk pregnancy cases as well.",
+      q: "When is a caesarean advised?",
+      a: "When it is safer for mother or baby, and the reasons are always explained.",
     },
     {
-      q: "How long are postnatal follow-ups needed after delivery?",
-      a: "Regular postnatal checkups are usually recommended for up to 6 weeks after delivery.",
+      q: "Can I have a normal delivery after a caesarean?",
+      a: "Some women can, after careful assessment.",
     },
     {
-      q: "Is 3D and 4D ultrasound available at maternity hospitals here?",
-      a: "Yes, advanced centres like Dr. Priyanka Gynaec offer 3D and 4D ultrasound facilities.",
+      q: "Do you manage high-risk deliveries?",
+      a: "Yes, with close monitoring and a personalised plan.",
     },
     {
-      q: "How can I book an appointment?",
-      a: "You can book via call or WhatsApp. The WhatsApp number is 8979670705.",
+      q: "Do you offer postnatal and newborn care?",
+      a: "Yes, including feeding support and vaccinations.",
     },
     {
-      q: "Does a first pregnancy need extra attention?",
-      a: "Yes, regular monitoring and following the doctor's guidance is important during a first pregnancy.",
-    },
-    {
-      q: "Do the best maternity hospitals also provide newborn care?",
-      a: "Yes, good maternity hospitals also offer newborn care and vaccination guidance after delivery.",
-    },
-    {
-      q: "What should be included in the diet during pregnancy?",
-      a: "A balanced diet rich in protein, iron, calcium, and folic acid, followed as per the doctor's advice.",
+      q: "How do I book a consultation?",
+      a: "Call +91 90797 65578 or WhatsApp +91 89796 70705.",
     },
   ];
-
 
   return (
     <main className="bg-white">
       <Banner />
 
-
-      <section className="py-16 px-6">
-        <div className="max-w-7xl mx-auto flex flex-col lg:flex-row gap-10">
-
-
-          {/* Main Content */}
-          <div className="flex-1 order-1">
-
-
-            {/* Section 1 — Introduction */}
-            <div className="mb-12">
-              <h1 className="text-3xl font-serif mb-4 text-gray-900">
-                Best Maternity Hospital in Moradabad: The Right Partner for Your Motherhood Journey
+      <section className="px-6 py-16">
+        <div className="mx-auto flex max-w-7xl flex-col gap-10 lg:flex-row">
+          <div className="order-1 flex-1">
+            <section className="mb-12">
+              <h1 className="mb-4 font-serif text-3xl text-gray-900">
+                Best Maternity Hospital in Moradabad – Safe, Respectful Birth Care with Dr. Priyanka Pachauri
               </h1>
 
+              <h2 className="mb-4 text-xl font-semibold text-gray-900">
+                Bringing Your Baby into the World with Confidence
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                The day your baby is born is one you will remember forever. Choosing where and with whom you give birth is one of the biggest decisions of your pregnancy.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Families looking for the best maternity hospital in Moradabad want more than a building. They want a skilled doctor, safe practices, honest communication and a team that treats the mother with respect.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Dr. Priyanka Pachauri, a Consultant Obstetrician and Gynaecologist, provides complete maternity care from antenatal visits to delivery and postnatal recovery.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                She is a Consultant Gynaecologist at Ujala Cygnus BrightStar Hospital, New Moradabad, and consults at her clinic in Gandhi Nagar, Moradabad.
+              </p>
 
               <p className="text-gray-700">
-                The maternity journey is far more than a medical process. It is
-                an emotional, life-changing experience. That is why finding the
-                best maternity hospital in Moradabad deserves careful thought.
-                The points below will help make that decision easier.
+                Our philosophy is Her Health First: your safety, comfort and choices guide every decision.
               </p>
-            </div>
+            </section>
 
-
-            {/* Section 2 — What Makes Best */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                What Really Makes a Maternity Hospital the Best
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Meet Your Maternity Doctor
               </h2>
 
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>A qualified and experienced team of gynaecologists</li>
-                <li>Modern labor room and delivery infrastructure</li>
-                <li>24 by 7 emergency readiness</li>
-                <li>Strong preference for normal delivery</li>
-                <li>Proven track record in handling high-risk pregnancies</li>
-                <li>Newborn care and NICU support</li>
-                <li>Clean, hygienic, and comfortable environment</li>
-                <li>Transparent communication and genuinely attentive care</li>
-                <li>Reasonable and transparent pricing</li>
-                <li>Positive patient reviews and testimonials</li>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Education: MBBS from Gajra Raja Medical College, Gwalior, and MS in Obstetrics & Gynaecology from Sardar Patel Medical College, Bikaner.</li>
+                <li>Advanced training: Minimal Access Surgery, Laparoscopic Surgery and Infertility, with over 14 years of clinical experience.</li>
+                <li>Obstetric focus: Antenatal care, normal delivery, painless labour, caesarean birth, high-risk pregnancy and postnatal care.</li>
+                <li>Continuity: The same trusted doctor who follows your pregnancy is the one planning your delivery, so there are no strangers at the most important moment.</li>
+                <li>Style of care: Calm, patient and clear, with time for every question you and your family may have.</li>
               </ul>
-            </div>
+            </section>
 
-
-            {/* Section 3 — Why It Matters */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Why a Best Maternity Hospital in Moradabad Matters
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                How to Choose the Best Maternity Hospital: A Practical Checklist
               </h2>
 
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Access expert care while staying close to family</li>
-                <li>Reach the hospital quickly in case of an emergency</li>
-                <li>No need to travel repeatedly for routine checkups</li>
-                <li>More comfortable in a familiar environment</li>
-                <li>Continuity of care with the same doctor throughout pregnancy</li>
-                <li>Better understanding of local health patterns and lifestyle factors</li>
-                <li>Savings on travel and accommodation expenses</li>
+              <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
+                <li>
+                  <strong>Experienced obstetrician in charge:</strong> Ask who will personally manage your labour and delivery, not only who will see you during antenatal visits.
+                </li>
+                <li>
+                  <strong>Safe birth practices:</strong> Look for continuous fetal monitoring, clear protocols for emergencies and honest discussion of when a caesarean is truly needed.
+                </li>
+                <li>
+                  <strong>Options for pain relief:</strong> A good maternity team explains epidural and other comfort measures in advance.
+                </li>
+                <li>
+                  <strong>Support for both normal and caesarean birth:</strong> The team should be comfortable and skilled with both, and willing to explain the reasons for each decision.
+                </li>
+                <li>
+                  <strong>Preparedness for complications:</strong> Ask how high-risk situations, heavy bleeding or a baby who needs extra care are handled.
+                </li>
+                <li>
+                  <strong>Transparent communication and costs:</strong> Clear explanations of the plan and expected charges prevent surprises later.
+                </li>
+                <li>
+                  <strong>Respect and privacy:</strong> You should feel heard, comfortable and involved in decisions.
+                </li>
+                <li>
+                  <strong>Postnatal and newborn support:</strong> Care should continue well after the baby is born.
+                </li>
               </ul>
-            </div>
 
-
-            {/* Section 4 — Choosing Hospital */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-6 text-gray-900">
-                What to Look for While Choosing the Best Maternity Hospital
-              </h2>
-
-
-              <div className="space-y-6">
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    1. Doctor&apos;s Credentials
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Verify qualifications and fellowships</li>
-                    <li>Check years of experience</li>
-                    <li>Look at the track record with complicated deliveries</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    2. Delivery Approach
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Prefer hospitals that prioritize normal delivery</li>
-                    <li>C-section should only happen for genuine medical need</li>
-                    <li>Delivery plan should be clearly discussed in advance</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    3. Technology and Equipment
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>3D and 4D ultrasound machine</li>
-                    <li>Fetal monitoring devices</li>
-                    <li>Proper labor-delivery-recovery setup</li>
-                    <li>Emergency operation theatre readiness</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    4. Newborn Care Facilities
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Equipped nursery</li>
-                    <li>NICU support if needed</li>
-                    <li>Vaccination guidance after delivery</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    5. Patient Reviews and Testimonials
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Check real patient experiences</li>
-                    <li>Do not rely on marketing claims alone</li>
-                    <li>Give weight to local reviews and word-of-mouth</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    6. Cleanliness and Comfort
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Hygienic environment</li>
-                    <li>Calm, stress-free atmosphere</li>
-                    <li>Comfortable waiting and recovery areas</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-
-            {/* Section 5 — Trimester Care */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-6 text-gray-900">
-                How Trimester-Wise Maternity Care Works
-              </h2>
-
-
-              <div className="space-y-6">
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    First Trimester (Months 1 to 3)
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Pregnancy confirmation tests</li>
-                    <li>Baseline blood tests</li>
-                    <li>Folic acid supplementation</li>
-                    <li>Early ultrasound scan</li>
-                    <li>Overall health assessment</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Second Trimester (Months 4 to 6)
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Anomaly scan</li>
-                    <li>Glucose tolerance test</li>
-                    <li>Regular monitoring visits</li>
-                    <li>Nutrition and weight-gain tracking</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Third Trimester (Months 7 to 9)
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Checking the baby&apos;s position</li>
-                    <li>Monitoring fluid levels</li>
-                    <li>Tracking weight gain</li>
-                    <li>Finalizing the delivery plan</li>
-                    <li>Assessing labor readiness</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-
-            {/* Section 6 — Dr Priyanka */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Dr. Priyanka Gynaec: A Leading Maternity Center in Moradabad
-              </h2>
-
-
-              <p className="text-gray-700 mb-4">
-                Led by Dr. Priyanka Pachauri, this centre offers complete
-                solutions for every stage of a woman&apos;s health journey. A
-                review of the official website, gynaecologistmoradabad.com,
-                shows that it is not just a maternity clinic. It is a
-                comprehensive women&apos;s health destination.
+              <p className="text-gray-700">
+                Remember: No hospital can promise a perfect outcome. The best choice is the one that is honest, skilled and prepared.
               </p>
+            </section>
 
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Why Families Trust Dr. Priyanka for Maternity Care
+              </h2>
 
-              <h3 className="font-semibold text-gray-900 mb-3">
-                Maternity and Related Services
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Specialist-led delivery: Your care is planned and supervised by an experienced obstetrician, not left to chance.</li>
+                <li>Preference for safe normal birth: Vaginal delivery is supported wherever it is medically possible, with preparation and labour support.</li>
+                <li>Painless labour options: Epidural labour assistance can be discussed well before your due date.</li>
+                <li>Electronic fetal monitoring: Continuous tracking of the baby’s heartbeat in labour supports timely decisions.</li>
+                <li>Surgical expertise when needed: If a caesarean or another procedure becomes necessary, it is carried out with careful planning and full explanation.</li>
+                <li>High-risk pregnancy experience: Preeclampsia, gestational diabetes, fetal growth restriction and previous caesarean are managed with close follow-up.</li>
+                <li>Honest advice: You are told what is necessary and what is not, with no pressure.</li>
+                <li>Complete family care: Newborn checks, growth tracking and IAP-recommended vaccinations are available through our paediatric care.</li>
+              </ul>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Your Birth Journey: From Due Date Planning to Delivery
+              </h2>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Birth Planning Before Labour
               </h3>
-
-
-              <ul className="text-gray-700 space-y-2 mb-6 list-disc pl-5">
-                <li>Pregnancy and Birthing Care: A supportive, customized delivery experience</li>
-                <li>Antenatal Services: Structured prenatal checkups and screenings</li>
-                <li>Normal Delivery: An approach that prioritizes natural delivery</li>
-                <li>Gynaecology and 3D Laparoscopy: Advanced surgical options for reproductive health</li>
-                <li>Fertility and IVF: Personalized treatment to help couples achieve parenthood</li>
-                <li>Laparoscopic Cystectomy, Myomectomy and Hysterectomy: Fertility-preserving keyhole procedures</li>
-                <li>Diagnostic Hysteroscopy and Polypectomy: Minimally invasive procedures</li>
-                <li>Endometriosis Surgery: Advanced 3D laparoscopic excision</li>
-                <li>Paediatric Care: Compassionate consultation for newborns and children</li>
+              <ul className="mb-6 list-disc space-y-2 pl-5 text-gray-700">
+                <li>In the last weeks of pregnancy we discuss your preferences: normal delivery, pain relief, who you want with you and how you feel about a caesarean if it becomes necessary.</li>
+                <li>We explain the signs of labour: regular painful contractions, leaking of fluid, bleeding or reduced baby movements.</li>
+                <li>You will know when to call, when to come in and what to bring.</li>
+                <li>A good plan is flexible, because labour can change direction and safety always comes first.</li>
               </ul>
 
-
-              <h3 className="font-semibold text-gray-900 mb-3">
-                Advanced Technology
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                Early and Active Labour
               </h3>
-
-
-              <ul className="text-gray-700 space-y-2 mb-6 list-disc pl-5">
-                <li>High-definition 3D laparoscopic surgery setup</li>
-                <li>3D and 4D ultrasound machine</li>
-                <li>GERI time-lapse embryo incubator</li>
-                <li>AI-powered semen analysis</li>
+              <ul className="mb-6 list-disc space-y-2 pl-5 text-gray-700">
+                <li>Early labour: Contractions are mild and irregular. Rest, drink fluids, and stay in touch with us.</li>
+                <li>Active labour: Contractions become stronger and more regular. You will be assessed, monitored and supported at every step.</li>
+                <li>Monitoring: The baby’s heartbeat and your progress are checked regularly, with electronic fetal monitoring where appropriate.</li>
+                <li>Comfort: Breathing techniques, position changes and pain-relief options are offered as needed.</li>
               </ul>
 
-
-              <h3 className="font-semibold text-gray-900 mb-3">
-                What Builds Patient Trust
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                The Birth of Your Baby
               </h3>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Gold medal credentials</li>
-                <li>International fellowships</li>
-                <li>Continuity of care, with the same team from first visit through delivery</li>
-                <li>Genuine, clear communication as reflected in patient testimonials</li>
-              </ul>
-            </div>
-
-
-            {/* Section 7 — Mistakes */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Mistakes to Avoid While Choosing the Best Maternity Hospital
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Relying only on advertisements</li>
-                <li>Ignoring emergency preparedness</li>
-                <li>Not clarifying doubts with the doctor</li>
-                <li>Underestimating postnatal care</li>
-                <li>Ignoring the distance factor</li>
-                <li>Skipping reviews and testimonials</li>
-              </ul>
-            </div>
-
-
-            {/* Section 8 — Postnatal */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Postnatal Care Is Part of Being the Best Maternity Hospital
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Regular monitoring of the mother&apos;s recovery</li>
-                <li>Breastfeeding guidance</li>
-                <li>Following the newborn&apos;s vaccination schedule</li>
-                <li>Mental health and emotional support</li>
-                <li>Scheduling follow-up visits</li>
-              </ul>
-            </div>
-
-
-            {/* Section 9 — Local Benefits */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Benefits of Choosing a Local Maternity Hospital in Moradabad
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Less travel stress, especially in the third trimester</li>
-                <li>Quick emergency access</li>
-                <li>Family support during checkups and delivery</li>
-                <li>Cost-effective care with no added travel or stay expenses</li>
-                <li>Continuity of care with the same doctor throughout the journey</li>
-              </ul>
-            </div>
-
-
-            {/* Section 10 — Myths */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Common Myths to Clear Up Before Choosing a Maternity Hospital
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-3 list-disc pl-5">
-                <li>Myth: A bigger city hospital is always better. Reality: Doctor expertise and technology matter more.</li>
-                <li>Myth: A C-section is always the safer option. Reality: Normal delivery, when medically appropriate, usually means faster recovery.</li>
-                <li>Myth: An expensive hospital means better care. Reality: Cost is not a guarantee of quality.</li>
-                <li>Myth: One visit per trimester is enough. Reality: Regular, scheduled visits are essential.</li>
-                <li>Myth: Postnatal care is not that important. Reality: Care after delivery matters just as much.</li>
-              </ul>
-            </div>
-
-
-            {/* Section 11 — Healthy Pregnancy */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Essential Tips for a Healthy Pregnancy
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Maintain a balanced diet with iron, calcium, and folic acid</li>
-                <li>Never skip scheduled checkups</li>
-                <li>Stay active with light exercise like walking or prenatal yoga</li>
-                <li>Track your baby&apos;s movements and report unusual changes immediately</li>
-                <li>Prioritize rest and a stress-free environment</li>
-                <li>Never self-medicate and always consult your doctor first</li>
-                <li>Stay well hydrated</li>
-                <li>Keep emotional support from family close throughout</li>
-              </ul>
-            </div>
-
-
-            {/* Section 12 — Patient Centric */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                What Sets a Patient-Centric Maternity Hospital Apart
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Consultations never feel rushed</li>
-                <li>Test results and scans are clearly explained</li>
-                <li>Family is involved in important decisions</li>
-                <li>Birth preferences are respected wherever medically safe</li>
-                <li>Emotional support is offered consistently</li>
-              </ul>
-            </div>
-
-
-            {/* Section 13 — Government vs Private */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Government vs Private Maternity Hospitals in Moradabad
-              </h2>
-
-
-              <p className="text-gray-700 mb-6">
-                Choosing between a government and a private maternity hospital is
-                a common dilemma. Here is a quick comparison to help you decide.
-              </p>
-
-
-              <div className="space-y-6">
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-3">
-                    Government Maternity Hospitals
-                  </h3>
-
-
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Lower or subsidized treatment costs</li>
-                    <li>High patient volume, which can mean longer waiting times</li>
-                    <li>Doctor availability may vary by shift</li>
-                    <li>Basic infrastructure, though improving in many centres</li>
-                    <li>Suitable for families prioritizing affordability over personalization</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-3">
-                    Private Maternity Hospitals
-                  </h3>
-
-
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Personalized, one-on-one attention from the same doctor</li>
-                    <li>Shorter waiting times and more flexible appointment scheduling</li>
-                    <li>Access to advanced technology like 3D and 4D ultrasound and modern labor rooms</li>
-                    <li>Cleaner, more comfortable facilities</li>
-                    <li>Better continuity of care throughout pregnancy and delivery</li>
-                    <li>Slightly higher cost, but often justified by quality and consistency of care</li>
-                  </ul>
-                </div>
-              </div>
-
-
-              <p className="text-gray-700 mt-4">
-                For many families, a private maternity hospital in Moradabad
-                offers the right balance of quality, comfort, and accessibility,
-                especially for first-time mothers or high-risk pregnancies that
-                need close monitoring.
-              </p>
-            </div>
-
-
-            {/* Section 14 — Questions */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Important Questions to Ask Before Choosing a Maternity Hospital
-              </h2>
-
-
-              <p className="text-gray-700 mb-4">
-                Before finalizing a hospital, it helps to ask a few direct
-                questions during your first visit:
-              </p>
-
-
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>What is the doctor&apos;s experience with normal deliveries versus C-sections?</li>
-                <li>Is the doctor personally available during labor, or will a different doctor be on call?</li>
-                <li>What emergency facilities are available on-site, including blood bank access?</li>
-                <li>Is a NICU available in-house, or would the baby need to be transferred elsewhere?</li>
-                <li>What is the hospital&apos;s approach to pain management during labor?</li>
-                <li>Are family members allowed in the delivery room?</li>
-                <li>What is included in the overall delivery package, and are there any hidden charges?</li>
-                <li>How are postnatal checkups and vaccinations scheduled after discharge?</li>
+              <ul className="mb-6 list-disc space-y-2 pl-5 text-gray-700">
+                <li>Normal delivery: Supported by an experienced team, with guidance on pushing and protection of both mother and baby.</li>
+                <li>Caesarean delivery: Performed when it is the safer choice, for example for fetal distress, breech position, placenta problems or stalled labour. The reason is explained to you and your family.</li>
+                <li>Immediate newborn care: The baby is assessed, kept warm and, when safe, placed with the mother for early bonding and feeding.</li>
               </ul>
 
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">
+                The First Hours and Days
+              </h3>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Monitoring of your bleeding, blood pressure, pain and recovery.</li>
+                <li>Help with breastfeeding and comfortable positions.</li>
+                <li>Guidance on baby care, bathing, cord care and sleep.</li>
+                <li>Clear discharge advice, including medicines, warning signs and follow-up dates.</li>
+              </ul>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Normal Delivery vs Caesarean Section: Understanding Your Options
+              </h2>
+
+              <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
+                <li>
+                  <strong>Normal delivery benefits:</strong> Usually a quicker recovery, shorter stay and less surgical risk for the mother when it is safe.
+                </li>
+                <li>
+                  <strong>When normal delivery may not be advised:</strong> Certain placenta positions, baby in unusual position, fetal distress or other medical conditions.
+                </li>
+                <li>
+                  <strong>Caesarean benefits:</strong> A planned, controlled way to deliver when labour is unsafe or cannot progress.
+                </li>
+                <li>
+                  <strong>Caesarean considerations:</strong> It is major abdominal surgery and needs longer recovery, so it should be done only for good reasons.
+                </li>
+                <li>
+                  <strong>Trial of labour after a previous caesarean (VBAC):</strong> Some women may be suitable, depending on their history. We assess this carefully and discuss risks and benefits.
+                </li>
+              </ul>
 
               <p className="text-gray-700">
-                Getting clear answers to these questions in advance helps avoid
-                confusion and stress later, especially during an emergency.
+                Our approach: Safety decides the route of delivery, and we always explain why.
               </p>
-            </div>
+            </section>
 
-
-            {/* Section 15 — Hospital Bag */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                What to Pack for a Hospital Delivery
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Painless Labour: Comfort Without Compromising Safety
               </h2>
 
-
-              <p className="text-gray-700 mb-6">
-                Being prepared in advance reduces last-minute stress when labor
-                begins. A basic hospital bag checklist includes:
-              </p>
-
-
-              <div className="space-y-6">
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-3">
-                    For the Mother
-                  </h3>
-
-
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Comfortable, loose clothing and nightwear</li>
-                    <li>Maternity pads and nursing bras</li>
-                    <li>Toiletries and basic skincare items</li>
-                    <li>Important medical documents, reports, and ID proof</li>
-                    <li>Mobile charger and personal comfort items</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-3">
-                    For the Baby
-                  </h3>
-
-
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Soft newborn clothing sets</li>
-                    <li>Swaddle blankets</li>
-                    <li>Diapers and baby wipes</li>
-                    <li>A going-home outfit</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-3">
-                    For the Family or Support Person
-                  </h3>
-
-
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Snacks and water bottles</li>
-                    <li>A change of clothes</li>
-                    <li>Cash and insurance documents, if applicable</li>
-                  </ul>
-                </div>
-              </div>
-
-
-              <p className="text-gray-700 mt-4">
-                Packing this bag by the start of the third trimester ensures
-                you&apos;re ready whenever labor begins, without any last-minute
-                scrambling.
-              </p>
-            </div>
-
-
-            {/* Section 16 — Family Support */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Role of Family Support During the Maternity Journey
-              </h2>
-
-
-              <p className="text-gray-700 mb-4">
-                Family involvement plays a bigger role in a smooth maternity
-                experience than many people realize. A supportive environment
-                helps reduce stress for the mother both physically and
-                emotionally.
-              </p>
-
-
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>Accompanying the mother to checkups builds confidence and reassurance</li>
-                <li>Helping track appointment schedules and reports avoids missed visits</li>
-                <li>Being present during labor, where hospital policy allows, offers emotional comfort</li>
-                <li>Assisting with household responsibilities reduces physical strain during pregnancy</li>
-                <li>Supporting the mother through postnatal recovery makes a significant difference to overall wellbeing</li>
+              <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
+                <li>Epidural labour assistance can significantly reduce pain while you stay awake and able to participate in the birth.</li>
+                <li>It is usually given once labour is established and suits many, though not all, women.</li>
+                <li>Your doctor will explain benefits, possible side effects and who should avoid it.</li>
+                <li>Other comfort measures include breathing exercises, movement, massage and support from a chosen companion.</li>
               </ul>
 
-
               <p className="text-gray-700">
-                A maternity hospital that welcomes and accommodates family
-                involvement, rather than treating it as an inconvenience, often
-                contributes to a noticeably better overall experience for the
-                mother.
+                The goal is a calmer, more confident birth experience.
               </p>
-            </div>
+            </section>
 
-
-            {/* Section 17 — Closing */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                A Safe and Comfortable Maternity Journey
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Special Care for High-Risk Deliveries
               </h2>
 
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Who may need it: Women with diabetes, high blood pressure, twins, a previous caesarean, a low-lying placenta, poor baby growth or other medical conditions.</li>
+                <li>Extra planning: Timing and route of delivery are decided carefully, often with additional scans and tests.</li>
+                <li>Close observation: Mother and baby are monitored more closely during and after delivery.</li>
+                <li>Clear communication: Families receive honest explanations, not vague reassurance.</li>
+              </ul>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                First-Time Mothers: What You Should Know
+              </h2>
+
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>It is normal to feel nervous. Write down your fears and ask about each one.</li>
+                <li>Attend all antenatal visits and ask about antenatal classes, breathing practice and feeding preparation.</li>
+                <li>Pack your hospital bag by 36 weeks: reports, clothes, sanitary pads, baby clothes and essentials.</li>
+                <li>Learn to count baby movements and know when to call.</li>
+                <li>Involve your partner and family so that everyone knows the plan.</li>
+              </ul>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Postnatal Care: Recovery Does Not End at Delivery
+              </h2>
+
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Physical recovery: Follow-up after normal birth or caesarean, including wound care and bleeding checks.</li>
+                <li>Breastfeeding support: Guidance on latch, positions, supply and common difficulties.</li>
+                <li>Mental wellbeing: It is common to feel emotional after birth. Persistent sadness, anxiety or hopelessness deserves medical attention.</li>
+                <li>Nutrition and rest: Balanced meals, fluids and support from family so that you can rest.</li>
+                <li>Family planning: Safe contraception choices when you are ready.</li>
+                <li>Newborn follow-up: Weight checks, feeding review and vaccinations on schedule.</li>
+              </ul>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Warning Signs After Delivery
+              </h2>
+
+              <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
+                <li>Heavy bleeding, soaking pads quickly or passing large clots.</li>
+                <li>Fever, foul-smelling discharge or a painful, red or leaking wound.</li>
+                <li>Severe headache, chest pain or breathlessness.</li>
+                <li>Swelling, pain or redness in one leg.</li>
+                <li>Baby who is very sleepy, not feeding, feverish or has breathing difficulty.</li>
+              </ul>
 
               <p className="text-gray-700">
-                Choosing the best maternity hospital in Moradabad is a decision
-                that shapes the safety, comfort, and overall experience of you
-                and your baby. Experienced doctors, modern technology, and a
-                genuinely caring team come together to create a smooth and safe
-                maternity journey. If you&apos;re looking for trusted maternity care
-                in Moradabad, use the contact details below for appointments and
-                queries.
+                Contact your doctor immediately or go to the nearest emergency facility.
               </p>
-            </div>
+            </section>
 
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Book Your Maternity Consultation Today
+              </h2>
 
-            {/* Section 18 — CTA */}
-            <div className="mb-12 bg-[#F8F4EA] text-black rounded-2xl p-8">
-              <h2 className="text-3xl font-serif mb-4">
+              <p className="mb-4 text-gray-700">
+                Meet the doctor who will guide you through pregnancy and birth, and plan a delivery you can feel safe and confident about.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Phone: +91 90797 65578
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                WhatsApp: +91 89796 70705
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Email: drpriyankagynaec@gmail.com
+              </p>
+
+              <p className="text-gray-700">
+                Address: A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
                 Contact Details
               </h2>
 
-
-              <div className="space-y-4 mb-6">
-                <div className="flex items-start gap-3">
-                  <MapPin
-                    size={20}
-                    className="text-black mt-1 shrink-0"
-                  />
-
-
-                  <div>
-                    <p className="font-semibold">Address</p>
-                    <p className="text-black">
-                      A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh, 244001
-                    </p>
+              <div className="rounded-2xl bg-[#F8F4EA] p-8 text-black">
+                <div className="mb-6 space-y-4">
+                  <div className="flex items-start gap-3">
+                    <Award className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Doctor</p>
+                      <p>Dr. Priyanka Pachauri</p>
+                      <p className="text-sm text-gray-600">
+                        Consultant Obstetrician, Gynaecologist and Infertility Specialist
+                      </p>
+                    </div>
                   </div>
-                </div>
 
-
-                <div className="flex items-start gap-3">
-                  <Phone
-                    size={20}
-                    className="text-black mt-1 shrink-0"
-                  />
-
-
-                  <div>
-                    <p className="font-semibold">Contact Us</p>
-
-
-                    <div className="flex items-center gap-3 text-black">
-                      <a href="tel:9079765578" className="hover:underline">
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Phone</p>
+                      <a href="tel:+919079765578" className="hover:underline">
                         +91 90797 65578
                       </a>
+                    </div>
+                  </div>
 
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">WhatsApp</p>
+                      <a
+                        href="https://wa.me/918979670705"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:underline"
+                      >
+                        +91 89796 70705
+                      </a>
+                    </div>
+                  </div>
 
-                      <span className="text-gray-400">|</span>
+                  <div className="flex items-start gap-3">
+                    <Mail className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Email</p>
+                      <a
+                        href="mailto:drpriyankagynaec@gmail.com"
+                        className="break-all hover:underline"
+                      >
+                        drpriyankagynaec@gmail.com
+                      </a>
+                    </div>
+                  </div>
 
+                  <div className="flex items-start gap-3">
+                    <MapPin className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Clinic Address</p>
+                      <p>
+                        A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001
+                      </p>
+                    </div>
+                  </div>
 
-                      <a href="tel:8979670705" className="hover:underline">
-                        +91 8979670705 (WhatsApp)
+                  <div className="flex items-start gap-3">
+                    <Globe className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Website</p>
+                      <a
+                        href="https://www.gynaecologistmoradabad.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="break-all hover:underline"
+                      >
+                        www.gynaecologistmoradabad.com
                       </a>
                     </div>
                   </div>
                 </div>
 
+                <div className="flex flex-wrap gap-4">
+                  <Link
+                    href="/contact"
+                    className="rounded-lg bg-white px-6 py-3 font-semibold text-blue-900 transition hover:bg-blue-50"
+                  >
+                    <Phone className="mr-2 inline" size={18} />
+                    Contact Us
+                  </Link>
 
-                <div className="flex items-start gap-3">
-                  <Mail
-                    size={20}
-                    className="text-black mt-1 shrink-0"
-                  />
-
-
-                  <div>
-                    <p className="font-semibold">Email</p>
-
-
-                    <a
-                      href="mailto:drpriyankagynaec@gmail.com"
-                      className="hover:underline"
-                    >
-                      drpriyankagynaec@gmail.com
-                    </a>
-                  </div>
+                  <Link
+                    href="/services"
+                    className="rounded-lg border-2 border-white px-6 py-3 font-semibold transition hover:bg-[#e181b5]"
+                  >
+                    Explore Services
+                  </Link>
                 </div>
               </div>
+            </section>
 
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Book Your Consultation
+              </h2>
 
-              <div className="flex gap-4 flex-wrap">
-                <Link href="/contact">
-                  <button className="bg-white text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition">
-                    <Phone className="inline mr-2" size={18} />
-                    Contact Us
-                  </button>
-                </Link>
+              <p className="mb-4 text-gray-700">
+                Call +91 90797 65578 or send a WhatsApp message to +91 89796 70705 to request a maternity consultation.
+              </p>
 
+              <p className="text-gray-700">
+                Visit us at A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001.
+              </p>
+            </section>
 
-                <Link href="/services">
-                  <button className="border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-[#e181b5] transition">
-                    Explore Services
-                  </button>
-                </Link>
-              </div>
-            </div>
-
-
-            {/* Section 19 — FAQs */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-6 text-gray-900">
+            <section className="mb-12">
+              <h2 className="mb-6 font-serif text-3xl text-gray-900">
                 Frequently Asked Questions
               </h2>
 
-
               <div className="space-y-5">
                 {faqs.map((faq) => (
-                  <div
+                  <article
                     key={faq.q}
-                    className="border border-gray-200 rounded-lg p-5"
+                    className="rounded-lg border border-gray-200 p-5"
                   >
-                    <h3 className="font-semibold text-gray-900 mb-2">
+                    <h3 className="mb-2 font-semibold text-gray-900">
                       {faq.q}
                     </h3>
-
-
-                    <p className="text-gray-700">
-                      {faq.a}
-                    </p>
-                  </div>
+                    <p className="text-gray-700">{faq.a}</p>
+                  </article>
                 ))}
               </div>
-            </div>
+            </section>
           </div>
 
-
-          {/* Sidebar */}
-          <div className="w-full lg:w-[380px] xl:w-[420px] order-2">
-            <div className="lg:sticky lg:top-28 space-y-6">
+          <aside className="order-2 w-full lg:w-[380px] xl:w-[420px]">
+            <div className="space-y-6 lg:sticky lg:top-28">
               <LandingEnquiryForm />
             </div>
-          </div>
+          </aside>
         </div>
       </section>
     </main>

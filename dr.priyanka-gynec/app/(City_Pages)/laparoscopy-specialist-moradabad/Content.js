@@ -1,758 +1,456 @@
+// components/LaparoscopySpecialistMoradabad.js
+
 import Link from "next/link";
-import {
-  Phone,
-  MapPin,
-  Mail,
-} from "lucide-react";
+import { Award, Globe, Mail, MapPin, Phone } from "lucide-react";
 import LandingEnquiryForm from "@/components/LandingEnquiryForm";
 import Banner from "./Banner";
-
 
 export default function LaparoscopySpecialistMoradabad() {
   const faqs = [
     {
-      q: "What surgeries are performed by the laparoscopy specialist in Moradabad?",
-      a: "Cystectomy, myomectomy, hysterectomy, endometriosis surgery, prolapse repair, and sterilization are the major procedures performed here.",
+      q: "Who is a laparoscopy specialist?",
+      a: "A surgeon trained to operate through small cuts using a camera.",
     },
     {
-      q: "Is 3D laparoscopic surgery safer than normal surgery?",
-      a: "Yes, 3D laparoscopy involves smaller cuts, less pain, and faster recovery.",
+      q: "Do you treat fibroids and cysts by laparoscopy?",
+      a: "Yes, in suitable cases.",
     },
     {
-      q: "How many days of hospital stay are needed after laparoscopic surgery?",
-      a: "Most procedures are day-care or require just 1 to 2 days before discharge.",
+      q: "Is laparoscopy done under anaesthesia?",
+      a: "Yes, usually general anaesthesia.",
     },
     {
-      q: "Is pregnancy possible after fibroid surgery?",
-      a: "Yes, laparoscopic myomectomy is uterus-preserving, so future pregnancy chances remain.",
+      q: "Will I need to stay in hospital?",
+      a: "It depends on the procedure, and your doctor will advise you.",
     },
     {
-      q: "Does ovarian cyst surgery affect fertility?",
-      a: "No, a fertility-preserving technique is used so the healthy part of the ovary stays safe.",
+      q: "Can laparoscopy help infertility?",
+      a: "It can find and treat some causes, such as adhesions or endometriosis.",
     },
     {
-      q: "Is there a permanent solution for endometriosis?",
-      a: "3D laparoscopic excision surgery provides long-term and effective relief.",
+      q: "Can I get a second opinion?",
+      a: "Yes. Please bring your previous reports.",
     },
     {
-      q: "How can I book an appointment?",
-      a: "You can book an appointment directly by calling or messaging on WhatsApp at 8979670705.",
+      q: "What is the difference between laparoscopy and hysteroscopy?",
+      a: "Laparoscopy views the pelvis from outside, hysteroscopy views inside the uterus.",
     },
     {
-      q: "Where is the clinic located?",
-      a: "It is located at A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh, 244001.",
-    },
-    {
-      q: "Is recovery faster after laparoscopic hysterectomy?",
-      a: "Yes, recovery is much faster than traditional surgery due to the minimally invasive technique.",
-    },
-    {
-      q: "Can I get a second opinion before surgery?",
-      a: "Yes, you can consult for a second opinion before any major surgery.",
-    },
-    {
-      q: "Is laparoscopic sterilization permanent?",
-      a: "Yes, it is a safe and effective option for permanent family planning.",
-    },
-    {
-      q: "What should I carry for the first consultation?",
-      a: "It is helpful to bring previous reports, any ultrasounds you have, and a list of current medicines.",
+      q: "How do I book a consultation?",
+      a: "Call +91 90797 65578 or WhatsApp +91 89796 70705.",
     },
   ];
-
 
   return (
     <main className="bg-white">
       <Banner />
 
-
-      <section className="py-16 px-6">
-        <div className="max-w-7xl mx-auto flex flex-col lg:flex-row gap-10">
-
-
-          {/* Main Content */}
-          <div className="flex-1 order-1">
-
-
-            {/* Section 1 — Introduction */}
-            <div className="mb-12">
-              <h1 className="text-3xl font-serif mb-4 text-gray-900">
-                Laparoscopy Specialist Moradabad: Dr. Priyanka Gynaec, 3D Laparoscopic Surgery Expert
+      <section className="px-6 py-16">
+        <div className="mx-auto flex max-w-7xl flex-col gap-10 lg:flex-row">
+          <div className="order-1 flex-1">
+            <section className="mb-12">
+              <h1 className="mb-4 font-serif text-3xl text-gray-900">
+                Laparoscopy Specialist Moradabad – Accurate Diagnosis and Gentle Keyhole Care by Dr. Priyanka Pachauri
               </h1>
 
+              <h2 className="mb-4 text-xl font-semibold text-gray-900">
+                When Pain, Bleeding or Delayed Pregnancy Needs a Closer Look
+              </h2>
 
-              <p className="text-gray-700 mb-4">
-                If you are looking for an experienced and trusted laparoscopy
-                specialist in Moradabad, Dr. Priyanka Gynaec is the best choice
-                for you. From ovarian cysts to fibroids, endometriosis, and
-                hysterectomy, major gynaecological surgeries are performed here
-                using advanced 3D laparoscopic technique, resulting in less pain,
-                a smaller scar, and faster recovery.
+              <p className="mb-4 text-gray-700">
+                Some women live for years with pelvic pain, very painful periods, heavy bleeding or unexplained infertility, and are told that all reports are normal. Others are advised surgery and are not sure whether they really need it.
               </p>
 
+              <p className="mb-4 text-gray-700">
+                A laparoscopy specialist in Moradabad can help in both situations, by finding the true cause through a camera-guided view and, when required, treating it during the same procedure.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Dr. Priyanka Pachauri is an Obstetrician and Gynaecologist with a Fellowship in Minimal Access Surgery (FMAS), a Fellowship in Laparoscopic Surgery and an Advanced Fellowship in Infertility.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Her focus is women’s (gynaecological) laparoscopy, for conditions of the uterus, ovaries, tubes and pelvis.
+              </p>
 
               <p className="text-gray-700">
-                This article explains why Dr. Priyanka Gynaec should be your
-                first choice for laparoscopy in Moradabad, which surgeries are
-                available, what technology is used, and how to reach the clinic.
+                Our philosophy is Her Health First: no surgery is advised without a clear reason, and you are always given the time to understand your options.
               </p>
-            </div>
+            </section>
 
-
-            {/* Section 2 — Why Choose */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Why Choose Dr. Priyanka Gynaec as Your Laparoscopy Specialist Moradabad?
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Who Is a Laparoscopy Specialist, and Why Does Experience Matter?
               </h2>
 
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Gold medal credentials and international fellowship-qualified gynaec surgeon</li>
-                <li>3D laparoscopic surgery system available, which is rare at most clinics in Moradabad</li>
-                <li>Minimally invasive technique for less pain, smaller scar, and faster recovery</li>
-                <li>Fertility-preserving approach, treating and preserving organs wherever possible</li>
-                <li>Proven experience in handling high-risk and complex cases</li>
-                <li>Same doctor and team manage the entire treatment journey</li>
-                <li>Female-friendly, comfortable, and private consultation environment</li>
-                <li>24 by 7 availability for emergency surgery</li>
-                <li>Patients refer their own family and friends, showing a strong track record of trust</li>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>A laparoscopy specialist is a surgeon trained specifically to operate through small incisions with a camera and long instruments, rather than through a large cut.</li>
+                <li>The technique demands hand-eye coordination, a deep knowledge of pelvic anatomy and the judgement to know when to switch to open surgery for safety.</li>
+                <li>Experience matters because pelvic organs lie close to the bladder, bowel, ureters and large blood vessels, and delicate work needs a steady, prepared team.</li>
+                <li>A gynaecologist with laparoscopy training understands not only the operation but also your hormones, periods, fertility plans and long-term health.</li>
+                <li>You should feel free to ask any surgeon about their training, the number of similar procedures they perform and what happens if a problem arises.</li>
               </ul>
-            </div>
+            </section>
 
-
-            {/* Section 3 — About Doctor */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                About Dr. Priyanka Gynaec: Laparoscopy Specialist
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                About Dr. Priyanka Pachauri
               </h2>
 
-
-              <p className="text-gray-700 mb-4">
-                Dr. Priyanka Pachauri is a well-known gynaec and laparoscopic
-                surgeon in Moradabad, whose philosophy is Her Health First.
-                Before every surgery, the patient&apos;s condition is explained
-                clearly, options are discussed, and only then is treatment
-                carried out using minimally invasive technique.
-              </p>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Specialization in gynaecology and laparoscopic surgery</li>
-                <li>Safe surgical treatment of complex cases like endometriosis, large fibroids, and ovarian cysts</li>
-                <li>Fertility-preserving surgical approach, especially for younger patients</li>
-                <li>Both diagnostic and therapeutic laparoscopy and hysteroscopy procedures</li>
-                <li>Pregnancy and paediatric care also available at the same centre</li>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Education: MBBS from Gajra Raja Medical College, Gwalior, and MS in Obstetrics & Gynaecology from Sardar Patel Medical College, Bikaner.</li>
+                <li>Experience: More than 14 years of clinical practice across obstetrics, gynaecology, infertility and minimal access surgery.</li>
+                <li>Current roles: Co-Founder and Consultant at Shree Advanced Urogynae Clinic, Moradabad, and Consultant Gynaecologist at Ujala Cygnus BrightStar Hospital, New Moradabad.</li>
+                <li>Technology: 3D laparoscopic systems for magnified, depth-accurate vision during surgery.</li>
+                <li>Manner: Patients describe clear, patient explanations and a calm, respectful approach, even when the diagnosis is worrying.</li>
               </ul>
-            </div>
+            </section>
 
-
-            {/* Section 4 — Procedures */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-6 text-gray-900">
-                Laparoscopy Specialist Moradabad: Surgeries and Procedures Available
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Symptoms That May Need a Laparoscopy Evaluation
               </h2>
 
-
-              <p className="text-gray-700 mb-6">
-                Below are the major laparoscopic and hysteroscopic procedures
-                performed at Dr. Priyanka Gynaec, Moradabad:
-              </p>
-
-
-              <div className="space-y-6">
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    1. Laparoscopic Cystectomy
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Precise removal of ovarian cysts</li>
-                    <li>Fertility-preserving treatment approach</li>
-                    <li>Minimally invasive keyhole technique</li>
-                    <li>Day-care procedure with quick discharge possible</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    2. Laparoscopic Myomectomy
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Uterus-preserving treatment for uterine fibroids</li>
-                    <li>Accurate removal using 3D laparoscopic precision</li>
-                    <li>Preserves chances of future pregnancy</li>
-                    <li>Less blood loss and shorter recovery time</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    3. Laparoscopic Hysterectomy
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Advanced minimally invasive hysterectomy</li>
-                    <li>No need for a large cut, resulting in less pain</li>
-                    <li>Fast recovery and quicker return to normal routine</li>
-                    <li>Recommended only when medically necessary</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    4. Sacrocolpopexy (Prolapse Repair)
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Keyhole repair for uterine and vaginal vault prolapse</li>
-                    <li>Advanced technique for long-term relief</li>
-                    <li>Restores pelvic floor support</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    5. Laparoscopic Sterilization
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Safe and permanent tubal ligation</li>
-                    <li>Day-care procedure with same-day discharge</li>
-                    <li>Minimal downtime</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    6. Diagnostic Hysteroscopy
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Gentle endoscopic evaluation of the uterine cavity</li>
-                    <li>Identifies the root cause of issues like abnormal bleeding</li>
-                    <li>Internal examination without any large cut</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    7. Hysteroscopic Polypectomy
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Removal of uterine polyps without any cuts</li>
-                    <li>Precision along with safety</li>
-                    <li>Minimal impact on fertility</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    8. Endometriosis Surgery
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Advanced 3D laparoscopic treatment for pelvic pain and endometriosis</li>
-                    <li>Long-term relief through complete excision</li>
-                    <li>Fertility-preserving surgical planning</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    9. Fertility-Related Laparoscopy
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Laparoscopic correction of blocked tubes or adhesions</li>
-                    <li>Treating surgical causes of infertility</li>
-                    <li>Performed before or after IVF when needed</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-
-            {/* Section 5 — Technology */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Technology Used by the Laparoscopy Specialist Moradabad
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>High-Definition 3D laparoscopic surgery system</li>
-                <li>Voluson E22 BT2024, a 3D and 4D ultrasound machine for accurate pre-surgery diagnosis</li>
-                <li>Modern anaesthesia and monitoring equipment</li>
-                <li>Sterile, well-equipped operation theatre</li>
-                <li>Advanced diagnostic tools that allow precise surgical planning before the procedure</li>
+              <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
+                <li>Chronic pelvic pain: Pain in the lower abdomen lasting more than a few months, especially if tests are normal.</li>
+                <li>Severe period pain: Pain that disturbs daily life and does not improve with usual medicines may suggest endometriosis or adenomyosis.</li>
+                <li>Pain during intercourse: Can be linked to endometriosis, adhesions or pelvic conditions.</li>
+                <li>Heavy or prolonged bleeding: May be related to fibroids, adenomyosis or other uterine problems.</li>
+                <li>Difficulty conceiving: When basic tests are normal or suggest tubal or pelvic disease.</li>
+                <li>Ovarian cysts or masses on ultrasound: Especially those that are large, persistent, painful or complex.</li>
+                <li>Pelvic heaviness or bulge: May signal uterine or vaginal vault prolapse.</li>
               </ul>
-
 
               <p className="text-gray-700">
-                This combination allows even complex and high-risk laparoscopic
-                cases to be handled safely, which is rarely possible elsewhere
-                in Moradabad.
+                Many of these symptoms have other, simpler causes, so evaluation begins with history, examination and ultrasound before any decision about surgery.
               </p>
-            </div>
+            </section>
 
-
-            {/* Section 6 — Benefits */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Benefits of 3D Laparoscopy: Why It Is Better Than Traditional Surgery
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Diagnostic Laparoscopy: Seeing the Problem Directly
               </h2>
 
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Smaller cuts mean minimal scarring</li>
-                <li>Less pain and reduced need for painkillers</li>
-                <li>Shorter hospital stay, so the patient can go home sooner</li>
-                <li>Lower risk of infection</li>
-                <li>Faster recovery and quicker return to daily routine</li>
-                <li>3D visualization gives the surgeon a precise and accurate view</li>
-                <li>Organ preservation is easier in fertility-sensitive surgeries</li>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>What it is: A short procedure in which a thin camera is passed through a small cut near the navel to examine the pelvic organs directly.</li>
+                <li>Why it is done: Some conditions, such as early endometriosis or adhesions, may not appear on scans, and a direct view can confirm or rule them out.</li>
+                <li>See and treat: If a treatable problem is found, it can often be corrected during the same anaesthesia, as discussed and consented to in advance.</li>
+                <li>Fertility benefits: It can check the tubes, uterus and ovaries when other tests leave questions.</li>
+                <li>Not for everyone: Many women are diagnosed without it, using examination, scans and hysteroscopy, so it is recommended only when it will change your treatment.</li>
               </ul>
-            </div>
+            </section>
 
-
-            {/* Section 7 — Comparison */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Laparoscopy Specialist Moradabad vs Traditional Open Surgery
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Operative Laparoscopy: What Can Be Treated
               </h2>
 
-
-              <div className="space-y-6">
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Cut Size
-                  </h3>
-                  <p className="text-gray-700">
-                    Open surgery involves a large cut, while laparoscopy uses
-                    only 3 to 4 small keyhole incisions.
-                  </p>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Hospital Stay
-                  </h3>
-                  <p className="text-gray-700">
-                    Open surgery may need 5 to 7 days, while laparoscopy usually
-                    needs 1 to 2 days or same-day discharge.
-                  </p>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Pain Level and Blood Loss
-                  </h3>
-                  <p className="text-gray-700">
-                    Laparoscopy causes significantly less pain and lower blood
-                    loss, so fewer painkillers may be needed.
-                  </p>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Return to Routine
-                  </h3>
-                  <p className="text-gray-700">
-                    Open surgery can take 4 to 6 weeks for recovery, while
-                    laparoscopy often allows routine to resume within 1 to 2
-                    weeks.
-                  </p>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Infection Risk and Cosmetic Result
-                  </h3>
-                  <p className="text-gray-700">
-                    Smaller cuts mean lower infection risk and scarring that is
-                    much smaller and less visible.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-
-            {/* Section 8 — Who Should Consult */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Who Should Consult the Laparoscopy Specialist Moradabad
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Anyone diagnosed with an ovarian cyst, fibroid, or endometriosis</li>
-                <li>Patients experiencing abnormal or heavy bleeding</li>
-                <li>Those with chronic pelvic pain complaints</li>
-                <li>Anyone seeking surgical evaluation for infertility</li>
-                <li>Patients with prolapse, including uterus or vaginal wall slipping</li>
-                <li>Anyone considering a permanent sterilization option</li>
-                <li>Patients who want a second opinion before surgery</li>
-                <li>Anyone who prefers minimally invasive, low-scar surgery</li>
+              <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
+                <li>Ovarian cysts: Removal of the cyst while preserving healthy ovarian tissue.</li>
+                <li>Fibroids: Removal of fibroids with the uterus preserved, or hysterectomy when appropriate.</li>
+                <li>Endometriosis and adhesions: Excision of deposits, chocolate cysts and scar bands to relieve pain and help fertility.</li>
+                <li>Uterine or vaginal vault prolapse: Repair by laparoscopic sacrocolpopexy or sacrohysteropexy in suitable women.</li>
+                <li>Benign uterine disease: Laparoscopic hysterectomy for selected conditions after alternatives are discussed.</li>
+                <li>Family planning: Laparoscopic sterilization as a permanent option, after careful counselling.</li>
               </ul>
-            </div>
 
+              <p className="text-gray-700">
+                Your doctor will tell you whether laparoscopy is suitable or whether a different approach is safer for you.
+              </p>
+            </section>
 
-            {/* Section 9 — Process */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                How the Treatment Process Works at the Laparoscopy Specialist Moradabad
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Laparoscopy and Hysteroscopy: Working Together
               </h2>
 
-
-              <div className="space-y-5">
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Step 1: Consultation
-                  </h3>
-                  <p className="text-gray-700">
-                    The patient&apos;s history and symptoms are listened to in detail.
-                  </p>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Step 2: Diagnosis
-                  </h3>
-                  <p className="text-gray-700">
-                    Ultrasound and necessary tests confirm the exact condition.
-                  </p>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Step 3: Surgical Planning
-                  </h3>
-                  <p className="text-gray-700">
-                    A personalized surgical plan is created for every case.
-                  </p>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Step 4: Laparoscopic Surgery
-                  </h3>
-                  <p className="text-gray-700">
-                    A precise, minimally invasive procedure is performed using
-                    3D technique.
-                  </p>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Step 5: Recovery and Follow-Up
-                  </h3>
-                  <p className="text-gray-700">
-                    Regular follow-up ensures fast and safe recovery.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-
-            {/* Section 10 — Pre Surgery */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Laparoscopy Specialist Moradabad: Pre-Surgery Preparation Guide
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Complete all blood tests and ultrasounds recommended by the doctor on time</li>
-                <li>Strictly follow fasting instructions before surgery</li>
-                <li>Clearly inform the doctor about current medicines and any allergies</li>
-                <li>Carry comfortable, loose clothing at the time of hospital admission</li>
-                <li>It is recommended to have a family member or attendant with you</li>
-                <li>Clear all doubts related to the surgery during the consultation itself</li>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Laparoscopy looks at the outside of the uterus, the ovaries, tubes and pelvis through the abdomen.</li>
+                <li>Hysteroscopy looks inside the uterine cavity through the vagina, with no abdominal cuts.</li>
+                <li>For infertility or abnormal bleeding, doing both can give a complete picture of the uterus and pelvis.</li>
+                <li>Hysteroscopic polypectomy can remove polyps, often as day care, and tissue is sent for testing.</li>
+                <li>A single specialist trained in both can coordinate diagnosis and treatment smoothly.</li>
               </ul>
-            </div>
+            </section>
 
-
-            {/* Section 11 — Recovery */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Laparoscopy Specialist Moradabad: Post-Surgery Recovery Tips
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                How to Prepare for Laparoscopy
               </h2>
 
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Strictly follow the follow-up schedule given by the doctor</li>
-                <li>Avoid heavy lifting and strenuous activity for a few weeks</li>
-                <li>Take prescribed medicines on time and do not stop any medicine on your own</li>
-                <li>Carefully follow wound-care instructions to avoid infection</li>
-                <li>Contact the clinic immediately if there is excessive pain, fever, or unusual bleeding</li>
-                <li>A healthy diet and adequate rest speed up recovery</li>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Medical check: Blood tests, ultrasound and a pre-anaesthesia check-up to ensure you are fit for surgery.</li>
+                <li>Medicines: Tell us about every tablet, supplement, blood thinner, diabetes medicine or herbal product you take. We will advise which to continue or stop.</li>
+                <li>Fasting: You will be told exactly when to stop eating and drinking before surgery.</li>
+                <li>Consent and counselling: You should understand the reason for surgery, alternatives, expected benefits and risks before you sign.</li>
+                <li>Practical planning: Arrange a family member to accompany you, comfortable clothes and help at home after discharge.</li>
+                <li>Questions: Write down anything you are unsure about, and ask until you feel comfortable.</li>
               </ul>
-            </div>
+            </section>
 
-
-            {/* Section 12 — Conditions */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Common Conditions Treated by the Laparoscopy Specialist Moradabad
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                What Happens on the Day of Surgery
               </h2>
 
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Ovarian cysts, simple or complex</li>
-                <li>Uterine fibroids, single or multiple</li>
-                <li>Endometriosis and chronic pelvic pain</li>
-                <li>Uterine or vaginal prolapse</li>
-                <li>Blocked fallopian tubes in infertility cases</li>
-                <li>Abnormal uterine bleeding identified through hysteroscopy</li>
-                <li>Uterine polyps</li>
-                <li>Cases requiring permanent sterilization</li>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>You are welcomed, checked by the anaesthesia and surgical team and prepared calmly.</li>
+                <li>The procedure is done under general anaesthesia, so you are asleep and do not feel pain.</li>
+                <li>A few small cuts are made, the abdomen is gently inflated with gas and the surgery is performed with a 3D camera and fine instruments.</li>
+                <li>Tissue that is removed is sent for histopathology when needed.</li>
+                <li>After surgery you are observed in recovery, given pain relief and helped to sit and walk when safe.</li>
+                <li>Your family is updated after the procedure with a clear explanation.</li>
               </ul>
-            </div>
+            </section>
 
-
-            {/* Section 13 — Difference */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Laparoscopy Specialist Moradabad: What Makes This Clinic Different
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Safety: How We Reduce Risk
               </h2>
 
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Most clinics only have a basic 2D laparoscopy setup, while an advanced 3D system is available here</li>
-                <li>A high-end Voluson E22 3D and 4D ultrasound machine is used for pre-surgery diagnosis</li>
-                <li>The surgeon stays involved from consultation through surgery and follow-up</li>
-                <li>A fertility-preserving approach is prioritized, rather than simply removing the organ</li>
-                <li>Timely response is available even for emergency laparoscopic cases</li>
+              <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
+                <li>Careful selection of patients and honest discussion of alternatives.</li>
+                <li>Thorough pre-surgery evaluation to identify hidden risks.</li>
+                <li>A trained surgical and anaesthesia team and proper sterile technique.</li>
+                <li>Clear consent that includes the possibility of converting to open surgery if safety requires it.</li>
+                <li>Monitoring after surgery, with clear instructions and follow-up.</li>
               </ul>
-            </div>
 
+              <p className="text-gray-700">
+                No operation is free of risk. Possible complications include bleeding, infection, injury to nearby organs and anaesthesia-related problems, and we discuss how likely they are in your case.
+              </p>
+            </section>
 
-            {/* Section 14 — Trust */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Why Trust Dr. Priyanka Gynaec for Laparoscopy
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Recovery After Laparoscopy
               </h2>
 
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Expertise with Heart: International fellowship and gold medal credentials</li>
-                <li>Continuity of Care: The same doctor from consultation through recovery</li>
-                <li>Proven Outcomes: A strong track record of fertility-preserving surgeries and pain-free recovery</li>
-                <li>Earned Trust: Patients refer their own family members</li>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>First days: Mild pain, bloating and shoulder discomfort from the gas are common and usually settle quickly with medicines and walking.</li>
+                <li>Activity: Gentle walking is encouraged early. Heavy lifting, intense exercise and driving should wait until your doctor permits.</li>
+                <li>Wound care: Keep the small cuts clean and dry and follow your discharge instructions.</li>
+                <li>Diet: Start with light meals and fluids, and maintain good nutrition to support healing.</li>
+                <li>Return to work: Depends on your surgery, your job and how you feel, and your doctor will give you a personal plan.</li>
+                <li>Follow-up: A review visit to check your wounds, discuss the tissue report and plan further treatment if needed.</li>
               </ul>
-            </div>
+            </section>
 
-
-            {/* Section 15 — Final Thoughts */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Laparoscopy Specialist Moradabad: Final Thoughts
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Warning Signs After Surgery
               </h2>
 
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Choosing the right laparoscopy specialist means looking at technology, experience, and trust together</li>
-                <li>Dr. Priyanka Gynaec Moradabad meets all three of these criteria</li>
-                <li>An advanced 3D laparoscopic system, a fertility-preserving approach, and personal follow-up make this one of Moradabad&apos;s top choices</li>
-                <li>If you or a family member need laparoscopic surgery, taking timely consultation is always better</li>
-                <li>Delaying treatment can complicate the condition, so getting an expert opinion early is recommended</li>
+              <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
+                <li>Fever, chills or a wound that becomes red, swollen or starts to discharge.</li>
+                <li>Severe or worsening abdominal pain.</li>
+                <li>Heavy vaginal bleeding or passing large clots.</li>
+                <li>Persistent vomiting, or inability to pass urine or stool.</li>
+                <li>Shortness of breath, chest pain or swelling and pain in one leg.</li>
               </ul>
-            </div>
 
+              <p className="text-gray-700">
+                Contact us immediately or go to the nearest emergency facility.
+              </p>
+            </section>
 
-            {/* Section 16 — Search Questions */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Frequently Searched Questions Before Choosing a Laparoscopy Specialist
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Laparoscopy and Future Pregnancy
               </h2>
 
-
-              <ul className="text-gray-700 space-y-3 list-disc pl-5">
-                <li>How experienced is the surgeon? Always check credentials, fellowships, and years of hands-on laparoscopic practice.</li>
-                <li>What equipment does the clinic use? 3D systems and modern ultrasound machines make a real difference in accuracy.</li>
-                <li>Is fertility preservation considered? Ask specifically if the surgery will preserve reproductive organs when possible.</li>
-                <li>What is the average recovery time? Compare it with traditional surgery recovery to understand the real benefit.</li>
-                <li>Are follow-ups included? Continuity of care after surgery is just as important as the procedure itself.</li>
-                <li>What do previous patients say? Genuine patient reviews and referrals often reveal more than marketing claims.</li>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Laparoscopy is often used to treat the causes of infertility, and many women plan pregnancy after recovery.</li>
+                <li>After fibroid removal or cyst surgery, your doctor will advise on when to try for a baby and how to monitor the pregnancy.</li>
+                <li>After hysterectomy or sterilization, pregnancy is not possible, which is why counselling before the procedure is so important.</li>
+                <li>If you are planning IVF, we coordinate the surgical and fertility plans.</li>
               </ul>
-            </div>
+            </section>
 
-
-            {/* Section 17 — Patient Care */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Laparoscopy Specialist Moradabad: Committed to Patient-Centered Care
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Myths and Facts About Laparoscopy
               </h2>
 
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Every treatment decision is made after discussing options openly with the patient</li>
-                <li>Consent is taken only after the patient fully understands the risks and benefits</li>
-                <li>Emotional support is given equal importance alongside medical treatment</li>
-                <li>Privacy and dignity are maintained throughout consultation and treatment</li>
-                <li>Affordable and transparent treatment plans are shared before the procedure begins</li>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Myth: Laparoscopy means no recovery time. Fact: Recovery is usually quicker, but it is still surgery and needs rest.</li>
+                <li>Myth: Every problem can be fixed by keyhole surgery. Fact: Some conditions need open surgery or medical treatment instead.</li>
+                <li>Myth: A small cut means a minor operation. Fact: Complex procedures can be done through small cuts and need real expertise.</li>
+                <li>Myth: Surgery is always the answer to pain. Fact: Many women improve with medicines or lifestyle changes, and surgery is advised only when needed.</li>
               </ul>
-            </div>
+            </section>
 
-
-            {/* Section 18 — Wider Region */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Laparoscopy Specialist Moradabad: Serving the Wider Region
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Second Opinion and Transparent Advice
               </h2>
 
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Patients travel from nearby towns and villages around Moradabad for advanced laparoscopic care</li>
-                <li>Accessible location near Old Roadways makes it convenient for out-of-town patients</li>
-                <li>Same-day consultation slots are available for urgent cases</li>
-                <li>Coordination support is provided for patients travelling from a distance</li>
-                <li>Reports and prescriptions can be shared digitally for easier follow-up</li>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>If you were advised hysterectomy, cyst removal or another surgery elsewhere and feel unsure, you are welcome to come for a second opinion.</li>
+                <li>Please bring your scans, reports and prescriptions so that we can review them carefully.</li>
+                <li>You will be told plainly whether surgery is needed, when it can wait and what alternatives exist.</li>
+                <li>We also explain the expected charges so that you can plan calmly.</li>
               </ul>
-            </div>
+            </section>
 
-
-            {/* Section 19 — CTA */}
-            <div className="mb-12 bg-[#F8F4EA] text-black rounded-2xl p-8">
-              <h2 className="text-3xl font-serif mb-4">
-                Address, Contact and WhatsApp
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Book Your Consultation Today
               </h2>
 
-
-              <p className="text-black mb-6">
-                Message directly on WhatsApp for appointment booking, directions,
-                or any query related to laparoscopic surgery in Moradabad.
+              <p className="mb-4 text-gray-700">
+                Get a clear diagnosis and honest advice from a specialist who will explain every step of your care.
               </p>
 
+              <p className="mb-4 text-gray-700">Phone: +91 90797 65578</p>
+              <p className="mb-4 text-gray-700">WhatsApp: +91 89796 70705</p>
+              <p className="mb-4 text-gray-700">Email: drpriyankagynaec@gmail.com</p>
+              <p className="text-gray-700">
+                Address: A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001
+              </p>
+            </section>
 
-              <div className="space-y-4 mb-6">
-                <div className="flex items-start gap-3">
-                  <MapPin
-                    size={20}
-                    className="text-black mt-1 shrink-0"
-                  />
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Contact Details
+              </h2>
 
-
-                  <div>
-                    <p className="font-semibold">Address</p>
-                    <p className="text-black">
-                      A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh, 244001
-                    </p>
+              <div className="rounded-2xl bg-[#F8F4EA] p-8 text-black">
+                <div className="mb-6 space-y-4">
+                  <div className="flex items-start gap-3">
+                    <Award className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Doctor</p>
+                      <p>Dr. Priyanka Pachauri</p>
+                      <p className="text-sm text-gray-600">
+                        Consultant Obstetrician, Gynaecologist and Infertility Specialist
+                      </p>
+                    </div>
                   </div>
-                </div>
 
-
-                <div className="flex items-start gap-3">
-                  <Phone
-                    size={20}
-                    className="text-black mt-1 shrink-0"
-                  />
-
-
-                  <div>
-                    <p className="font-semibold">Appointment Call and WhatsApp</p>
-
-
-                    <div className="flex items-center gap-3 text-black">
-                      <a href="tel:9079765578" className="hover:underline">
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Phone</p>
+                      <a href="tel:+919079765578" className="hover:underline">
                         +91 90797 65578
                       </a>
+                    </div>
+                  </div>
 
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">WhatsApp</p>
+                      <a
+                        href="https://wa.me/918979670705"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:underline"
+                      >
+                        +91 89796 70705
+                      </a>
+                    </div>
+                  </div>
 
-                      <span className="text-gray-400">|</span>
+                  <div className="flex items-start gap-3">
+                    <Mail className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Email</p>
+                      <a
+                        href="mailto:drpriyankagynaec@gmail.com"
+                        className="break-all hover:underline"
+                      >
+                        drpriyankagynaec@gmail.com
+                      </a>
+                    </div>
+                  </div>
 
+                  <div className="flex items-start gap-3">
+                    <MapPin className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Clinic Address</p>
+                      <p>
+                        A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001
+                      </p>
+                    </div>
+                  </div>
 
-                      <a href="tel:8979670705" className="hover:underline">
-                        +91 8979670705 (WhatsApp)
+                  <div className="flex items-start gap-3">
+                    <Globe className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Website</p>
+                      <a
+                        href="https://www.gynaecologistmoradabad.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="break-all hover:underline"
+                      >
+                        www.gynaecologistmoradabad.com
                       </a>
                     </div>
                   </div>
                 </div>
 
+                <div className="flex flex-wrap gap-4">
+                  <Link
+                    href="/contact"
+                    className="rounded-lg bg-white px-6 py-3 font-semibold text-blue-900 transition hover:bg-blue-50"
+                  >
+                    <Phone className="mr-2 inline" size={18} />
+                    Contact Us
+                  </Link>
 
-                <div className="flex items-start gap-3">
-                  <Mail
-                    size={20}
-                    className="text-black mt-1 shrink-0"
-                  />
-
-
-                  <div>
-                    <p className="font-semibold">Email</p>
-
-
-                    <a
-                      href="mailto:drpriyankagynaec@gmail.com"
-                      className="hover:underline"
-                    >
-                      drpriyankagynaec@gmail.com
-                    </a>
-                  </div>
+                  <Link
+                    href="/services"
+                    className="rounded-lg border-2 border-white px-6 py-3 font-semibold transition hover:bg-[#e181b5]"
+                  >
+                    Explore Services
+                  </Link>
                 </div>
               </div>
+            </section>
 
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Book Your Consultation
+              </h2>
 
-              <div className="flex gap-4 flex-wrap">
-                <Link href="/contact">
-                  <button className="bg-white text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition">
-                    <Phone className="inline mr-2" size={18} />
-                    Contact Us
-                  </button>
-                </Link>
+              <p className="mb-4 text-gray-700">
+                Call +91 90797 65578 or send a WhatsApp message to +91 89796 70705 to request a consultation.
+              </p>
 
+              <p className="text-gray-700">
+                Visit us at A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001.
+              </p>
+            </section>
 
-                <Link href="/services">
-                  <button className="border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-[#e181b5] transition">
-                    Explore Services
-                  </button>
-                </Link>
-              </div>
-            </div>
-
-
-            {/* Section 20 — FAQs */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-6 text-gray-900">
+            <section className="mb-12">
+              <h2 className="mb-6 font-serif text-3xl text-gray-900">
                 Frequently Asked Questions
               </h2>
 
-
               <div className="space-y-5">
                 {faqs.map((faq) => (
-                  <div
+                  <article
                     key={faq.q}
-                    className="border border-gray-200 rounded-lg p-5"
+                    className="rounded-lg border border-gray-200 p-5"
                   >
-                    <h3 className="font-semibold text-gray-900 mb-2">
+                    <h3 className="mb-2 font-semibold text-gray-900">
                       {faq.q}
                     </h3>
-
-
-                    <p className="text-gray-700">
-                      {faq.a}
-                    </p>
-                  </div>
+                    <p className="text-gray-700">{faq.a}</p>
+                  </article>
                 ))}
               </div>
-            </div>
+            </section>
           </div>
 
-
-          {/* Sidebar */}
-          <div className="w-full lg:w-[380px] xl:w-[420px] order-2">
-            <div className="lg:sticky lg:top-28 space-y-6">
+          <aside className="order-2 w-full lg:w-[380px] xl:w-[420px]">
+            <div className="space-y-6 lg:sticky lg:top-28">
               <LandingEnquiryForm />
             </div>
-          </div>
+          </aside>
         </div>
       </section>
     </main>

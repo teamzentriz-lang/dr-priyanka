@@ -1,655 +1,467 @@
+// components/LaparoscopicSurgeonInMoradabad.js
 
 import Link from "next/link";
-import {
-  Phone,
-  MapPin,
-  Mail,
-} from "lucide-react";
+import { Award, Globe, Mail, MapPin, Phone } from "lucide-react";
 import LandingEnquiryForm from "@/components/LandingEnquiryForm";
 import Banner from "./Banner";
 
-
-export default function NormalDeliveryHospitalMoradabad() {
+export default function LaparoscopicSurgeonInMoradabad() {
   const faqs = [
     {
-      q: "How do I choose a normal delivery hospital in Moradabad?",
-      a: "Check the doctor's approach to normal delivery, the labor room infrastructure, and emergency readiness before deciding.",
+      q: "What is laparoscopic surgery?",
+      a: "Surgery through small cuts using a camera and fine instruments.",
     },
     {
-      q: "How can I improve my chances of a normal delivery?",
-      a: "Regular checkups, an active lifestyle, a balanced diet, and prenatal yoga can improve the chances.",
+      q: "Which surgeries do you perform?",
+      a: "Cystectomy, myomectomy, hysterectomy, endometriosis excision, prolapse repair and sterilization.",
     },
     {
-      q: "Is normal delivery painful?",
-      a: "Some discomfort is natural, but pain management options and proper preparation make the experience manageable.",
+      q: "Is laparoscopic surgery painful?",
+      a: "Usually less painful than open surgery, with medicines for comfort.",
     },
     {
-      q: "When does a C-section become necessary?",
-      a: "When the baby is in a breech position, labor is not progressing, or there is a risk to the mother's or baby's health.",
+      q: "How soon can I resume work?",
+      a: "It depends on the surgery, and your doctor will advise you.",
     },
     {
-      q: "Is normal delivery possible after a previous C-section?",
-      a: "VBAC is possible in many cases. Discuss your specific situation with your doctor.",
+      q: "Can fibroids be removed without removing the uterus?",
+      a: "Yes, in many cases through laparoscopic myomectomy.",
     },
     {
-      q: "How long are follow-up visits needed after delivery?",
-      a: "Regular postnatal checkups are usually recommended for up to 6 weeks after delivery.",
+      q: "Will surgery affect my fertility?",
+      a: "Fertility-preserving techniques are used, and risks are discussed beforehand.",
     },
     {
-      q: "How can I book an appointment?",
-      a: "You can book via call or WhatsApp. The WhatsApp number is 8979670705.",
+      q: "Do you do gallbladder or hernia surgery?",
+      a: "No. Our work is gynaecological laparoscopic surgery.",
     },
     {
-      q: "Can a family member stay with me during labor?",
-      a: "Depending on hospital policy, many centres do allow this. It is best to confirm in advance.",
-    },
-    {
-      q: "What is the best way to prepare for a normal delivery in the third trimester?",
-      a: "Keep your birth plan, hospital bag, and understanding of labor signs ready by the third trimester.",
-    },
-    {
-      q: "Is normal delivery possible in every pregnancy?",
-      a: "No, it depends on the mother's and baby's health condition. The doctor evaluates this on a case-by-case basis.",
+      q: "How do I book a consultation?",
+      a: "Call +91 90797 65578 or WhatsApp +91 89796 70705.",
     },
   ];
-
 
   return (
     <main className="bg-white">
       <Banner />
 
-
-      <section className="py-16 px-6">
-        <div className="max-w-7xl mx-auto flex flex-col lg:flex-row gap-10">
-
-
-          {/* Main Content */}
-          <div className="flex-1 order-1">
-
-
-            {/* Section 1 — Introduction */}
-            <div className="mb-12">
-              <h1 className="text-3xl font-serif mb-4 text-gray-900">
-                Normal Delivery Hospital Moradabad: The Right Choice for a Safe, Natural Birth
+      <section className="px-6 py-16">
+        <div className="mx-auto flex max-w-7xl flex-col gap-10 lg:flex-row">
+          <div className="order-1 flex-1">
+            <section className="mb-12">
+              <h1 className="mb-4 font-serif text-3xl text-gray-900">
+                Laparoscopic Surgeon in Moradabad – Precise, Minimally Invasive Gynaecological Surgery by Dr. Priyanka Pachauri
               </h1>
 
+              <h2 className="mb-4 text-xl font-semibold text-gray-900">
+                Advanced Keyhole Surgery for Women, Done with Skill and Care
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Hearing the word “surgery” is never easy. Many women delay treatment for fibroids, cysts, heavy bleeding or pain because they fear a large cut, a long hospital stay and a difficult recovery.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Laparoscopic (keyhole) surgery changes that experience for many women. Instead of one large incision, the surgeon works through a few small cuts using a camera and fine instruments.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                If you are looking for a laparoscopic surgeon in Moradabad for a gynaecological problem, Dr. Priyanka Pachauri offers advanced 3D laparoscopic surgery with a strong focus on safety, explanation and recovery.
+              </p>
+
+              <p className="mb-4 text-gray-700">
+                Her work is in gynaecological laparoscopy: uterus, ovaries, tubes and pelvic conditions. She does not claim to perform general surgery procedures such as gallbladder or hernia surgery.
+              </p>
 
               <p className="text-gray-700">
-                Every expecting mother hopes for a safe and smooth normal
-                delivery. But without the right guidance and the right hospital,
-                that hope can quickly turn into stress. That is why finding the
-                right normal delivery hospital in Moradabad calls for a few
-                important factors to be kept in mind. The points below will help
-                make this decision easier and better informed.
+                Our philosophy is Her Health First: surgery is advised only when it is truly needed, and every option is explained before you decide.
               </p>
-            </div>
+            </section>
 
-
-            {/* Section 2 — Why Normal Delivery */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Why Normal Delivery Is Often Preferred
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Meet Your Laparoscopic Surgeon
               </h2>
 
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Faster recovery compared to a C-section</li>
-                <li>Shorter hospital stay</li>
-                <li>No surgery or anesthesia related risks</li>
-                <li>Helps build the baby's natural immunity</li>
-                <li>Mother can begin breastfeeding sooner</li>
-                <li>Generally considered safer for future pregnancies too</li>
-                <li>Lower risk of infection</li>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Education: MBBS from Gajra Raja Medical College, Gwalior, and MS in Obstetrics & Gynaecology from Sardar Patel Medical College, Bikaner.</li>
+                <li>Surgical fellowships: Fellowship in Minimal Access Surgery (FMAS) and Fellowship in Laparoscopic Surgery, plus an Advanced Fellowship in Infertility.</li>
+                <li>Experience: Over 14 years of clinical practice, with skills in both obstetrics and advanced gynaecological surgery.</li>
+                <li>Practice: Co-Founder and Consultant at Shree Advanced Urogynae Clinic, Moradabad, and Consultant Gynaecologist at Ujala Cygnus BrightStar Hospital, New Moradabad.</li>
+                <li>Why it matters: A surgeon who is also a full gynaecologist understands your symptoms, hormones, fertility goals and long-term health, not just the operation.</li>
+                <li>Patient-first manner: Calm, clear communication and respect for your questions, fears and preferences.</li>
               </ul>
-            </div>
+            </section>
 
-
-            {/* Section 3 — Choosing Hospital */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-6 text-gray-900">
-                What to Look for While Choosing a Normal Delivery Hospital
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                What Is Laparoscopic Surgery?
               </h2>
 
-
-              <div className="space-y-6">
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    1. The Doctor's Approach
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>The doctor should genuinely prioritize normal delivery, treating a C-section as a last resort</li>
-                    <li>Patience and proper monitoring throughout labor</li>
-                    <li>Every case evaluated individually</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    2. Labor Room Infrastructure
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Modern labor-delivery-recovery setup</li>
-                    <li>Continuous fetal monitoring equipment</li>
-                    <li>Pain management options such as epidurals, if needed</li>
-                    <li>Emergency operation theatre backup in case of sudden complications</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    3. Doctor's Availability
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>The doctor should be personally available during labor</li>
-                    <li>A 24 by 7 team, not just fixed working hours</li>
-                    <li>Immediate response in emergency situations</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    4. Antenatal Preparation
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Regular checkups that improve the chances of a normal delivery</li>
-                    <li>Guidance on prenatal exercises and yoga</li>
-                    <li>Diet and weight-management advice</li>
-                    <li>Birth preparation classes, where available</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    5. Post-Delivery Support
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Immediate skin-to-skin contact facility</li>
-                    <li>Breastfeeding guidance right after delivery</li>
-                    <li>Postnatal monitoring for both mother and baby</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-
-            {/* Section 4 — Improve Chances */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                How to Improve Your Chances of a Normal Delivery
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Stay active during pregnancy with light walking and prenatal yoga</li>
-                <li>Never skip regular checkups with your doctor</li>
-                <li>Follow a balanced diet to avoid excessive weight gain</li>
-                <li>Learn to recognize the signs of labor and reach the hospital on time</li>
-                <li>Practice breathing techniques and relaxation exercises</li>
-                <li>Discuss your birth preferences with your doctor well in advance</li>
-                <li>Reduce stress and maintain a positive mindset</li>
+              <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
+                <li>A small cut is made near the navel, and the abdomen is gently filled with gas to create working space.</li>
+                <li>A thin camera (laparoscope) sends a magnified view to a monitor, so the surgeon can see the pelvic organs clearly.</li>
+                <li>Two or three more tiny cuts allow fine instruments to be used for cutting, removing or repairing tissue.</li>
+                <li>3D laparoscopy adds depth perception, which helps with precise movements and delicate suturing.</li>
+                <li>At the end, the gas is released and the small cuts are closed.</li>
               </ul>
-            </div>
-
-
-            {/* Section 5 — Normal vs C-Section */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Normal Delivery vs C-Section: When Each One Is Needed
-              </h2>
-
-
-              <div className="space-y-6">
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Normal Delivery Is Generally Preferred When:
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>The baby's position is correct (head-down)</li>
-                    <li>Both mother and baby are in a stable condition</li>
-                    <li>Labor is progressing naturally</li>
-                    <li>There are no major complications</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    A C-Section Becomes Necessary When:
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>The baby is in a breech position</li>
-                    <li>There is a complication like placenta previa</li>
-                    <li>The baby's size is too large for labor</li>
-                    <li>There is a sudden risk to the mother's or baby's health</li>
-                    <li>Labor is not progressing, or there are signs of fetal distress</li>
-                  </ul>
-                </div>
-              </div>
-
-
-              <p className="text-gray-700 mt-4">
-                A good hospital always attempts normal delivery first,
-                recommending a C-section only when there is a genuine medical
-                need.
-              </p>
-            </div>
-
-
-            {/* Section 6 — Trimester Prep */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-6 text-gray-900">
-                Trimester-Wise Preparation for a Normal Delivery
-              </h2>
-
-
-              <div className="space-y-6">
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    First Trimester
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Baseline health check and risk assessment</li>
-                    <li>Starting folic acid and necessary supplements</li>
-                    <li>Lifestyle and diet guidance</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Second Trimester
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Anomaly scan to check the baby's growth</li>
-                    <li>Starting physical activity and prenatal yoga</li>
-                    <li>Glucose test and nutrition monitoring</li>
-                  </ul>
-                </div>
-
-
-                <div>
-                  <h3 className="font-semibold text-gray-900 mb-2">
-                    Third Trimester
-                  </h3>
-                  <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Regular checks on the baby's position</li>
-                    <li>Understanding the signs of labor</li>
-                    <li>Preparing your birth plan and hospital bag</li>
-                    <li>Finalizing your delivery approach with the doctor</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-
-            {/* Section 7 — Dr Priyanka */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Dr. Priyanka Gynaec: A Trusted Center for Normal Delivery in Moradabad
-              </h2>
-
-
-              <p className="text-gray-700 mb-4">
-                When it comes to normal delivery in Moradabad, Dr. Priyanka
-                Gynaec is a name that comes up often. Led by Dr. Priyanka
-                Pachauri, this centre prioritizes natural delivery while
-                providing a safe and supportive birthing experience. A review of
-                the official website, gynaecologistmoradabad.com, shows that
-                this approach is central to the centre's philosophy.
-              </p>
-
-
-              <h3 className="font-semibold text-gray-900 mb-3">
-                Services That Support Normal Delivery
-              </h3>
-
-
-              <ul className="text-gray-700 space-y-2 mb-6 list-disc pl-5">
-                <li>Pregnancy and Birthing Care: A supportive, customized delivery experience</li>
-                <li>Antenatal Services: Structured prenatal checkups that improve the chances of normal delivery</li>
-                <li>Normal Delivery: Dedicated priority for natural, vaginal delivery</li>
-                <li>Gynaecology and 3D Laparoscopy: Advanced options for reproductive health</li>
-                <li>Paediatric Care: Newborn consultation right after delivery</li>
-              </ul>
-
-
-              <h3 className="font-semibold text-gray-900 mb-3">
-                Advanced Technology That Makes Delivery Safer
-              </h3>
-
-
-              <ul className="text-gray-700 space-y-2 mb-6 list-disc pl-5">
-                <li>High-definition 3D laparoscopic surgery setup, for emergency situations</li>
-                <li>3D and 4D ultrasound machine for accurate tracking of baby's position and growth</li>
-                <li>Continuous fetal monitoring facility</li>
-              </ul>
-
-
-              <h3 className="font-semibold text-gray-900 mb-3">
-                What Builds Patient Trust
-              </h3>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Gold medal credentials and international fellowships</li>
-                <li>Continuity of care with the same team from first visit through delivery</li>
-                <li>Patient testimonials mention empathetic and clear communication</li>
-                <li>A genuine focus on the Her Health First philosophy</li>
-              </ul>
-            </div>
-
-
-            {/* Section 8 — Mistakes */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Mistakes to Avoid While Choosing a Normal Delivery Hospital
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Not discussing your birth preferences with the doctor</li>
-                <li>Relying only on the hospital's marketing</li>
-                <li>Skipping antenatal checkups</li>
-                <li>Ignoring signs of labor and reaching the hospital too late</li>
-                <li>Not checking emergency backup facilities</li>
-                <li>Not asking about pain management options in advance</li>
-              </ul>
-            </div>
-
-
-            {/* Section 9 — Postnatal */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Postnatal Care After a Normal Delivery
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Regular recovery checkups</li>
-                <li>Breastfeeding guidance and lactation support</li>
-                <li>Following the newborn's vaccination schedule</li>
-                <li>Rest and nutrition guidance for the mother</li>
-                <li>Emotional and mental health support</li>
-              </ul>
-            </div>
-
-
-            {/* Section 10 — Local Benefits */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Benefits of Choosing a Local Normal Delivery Hospital in Moradabad
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Less travel stress, especially during labor</li>
-                <li>Quick access to the hospital in an emergency</li>
-                <li>Family support available during delivery</li>
-                <li>Cost-effective with no need to travel to another city</li>
-                <li>Continuity of care with the same doctor</li>
-              </ul>
-            </div>
-
-
-            {/* Section 11 — Myths */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Common Myths About Normal Delivery
-              </h2>
-
-
-              <ul className="text-gray-700 space-y-3 list-disc pl-5">
-                <li>Myth: Normal delivery is always extremely painful. Reality: Pain management options are available, and proper preparation can make the experience much more manageable.</li>
-                <li>Myth: Once a C-section, always a C-section. Reality: VBAC (Vaginal Birth After Cesarean) is possible in many cases. Discuss this with your doctor.</li>
-                <li>Myth: Normal delivery is safe only for young mothers. Reality: Overall health condition matters more than age alone.</li>
-                <li>Myth: A bigger hospital means better chances of normal delivery. Reality: The doctor's approach and experience matter far more.</li>
-                <li>Myth: You should rush to the hospital the moment labor pain starts. Reality: Discuss with your doctor beforehand exactly when it is the right time to go in.</li>
-              </ul>
-            </div>
-
-
-            {/* Section 12 — Pain Management */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Pain Management Options During Normal Delivery
-              </h2>
-
-
-              <p className="text-gray-700 mb-4">
-                Labor pain is one of the biggest concerns for most expecting
-                mothers, but modern maternity hospitals offer several ways to
-                manage it comfortably:
-              </p>
-
-
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>Epidural anesthesia: Numbs the lower body while keeping the mother fully awake and aware during delivery</li>
-                <li>Breathing and relaxation techniques: Taught during antenatal classes to help manage contractions naturally</li>
-                <li>Position changes during labor: Walking, sitting on a birthing ball, or changing posture can ease discomfort</li>
-                <li>Warm water therapy: Some hospitals offer warm showers or tubs to relax muscles during early labor</li>
-                <li>Continuous emotional support: A calm, reassuring environment and a supportive team can significantly reduce perceived pain</li>
-                <li>Massage and counter-pressure techniques: Applied by trained staff or a birth partner to ease back pain during contractions</li>
-              </ul>
-
 
               <p className="text-gray-700">
-                Discussing pain management preferences with your doctor in
-                advance helps you feel more prepared and less anxious as your
-                due date approaches.
+                Not every condition can be treated this way, so your doctor decides after examination and investigations.
               </p>
-            </div>
+            </section>
 
-
-            {/* Section 13 — Signs of Labor */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Signs of Labor You Should Never Ignore
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Benefits of Laparoscopic Surgery
               </h2>
 
-
-              <p className="text-gray-700 mb-4">
-                Knowing what to watch for helps you reach the hospital at the
-                right time, not too early and not too late.
-              </p>
-
-
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>Regular, increasingly intense contractions coming closer together</li>
-                <li>Water breaking, or a sudden gush or trickle of fluid</li>
-                <li>Lower back pain that comes in waves</li>
-                <li>Bloody show or mucus discharge</li>
-                <li>Reduced or unusual baby movements</li>
-                <li>Pelvic pressure that feels different from earlier in pregnancy</li>
+              <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
+                <li>Smaller cuts: Usually much smaller scars than traditional open surgery.</li>
+                <li>Less pain: Many women need fewer painkillers after surgery.</li>
+                <li>Less blood loss: The magnified view supports careful control of bleeding.</li>
+                <li>Shorter hospital stay: Many women go home sooner, depending on the procedure and their condition.</li>
+                <li>Faster return to routine: Walking and daily activities usually resume earlier than after open surgery.</li>
+                <li>Lower wound problems: Small incisions generally mean a lower chance of wound infection and hernia.</li>
               </ul>
 
-
               <p className="text-gray-700">
-                If you notice any of these signs, contact your hospital
-                immediately rather than waiting it out at home, especially if it
-                is your first pregnancy.
+                Benefits vary from person to person and depend on the surgery and your overall health.
               </p>
-            </div>
+            </section>
 
-
-            {/* Section 14 — Questions */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Questions to Ask Your Doctor About Normal Delivery
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Gynaecological Conditions Treated by Laparoscopy
               </h2>
 
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Uterine fibroids causing heavy bleeding, pain, pressure or infertility.</li>
+                <li>Ovarian cysts, including dermoid cysts and endometriomas (chocolate cysts).</li>
+                <li>Endometriosis and pelvic adhesions causing chronic pelvic pain or infertility.</li>
+                <li>Adenomyosis and abnormal uterine bleeding that does not respond to medicines.</li>
+                <li>Uterine and vaginal vault prolapse.</li>
+                <li>Blocked tubes or tubal disease in selected cases.</li>
+                <li>Chronic pelvic pain needing diagnosis.</li>
+                <li>Permanent family planning (tubal sterilization).</li>
+              </ul>
+            </section>
 
-              <p className="text-gray-700 mb-4">
-                Having an open conversation with your doctor well before your due
-                date can make the entire process feel far less uncertain:
-              </p>
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Our Laparoscopic Procedures in Detail
+              </h2>
 
-
-              <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>What is your personal experience and success rate with normal deliveries?</li>
-                <li>Under what circumstances would you recommend switching to a C-section?</li>
-                <li>Will you personally be present during my labor, or will another doctor step in?</li>
-                <li>What pain relief options are available at this hospital?</li>
-                <li>Is skin-to-skin contact and immediate breastfeeding supported right after birth?</li>
-                <li>What happens if labor does not progress as expected?</li>
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">Laparoscopic Ovarian Cystectomy</h3>
+              <ul className="mb-6 list-disc space-y-2 pl-5 text-gray-700">
+                <li>What it is: Removal of the cyst while preserving as much healthy ovarian tissue as possible.</li>
+                <li>Who may need it: Women with large, persistent, painful or suspicious cysts, dermoid cysts or endometriomas.</li>
+                <li>Fertility focus: The ovary is handled gently to protect egg reserve, which is especially important for young women.</li>
+                <li>Tissue testing: The removed tissue is sent for histopathology to confirm the diagnosis.</li>
               </ul>
 
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">Laparoscopic Myomectomy (Fibroid Removal)</h3>
+              <ul className="mb-6 list-disc space-y-2 pl-5 text-gray-700">
+                <li>What it is: Removal of fibroids while keeping the uterus.</li>
+                <li>Who may need it: Women with troublesome fibroids who want to preserve fertility or avoid losing the uterus.</li>
+                <li>Careful repair: The uterine wall is repaired with layered suturing to support healing and future pregnancy, and your doctor will advise on the timing of pregnancy.</li>
+                <li>Suitability: Depends on the number, size and location of the fibroids.</li>
+              </ul>
 
-              <p className="text-gray-700">
-                Clear answers to these questions help you build trust with your
-                medical team and approach delivery day with more confidence.
-              </p>
-            </div>
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">Total Laparoscopic Hysterectomy (TLH)</h3>
+              <ul className="mb-6 list-disc space-y-2 pl-5 text-gray-700">
+                <li>What it is: Removal of the uterus (and sometimes the cervix and other structures) through keyhole incisions for benign conditions.</li>
+                <li>When it is considered: Heavy bleeding, large fibroids, adenomyosis or pain not controlled with other treatments, usually after the family is complete.</li>
+                <li>Ovaries: Whether they are kept or removed is decided carefully, based on your age, risk and preference.</li>
+                <li>Counselling: We discuss alternatives first, because hysterectomy is permanent and is never the only answer for many women.</li>
+              </ul>
 
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">Endometriosis Excision</h3>
+              <ul className="mb-6 list-disc space-y-2 pl-5 text-gray-700">
+                <li>What it is: Removal of endometriosis deposits, chocolate cysts and adhesions.</li>
+                <li>Goal: Relief from pain and improved chance of conception, where fertility is desired.</li>
+                <li>Why it needs skill: Endometriosis can involve delicate structures, so 3D vision and experience matter.</li>
+                <li>Follow-up: Medical treatment may be advised afterwards to reduce recurrence.</li>
+              </ul>
 
-            {/* Section 15 — Closing */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                A Safe and Smooth Normal Delivery Experience
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">Laparoscopic Sacrocolpopexy and Sacrohysteropexy</h3>
+              <ul className="mb-6 list-disc space-y-2 pl-5 text-gray-700">
+                <li>What they are: Repair of uterine or vaginal vault prolapse by supporting the pelvic organs with a mesh attached to a strong ligament.</li>
+                <li>Uterus-sparing option: Sacrohysteropexy preserves the uterus in suitable women.</li>
+                <li>Aim: To relieve heaviness, bulge and bladder or bowel symptoms and restore comfort.</li>
+                <li>Assessment: Not every prolapse needs surgery, and lifestyle and pelvic floor therapy are discussed first where appropriate.</li>
+              </ul>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">Laparoscopic Sterilization</h3>
+              <ul className="mb-6 list-disc space-y-2 pl-5 text-gray-700">
+                <li>What it is: Permanent birth control by blocking the fallopian tubes.</li>
+                <li>Setting: Usually a short day-care procedure.</li>
+                <li>Counselling: It is meant to be permanent, so we discuss reversible alternatives first.</li>
+              </ul>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">Hysteroscopy and Polypectomy</h3>
+              <ul className="mb-6 list-disc space-y-2 pl-5 text-gray-700">
+                <li>Diagnostic hysteroscopy: A thin camera passed through the cervix to look inside the uterus, with no abdominal cuts.</li>
+                <li>Hysteroscopic polypectomy: Removal of polyps, often as day care, with tissue sent for testing.</li>
+                <li>Uses: Abnormal bleeding, suspected polyps, adhesions, uterine septum and unexplained infertility.</li>
+              </ul>
+
+              <h3 className="mb-3 text-xl font-semibold text-gray-900">Laparoscopy for Infertility</h3>
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Laparoscopy can diagnose hidden causes such as endometriosis, adhesions or tubal disease when other tests are unclear.</li>
+                <li>It can treat fibroids, cysts, adhesions and some tubal problems at the same time.</li>
+                <li>Treating these problems may allow natural conception or improve the outcome of IUI or IVF.</li>
+                <li>Because Dr. Priyanka is also an infertility specialist, your surgery and fertility plan can be coordinated.</li>
+              </ul>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Laparoscopic vs Open Surgery: How Is the Decision Made?
               </h2>
 
+              <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
+                <li>Laparoscopy is often preferred when the condition is suitable, because recovery is usually quicker and scars are smaller.</li>
+                <li>Open surgery may be safer in some situations, such as very large masses, suspected cancer, severe adhesions or certain medical conditions.</li>
+                <li>Conversion: Sometimes a laparoscopic operation needs to be changed to open surgery for safety. This is a safety decision, not a failure, and it is discussed with you beforehand.</li>
+              </ul>
 
               <p className="text-gray-700">
-                Choosing the right normal delivery hospital in Moradabad has a
-                direct impact on your delivery experience, recovery, and your
-                baby's health. An experienced doctor, modern infrastructure, and
-                a genuinely supportive team come together to make a safe and
-                smooth normal delivery possible. If you are looking for trusted
-                normal delivery care in Moradabad, use the contact details below
-                for appointments and queries.
+                The goal is always the safest, most effective operation for you.
               </p>
-            </div>
+            </section>
 
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Your Surgical Journey: Step by Step
+              </h2>
 
-            {/* Section 16 — CTA */}
-            <div className="mb-12 bg-[#F8F4EA] text-black rounded-2xl p-8">
-              <h2 className="text-3xl font-serif mb-4">
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>
+                  <strong>Step 1, consultation:</strong> Detailed history, examination and explanation of whether you need surgery at all.
+                </li>
+                <li>
+                  <strong>Step 2, investigations:</strong> Ultrasound, blood tests and, when needed, other scans or hysteroscopy, plus a pre-anaesthesia check.
+                </li>
+                <li>
+                  <strong>Step 3, planning and consent:</strong> Benefits, risks, alternatives and expected recovery are discussed in simple language.
+                </li>
+                <li>
+                  <strong>Step 4, surgery:</strong> Performed under anaesthesia by an experienced team.
+                </li>
+                <li>
+                  <strong>Step 5, recovery:</strong> Monitoring, pain relief, early walking and clear discharge instructions.
+                </li>
+                <li>
+                  <strong>Step 6, follow-up:</strong> Review of your wounds, tissue reports and long-term plan.
+                </li>
+              </ul>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Risks and Honest Counselling
+              </h2>
+
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>All surgery carries some risk, including bleeding, infection, injury to nearby organs, anaesthesia-related problems and the need to convert to open surgery.</li>
+                <li>Your individual risk depends on your health, previous surgeries and the complexity of the problem.</li>
+                <li>We explain these risks clearly and answer your questions before you consent.</li>
+                <li>You are always free to ask for time, a second opinion or a non-surgical option.</li>
+              </ul>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Questions to Ask Your Laparoscopic Surgeon
+              </h2>
+
+              <ul className="list-disc space-y-2 pl-5 text-gray-700">
+                <li>Is surgery truly necessary, and what are the non-surgical options?</li>
+                <li>What are the benefits and risks in my case?</li>
+                <li>Will my ovaries, uterus and fertility be preserved?</li>
+                <li>How long will I stay in hospital, and when can I return to work?</li>
+                <li>What happens if keyhole surgery needs to be changed to open surgery?</li>
+                <li>What follow-up will I need?</li>
+              </ul>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Recovery After Laparoscopic Surgery
+              </h2>
+
+              <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
+                <li>Mild shoulder or abdominal discomfort from the gas is common for a day or two.</li>
+                <li>Walk early as advised, stay hydrated and eat light, balanced meals.</li>
+                <li>Keep the small wounds clean and dry and follow your discharge instructions.</li>
+                <li>Avoid heavy lifting and strenuous activity until your doctor permits.</li>
+                <li>Contact your doctor if you have fever, worsening pain, heavy bleeding, wound discharge or vomiting.</li>
+              </ul>
+
+              <p className="text-gray-700">
+                Recovery time depends on the procedure, so your doctor will give you a personal plan.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Book Your Surgical Consultation Today
+              </h2>
+
+              <p className="mb-4 text-gray-700">
+                Get clear answers about your diagnosis and your options from a surgeon who listens, explains and stays with you through recovery.
+              </p>
+
+              <p className="mb-4 text-gray-700">Phone: +91 90797 65578</p>
+              <p className="mb-4 text-gray-700">WhatsApp: +91 89796 70705</p>
+              <p className="mb-4 text-gray-700">Email: drpriyankagynaec@gmail.com</p>
+              <p className="text-gray-700">
+                Address: A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
                 Contact Details
               </h2>
 
-
-              <div className="space-y-4 mb-6">
-                <div className="flex items-start gap-3">
-                  <MapPin
-                    size={20}
-                    className="text-black mt-1 shrink-0"
-                  />
-
-
-                  <div>
-                    <p className="font-semibold">Address</p>
-                    <p className="text-black">
-                      A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh, 244001
-                    </p>
+              <div className="rounded-2xl bg-[#F8F4EA] p-8 text-black">
+                <div className="mb-6 space-y-4">
+                  <div className="flex items-start gap-3">
+                    <Award className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Doctor</p>
+                      <p>Dr. Priyanka Pachauri</p>
+                      <p className="text-sm text-gray-600">
+                        Consultant Obstetrician, Gynaecologist and Infertility Specialist
+                      </p>
+                    </div>
                   </div>
-                </div>
 
-
-                <div className="flex items-start gap-3">
-                  <Phone
-                    size={20}
-                    className="text-black mt-1 shrink-0"
-                  />
-
-
-                  <div>
-                    <p className="font-semibold">Contact Us</p>
-
-
-                    <div className="flex items-center gap-3 text-black">
-                      <a href="tel:9079765578" className="hover:underline">
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Phone</p>
+                      <a href="tel:+919079765578" className="hover:underline">
                         +91 90797 65578
                       </a>
+                    </div>
+                  </div>
 
+                  <div className="flex items-start gap-3">
+                    <Phone className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">WhatsApp</p>
+                      <a
+                        href="https://wa.me/918979670705"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:underline"
+                      >
+                        +91 89796 70705
+                      </a>
+                    </div>
+                  </div>
 
-                      <span className="text-gray-400">|</span>
+                  <div className="flex items-start gap-3">
+                    <Mail className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Email</p>
+                      <a
+                        href="mailto:drpriyankagynaec@gmail.com"
+                        className="break-all hover:underline"
+                      >
+                        drpriyankagynaec@gmail.com
+                      </a>
+                    </div>
+                  </div>
 
+                  <div className="flex items-start gap-3">
+                    <MapPin className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Clinic Address</p>
+                      <p>
+                        A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001
+                      </p>
+                    </div>
+                  </div>
 
-                      <a href="tel:8979670705" className="hover:underline">
-                        +91 8979670705 (WhatsApp)
+                  <div className="flex items-start gap-3">
+                    <Globe className="mt-1 shrink-0" size={20} />
+                    <div>
+                      <p className="font-semibold">Website</p>
+                      <a
+                        href="https://www.gynaecologistmoradabad.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="break-all hover:underline"
+                      >
+                        www.gynaecologistmoradabad.com
                       </a>
                     </div>
                   </div>
                 </div>
 
+                <div className="flex flex-wrap gap-4">
+                  <Link
+                    href="/contact"
+                    className="rounded-lg bg-white px-6 py-3 font-semibold text-blue-900 transition hover:bg-blue-50"
+                  >
+                    <Phone className="mr-2 inline" size={18} />
+                    Contact Us
+                  </Link>
 
-                <div className="flex items-start gap-3">
-                  <Mail
-                    size={20}
-                    className="text-black mt-1 shrink-0"
-                  />
-
-
-                  <div>
-                    <p className="font-semibold">Email</p>
-
-
-                    <a
-                      href="mailto:drpriyankagynaec@gmail.com"
-                      className="hover:underline"
-                    >
-                      drpriyankagynaec@gmail.com
-                    </a>
-                  </div>
+                  <Link
+                    href="/services"
+                    className="rounded-lg border-2 border-white px-6 py-3 font-semibold transition hover:bg-[#e181b5]"
+                  >
+                    Explore Services
+                  </Link>
                 </div>
               </div>
+            </section>
 
+            <section className="mb-12">
+              <h2 className="mb-4 font-serif text-3xl text-gray-900">
+                Book Your Consultation
+              </h2>
 
-              <div className="flex gap-4 flex-wrap">
-                <Link href="/contact">
-                  <button className="bg-white text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition">
-                    <Phone className="inline mr-2" size={18} />
-                    Contact Us
-                  </button>
-                </Link>
+              <p className="mb-4 text-gray-700">
+                Call +91 90797 65578 or send a WhatsApp message to +91 89796 70705 to request a surgical consultation.
+              </p>
 
+              <p className="text-gray-700">
+                Visit us at A2, near Old Roadways, Gandhi Nagar, Moradabad, Uttar Pradesh 244001.
+              </p>
+            </section>
 
-                <Link href="/services">
-                  <button className="border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-[#e181b5] transition">
-                    Explore Services
-                  </button>
-                </Link>
-              </div>
-            </div>
-
-
-            {/* Section 17 — FAQs */}
-            <div className="mb-12">
-              <h2 className="text-3xl font-serif mb-6 text-gray-900">
+            <section className="mb-12">
+              <h2 className="mb-6 font-serif text-3xl text-gray-900">
                 Frequently Asked Questions
               </h2>
 
-
               <div className="space-y-5">
                 {faqs.map((faq) => (
-                  <div
+                  <article
                     key={faq.q}
-                    className="border border-gray-200 rounded-lg p-5"
+                    className="rounded-lg border border-gray-200 p-5"
                   >
-                    <h3 className="font-semibold text-gray-900 mb-2">
+                    <h3 className="mb-2 font-semibold text-gray-900">
                       {faq.q}
                     </h3>
-
-
-                    <p className="text-gray-700">
-                      {faq.a}
-                    </p>
-                  </div>
+                    <p className="text-gray-700">{faq.a}</p>
+                  </article>
                 ))}
               </div>
-            </div>
+            </section>
           </div>
 
-
-          {/* Sidebar */}
-          <div className="w-full lg:w-[380px] xl:w-[420px] order-2">
-            <div className="lg:sticky lg:top-28 space-y-6">
+          <aside className="order-2 w-full lg:w-[380px] xl:w-[420px]">
+            <div className="space-y-6 lg:sticky lg:top-28">
               <LandingEnquiryForm />
             </div>
-          </div>
+          </aside>
         </div>
       </section>
     </main>

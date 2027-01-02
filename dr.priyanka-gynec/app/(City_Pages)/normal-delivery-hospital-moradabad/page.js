@@ -1,78 +1,55 @@
-import React from "react";
 import Content from "./Content";
 
-
-// SEO METADATA – NORMAL DELIVERY HOSPITAL MORADABAD
 export const metadata = {
-  title: "Normal Delivery Hospital Moradabad | Dr. Priyanka gynaec",
-
-
+  title: "Normal Delivery Hospital Moradabad | Dr. Priyanka Pachauri",
   description:
-    "Looking for a trusted normal delivery hospital in Moradabad? Get safe, natural, and expert-guided normal delivery care at Dr. Priyanka gynaec. Book your appointment today.",
-
-
+    "Looking for a normal delivery hospital in Moradabad? Get safe vaginal birth, painless labour options and caring support with Dr. Priyanka Pachauri. Book today.",
   keywords: [
     "normal delivery hospital Moradabad",
-    "best normal delivery doctor Moradabad",
-    "natural delivery hospital Moradabad",
-    "painless delivery Moradabad",
-    "safe delivery hospital Moradabad",
-    "best gynaecologist Moradabad",
-    "pregnancy hospital Moradabad",
-    "Dr. Priyanka Pachauri",
+    "normal delivery hospital in Moradabad",
+    "normal delivery doctor Moradabad",
+    "best normal delivery hospital Moradabad",
+    "natural birth Moradabad",
+    "vaginal delivery Moradabad",
+    "painless normal delivery Moradabad",
+    "epidural labour Moradabad",
+    "lady doctor for normal delivery Moradabad",
+    "labour and delivery Moradabad",
+    "VBAC Moradabad",
+    "normal delivery after caesarean",
+    "normal delivery tips",
+    "normal delivery exercises",
+    "pelvic floor exercises pregnancy",
+    "natural birth preparation",
+    "birth plan counselling",
+    "high-risk pregnancy normal delivery",
+    "delivery hospital in Moradabad",
     "maternity hospital Moradabad",
+    "pregnancy care hospital Moradabad",
+    "antenatal care Moradabad",
+    "postnatal care Moradabad",
+    "obstetrician in Moradabad",
+    "Dr. Priyanka Pachauri",
+    "gynaecologist in Moradabad",
+    "women’s health clinic Moradabad",
+    "gynae doctor near me Moradabad",
   ],
-
-
   alternates: {
-    canonical: "https://www.gynaecologistmoradabad.com/normal-delivery-hospital-moradabad",
+    canonical:
+      "https://www.gynaecologistmoradabad.com/normal-delivery-hospital-in-moradabad",
   },
-
-
   openGraph: {
-    title: "Normal Delivery Hospital Moradabad | Dr. Priyanka gynaec",
+    title: "Normal Delivery Hospital Moradabad | Dr. Priyanka Pachauri",
     description:
-      "Looking for a trusted normal delivery hospital in Moradabad? Get safe, natural, and expert-guided normal delivery care at Dr. Priyanka gynaec. Book your appointment today.",
-    url: "https://www.gynaecologistmoradabad.com/normal-delivery-hospital-moradabad",
-    siteName: "Dr. Priyanka gynaec",
+      "Looking for a normal delivery hospital in Moradabad? Get safe vaginal birth, painless labour options and caring support with Dr. Priyanka Pachauri. Book today.",
+    url: "https://www.gynaecologistmoradabad.com/normal-delivery-hospital-in-moradabad",
+    siteName: "Dr. Priyanka Gynaec",
     locale: "en_IN",
     type: "website",
-    images: [
-      {
-        url: "https://res.cloudinary.com/yu4j3qdc/image/upload/v1788252804/dr.priyanka.log-10kb.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Normal Delivery Hospital Moradabad | Dr. Priyanka gynaec",
-      },
-    ],
   },
-
-
-  twitter: {
-    card: "summary_large_image",
-    site: "@DrPriyankaGynaec",
-    title: "Normal Delivery Hospital Moradabad | Dr. Priyanka gynaec",
-    description:
-      "Looking for a trusted normal delivery hospital in Moradabad? Get safe, natural, and expert-guided normal delivery care at Dr. Priyanka gynaec. Book your appointment today.",
-    images: [
-      "https://res.cloudinary.com/yu4j3qdc/image/upload/v1788252804/dr.priyanka.log-10kb.jpg",
-    ],
-  },
-
-
-  icons: {
-    icon: "/favicon.ico",
-  },
+  icons: { icon: "/favicon.ico" },
 };
 
-
-const Page = () => {
-  return (
-    <div>
-      <Content />
-    </div>
-  );
-};
-
-
-export default Page;
+export default function Page() {
+  return <Content />;
+}
